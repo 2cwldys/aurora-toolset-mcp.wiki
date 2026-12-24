@@ -11,6 +11,13 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 22 | 2026-12-24 | [Every open helmet has a face](Update-0022) |
+| 21 | 2026-12-24 | [New monsters that move](Update-0021) |
+| 20 | 2026-12-24 | [New armor for every body](Update-0020) |
+| 19 | 2026-12-24 | [New items with inventory icons](Update-0019) |
+| 18 | 2026-12-24 | [New placeables from Blender](Update-0018) |
+| 17 | 2026-12-24 | [New buildings blend in](Update-0017) |
+| 16 | 2026-12-24 | [It sees what tiles show](Update-0016) |
 | 15 | 2026-12-24 | [Every tileset, understood and changeable](Update-0015) |
 | 14 | 2026-12-23 | [A wiki you can find your way in](Update-0014) |
 | 13 | 2026-12-23 | [The docs as a wiki](Update-0013) |

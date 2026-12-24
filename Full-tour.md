@@ -8,7 +8,7 @@
 <br>
 <img src="images/badge_windows.svg" alt="Windows 11"> <img src="images/badge_python.svg" alt="Python 3.13 included"> <img src="images/badge_mouse.svg" alt="Your mouse stays yours"> <img src="images/badge_stop.svg" alt="Stop with Ctrl+Alt+End">
 
-**[Start](#-start)** · **[Fast mode](#-fast-mode)** · **[Tilesets](#-tilesets)** · **[See it work](#-see-it-work)** · **[What it can build](#-what-it-can-build)** · **[Local agent](#-no-claude-use-the-local-agent)** · **[Safety](#-safety)** · **[Documentation](#-documentation)** · **[Patch notes](Patch-notes)**
+**[Start](#-start)** · **[Fast mode](#-fast-mode)** · **[Tilesets](#-tilesets)** · **[New models](#-new-models)** · **[See it work](#-see-it-work)** · **[What it can build](#-what-it-can-build)** · **[Local agent](#-no-claude-use-the-local-agent)** · **[Safety](#-safety)** · **[Documentation](#-documentation)** · **[Patch notes](Patch-notes)**
 
 </div>
 
@@ -123,6 +123,9 @@ Knows every tileset you have, [changes them, and makes new ones](#-tilesets)
 **🗃️ Haks and 2da tables**<br>
 Looks into haks, finds what they fight over, changes table rows, and packs your own
 
+**🔨 New models**<br>
+Turns models from Blender into [placeables, items, armor and monsters](#-new-models), with inventory icons and portraits
+
 **📦 Files**<br>
 Exports to the folder you name, and tells you the full path
 
@@ -226,9 +229,16 @@ The agent's own thinking comes on top.
 - It knows which kinds of ground fit together, where roads and streams can run, and what each building needs.
 - It sees every building from above, and chooses by look.
 - It looks at the original campaigns' areas to see how a tileset is meant to be used.
+- **It knows what each tile shows:** boulders, a fallen log, mine timber, a pond with reeds. So it picks tiles for a reason, not only because they fit.
+- **It draws its plan and looks at it** before it builds, in a second.
+- **It looks over the finished area:** places nobody can reach, roads to nowhere, repeats, empty stretches.
 - It prepares the ground for buildings that need a slope or a stream, such as a mill.
 
 > *Which tilesets have a harbor? Show me the buildings, then make a small fishing village.*
+
+<img src="images/plan_and_result.jpg" alt="Left: the agent's own drawing of its plan with a wood, a road, boulders and a pond. Right: the finished area in the toolset, the same tile for tile" width="100%">
+
+Left: the plan as the agent draws it. Right: the finished area in the toolset.
 
 ### Change one, or base a new one on it
 
@@ -238,10 +248,15 @@ The game's own Rural tileset with autumn grass, and two new buildings beside an 
 
 > *Make an autumn version of the rural tileset, and add my cottage and my tower to it.*
 
-- **Add buildings** from your own models or from other tilesets: your models get the ground around them, without a seam.
+- **Add buildings** from your own models or from other tilesets. Your models get the ground around them, without a seam.
+- **They blend in:** the same cottage wears shingles in the countryside, clay tiles in the desert, and snow in winter.
 - **Give the ground another look,** with a tint or your own picture.
 - **Hide buildings** you don't want in the palette.
 - **Your old areas stay as they are:** everything goes into a hak of your own, and nobody else's file is touched.
+
+<img src="images/blend.jpg" alt="The same cottage in three tilesets: with shingles and plaster beside a house of the game, with clay tiles in the desert, and with a snowy roof in winter" width="100%">
+
+The same cottage, made once, in three of the game's tilesets. The large houses in front of it are the game's own.
 
 ### Build one from scratch
 
@@ -266,6 +281,49 @@ Finished tilesets are in `nwntilemaker\export`.<br>
 Everything you make stays on your computer: git ignores your models, pictures and tilesets.
 
 **The tile maker was made by Gryphoth,** and is published here with his permission. Thank you!
+
+<img src="images/divider.svg" alt="" width="100%">
+
+## 🔨 New models
+
+**The agent models something in Blender, and you find it in the toolset's palette.**
+
+> *Make me an old well with a roof and a lantern, and put it into the village.*
+
+<img src="images/models.jpg" alt="A roofed well modeled in Blender, and the same well in the Aurora toolset beside the game's own well and a villager" width="100%">
+
+- **Placeables:** scenery, things that react to clicks, and containers.
+- **People walk around them,** and through an arch if there is room.
+- **Your own hak** holds everything: model, pictures, walk map, table row and blueprint.
+
+> *Forge a longsword with glowing blue runes, and give it to the captain of the guard.*
+
+<img src="images/items.jpg" alt="A rune sword, a blue round shield, horned helmets and a lantern: their inventory icons, and the same things worn by a man and a woman whose faces show under the helmets" width="100%">
+
+Left the icons on a grid like the inventory's, right two guards in the toolset. Their helmets are one model in other colors, each with a face.
+
+- **Weapons, shields, helmets and other items:** one model, and it is right in the hand, on the head and on the ground.
+- **Inventory icons** are made from the model, in the size that kind of item has.
+- **Helmets can take colors,** like the game's own: one model, many looks.
+- **Open helmets always have a face inside.** It has the wearer's skin color. The game takes the real head away under a helmet.
+
+> *Make a silver scale armor with gold trim that everybody in my town guard can wear.*
+
+<img src="images/armor.jpg" alt="The same new armor worn by a human man and woman, a dwarf, an elf, a half-orc and two people with horned helmets, in the Aurora toolset" width="100%">
+
+- **Armor and clothes:** modeled once, fitted to both sexes of all six races, slim and heavy.
+- **It takes the item's colors,** has its icons, and moves with the body.
+
+> *Make a bog brute with horns and mushrooms on its shoulders. It should move like a troll.*
+
+<img src="images/monsters.jpg" alt="A new Bog Brute beside the game's troll whose movements it has, and a Geode Golem with its small copy beside the game's stone golem, in the Aurora toolset" width="100%">
+
+- **Monsters** get the bones and all movements of a creature of the game. Nobody has to rig them.
+- **One model, many sizes:** a whelp and a giant from the same one.
+- **With portrait and blueprint:** abilities and attacks come from the creature it moves like.
+- **You can bring your own models** as `.glb` files, from Blender or any other program.
+
+**To let the agent model by itself:** connect a Blender tool, with [three commands](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/submodules#set-up-rust-blender-mcp).
 
 <img src="images/divider.svg" alt="" width="100%">
 

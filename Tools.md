@@ -4,7 +4,7 @@
 
 ---
 
-All 82 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
+All 89 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
 
 Click a name for the details.
 
@@ -90,8 +90,10 @@ Click a name for the details.
 | [`click_world`](#click_world) | Click positions in the area with the brush or object already chosen in the palette |
 | [`list_tilesets`](#list_tilesets) | Every tileset of the game and of the open module's haks, in a line each |
 | [`describe_tileset`](#describe_tileset) | What an existing tileset can do and how it is meant to be used |
+| [`describe_tiles`](#describe_tiles) | What the single tiles of a tileset SHOW |
 | [`original_areas`](#original_areas) | How the game's own makers used a tileset |
 | [`area_map`](#area_map) | The ground of a SAVED area as text maps, north at the top |
+| [`review_area`](#review_area) | Look at a SAVED area as a person would, after building it and before you call it finished |
 | [`list_door_slots`](#list_door_slots) | Where doors can stand in a SAVED area |
 | [`verify_terrain`](#verify_terrain) | Check saved terrain |
 
@@ -126,6 +128,11 @@ Click a name for the details.
 | [`read_2da`](#read_2da) | Read a .2da table as the game would use it |
 | [`change_2da`](#change_2da) | Change rows of a .2da table or add new ones, and put the whole table into a hak of your own |
 | [`make_hak`](#make_hak) | Make a hak of your own, or add and remove files in one you made |
+| [`make_placeable`](#make_placeable) | Make a new placeable from a 3D model (.glb, made in Blender |
+| [`make_item`](#make_item) | Make a new look for an item from a 3D model (.glb |
+| [`make_armor`](#make_armor) | Make armor or clothes from a 3D model (.glb |
+| [`make_monster`](#make_monster) | Make a new monster, animal or person from a 3D model (.glb |
+| [`model_for_blender`](#model_for_blender) | Write a model of the game as a .glb to open in Blender, for size, style and fit |
 | [`change_tileset`](#change_tileset) | Make a new tileset based on an existing one, or change an existing one, and put it into a hak of your own |
 | [`make_tileset`](#make_tileset) | Make a new tileset from nothing with the tile maker, check it, and show it |
 | [`use_tileset`](#use_tileset) | Put a finished tileset into the open module |
@@ -217,7 +224,8 @@ corridors. Everything is checked against the tileset's own tiles first: if somet
 says where and why. Then it paints, saves and compares. plan_only shows the result as a map without changing anything.
 Heights are levels from 0, each a steep step; next to a raised corner the ground follows. A path finds its own way and climbs
 slopes by itself where the tileset has a ramp for it, so a road from low to high ground makes a hill walkable.
-clear gives tiles their plainest look: the toolset strews rocks, bushes and trees at random, and this empties the floor for building.
+The toolset strews rocks, bushes and trees at random. clear gives tiles their plainest look, to empty the floor for building. look chooses on purpose
+what the tiles show, without changing the terrain. plan_only also draws what it would look like: look at it before you build something larger.
 Example: [{"do": "raise", "box": [6, 4, 9, 7]}, {"do": "path", "what": "Road", "tiles": [<span></span>[0, 2], [7, 5]]}]
 
 ### where_fits
@@ -663,6 +671,17 @@ What an existing tileset can do and how it is meant to be used: which kinds of g
 walls and corridors can run, and every building with its size, doors and the ground it needs. tileset: its code such as 'ttr01', or its name.
 what: only buildings with this word or in this folder, such as "Barn". pictures shows them from above, to choose by look.
 
+### describe_tiles
+
+```python
+describe_tiles(tileset: str, what: str = '', pictures: bool = False, note: dict[int, str] | None = None)
+```
+
+What the single tiles of a tileset SHOW: trees and how tall, rocks, a pond with reeds, a fallen log, graves, crates, mine timber ...
+Without what: everything there is, and on how many tiles. what: the tiles that show it, such as "logs" or "mushrooms"; pictures draws up to 36 of
+them at an angle from the south. The same words work in shape_terrain's "look". note: remember for good what you saw on a tile, in a few words
+about what it is and what it is good for, {131: "hollow log across a path, a hideout"}: later you find it by these words.
+
 ### original_areas
 
 ```python
@@ -676,12 +695,23 @@ as "inn". Look at one or two before you design an area in a tileset you don't kn
 ### area_map
 
 ```python
-area_map(area: str, picture_too: bool = False)
+area_map(area: str, picture_too: bool = False, seen_from: Literal['south', 'west', 'north', 'east'] = 'south')
 ```
 
 The ground of a SAVED area as text maps, north at the top: terrain and height at every corner, and the roads, streams and walls
-tile by tile. Also its features and buildings, with their quarter turns counterclockwise. picture_too adds the whole area from above, with
-its doors (yellow), creatures (red) and placeables (white).
+tile by tile. Also its features and buildings, with their quarter turns counterclockwise. picture_too draws the whole area at an angle, as seen
+from one side, with dots for doors (yellow), creatures (red) and placeables (white). It takes a second and doesn't need the toolset's view.
+
+### review_area
+
+```python
+review_area(area: str)
+```
+
+Look at a SAVED area as a person would, after building it and before you call it finished: places and doors nobody can walk to, roads that
+end in the open, the same tile again and again, empty stretches, and too much or too little of something compared with the original areas made
+with this tileset. With a picture. The remarks are questions: fix what isn't meant so, and judge the picture yourself: is there an entrance, a
+focal point, a reason for each thing, and does it look like the place the user described?
 
 ### list_door_slots
 
@@ -858,6 +888,65 @@ make_hak(hak: str, files: list[str] | None = None, remove: list[str] | None = No
 Make a hak of your own, or add and remove files in one you made. files: full paths of files or folders, or a file of another installed hak as
 "other_hak > plc_x01.mdl" (ask the user whether its maker allows that). A hak made by someone else is never changed. Then add_haks.
 
+### make_placeable
+
+```python
+make_placeable(hak: str, code: str, name: str, model: str, height: float | None = None, use: Literal['static', 'usable', 'container'] = 'static', solid: bool = True, cells: dict[str, str | int | float | None] | None = None)
+```
+
+Make a new placeable from a 3D model (.glb, made in Blender; read guide('models') first), in a hak of your own: model, pictures, walk map, its
+row in placeables.2da, and a blueprint. code: its short file name, such as "my_well". height in meters, else as modeled. use: static is scenery,
+usable reacts to clicks, container holds items. solid false: people walk through. cells: other columns of placeables.2da. Look at the picture in
+the answer. Then add_haks([hak], on_top=True), and place(kind placeable, what = name).
+
+### make_item
+
+```python
+make_item(hak: str, code: str, name: str, model: str, base: str, height: float | None = None, colors: dict[str, int] | None = None, description: str | None = None, icon_view: list[float] | None = None, face: str | None = None)
+```
+
+Make a new look for an item from a 3D model (.glb; read guide('models') first), in a hak of your own: the model in the hand, on the body and on
+the ground, the inventory icon in the right size, and a blueprint. base: a base item such as longsword, smallshield, helmet, miscmedium, amulet:
+it decides the damage, the slot and the size of the icon. height in meters, else as modeled. Shields, weapons: the grip is the origin. Materials
+named metal1, metal2, cloth1, cloth2, leather1 or leather2 take the item's colors on a helmet: colors {"metal1": 3}. icon_view: [turn, tilt] in
+degrees, if the icon should show it from another side. The game takes away the head under a
+helmet. So every helmet with an opening gets a face inside, by itself: face chooses "man", "woman" or a head of the game such as "pmd0_head002"; or
+model one, in an object named face. Then add_haks([hak], on_top=True); the item is in the palette. edit_blueprint with copy_of=code gives it magic.
+
+### make_armor
+
+```python
+make_armor(hak: str, code: str, name: str, model: str, armor_class: int = 5, colors: dict[str, int] | None = None, model_woman: str | None = None, over: str | None = None, description: str | None = None)
+```
+
+Make armor or clothes from a 3D model (.glb; read guide('models') first), in a hak of your own, fitted to both sexes of all six races, slim and
+heavy: every part of the body, icons, table rows and a blueprint. Model it around the figure from model_for_blender("man"). The name of every
+object begins with its part: chest, neck, belt, pelvis, and with l or r at the end sho, bicep, fore, hand, leg, shin, foot (shol, bicepr, ...).
+armor_class 0 to 8. Parts that you leave out stay as on over, the file name of an armor of the game. Materials named metal1, metal2, cloth1,
+cloth2, leather1, leather2 take the item's colors: colors {"metal1": 3}. model_woman: one of its own for women. Then add_haks([hak], on_top=True).
+
+### make_monster
+
+```python
+make_monster(hak: str, code: str, name: str, model: str, moves_like: str, size: float = 1.0, description: str | None = None, cells: dict[str, str | int | float | None] | None = None)
+```
+
+Make a new monster, animal or person from a 3D model (.glb; read guide('models') first), in a hak of your own: it has the bones and all
+animations of a creature of the game, a row in appearance.2da, a portrait, and a blueprint with that creature's abilities. moves_like: "Troll",
+"Wolf", "Golem_Stone": model it around model_for_blender of the same one, in the same pose. No rigging is needed. An object whose name begins with
+the name of a bone moves only with that one; all others bend like the skin of the creature. size 0.5: half as large as modeled. cells: other columns
+of appearance.2da. Then add_haks([hak], on_top=True), and place(kind creature, what = name).
+
+### model_for_blender
+
+```python
+model_for_blender(what: str)
+```
+
+Write a model of the game as a .glb to open in Blender, for size, style and fit: "man" or "woman" is the body to model armor and helmets around,
+a creature ("Ogre", "Troll", its label, model or number in appearance.2da) comes with its bones to model a monster around, else the name of a
+model, such as "plc_a02" or "wswls_t_011". Only to compare and measure: the game's models belong to its makers.
+
 ### change_tileset
 
 ```python
@@ -866,7 +955,9 @@ change_tileset(base: str, hak: str, add: list[Added] | None = None, hide: list[s
 
 Make a new tileset based on an existing one, or change an existing one, and put it into a hak of your own; read guide('tilesets') first.
 add: buildings from other tilesets, [{"from": "village_green", "what": ["Cottage"], "ground": {"Floor": "Grass"}}]. from is a hak made with
-make_tileset, an installed hak, or a tileset's code; without what it adds all; ground only if the base has no such ground. hide: buildings to
+make_tileset, an installed hak, or a tileset's code; without what it adds all; ground only if the base has no such ground. Buildings from the tile maker get the ground around them and the base's own
+roofs, plaster, brick, stone and wood, so that they look like its houses; "blend": false keeps their own look, and "blend": {"ztf10_m5":
+"ttr01_roof02", "ztf10_m1": null} decides for single pictures (the answer names them). hide: buildings to
 take out of the palette. pictures: a new look for the ground, {"ttr01_grass02": [1.3, 0.8, 0.4]} to tint it red, green, blue, or a picture file.
 With code (3 to 8 letters and digits, such as "myr01") and title it becomes a new tileset beside the old one. Without them the base itself gets
 the change, in this module only: its areas stay as they are and can use the new buildings. Then add_haks([hak], on_top=True).
@@ -899,7 +990,8 @@ add_haks(haks: list[str], on_top: bool = False)
 ```
 
 Add installed haks to the open module by name, the highest first, save, and check. They go below the ones it already
-uses, or above them with on_top: the higher one wins if both have the same file. A tileset in one of them can then be used with new_area.
+uses, or above them with on_top: the higher one wins if both have the same file. A tileset in one of them can then be used with new_area,
+a blueprint with place. After you renewed a hak that the module has, and opened the module again, it brings new blueprints into the palette.
 
 ### verify_custom_content
 

@@ -19,6 +19,7 @@
 🚪 [Transitions](Guide-transitions)<br>
 🧱 [New and changed tilesets](Guide-tilesets)<br>
 🗃️ [Haks and 2da tables](Guide-haks)<br>
+🛠️ [New models](Guide-models)<br>
 📦 [Custom content](Guide-custom-content)<br>
 
 </details>
@@ -67,6 +68,13 @@
 <details>
 <summary><b>Each update</b></summary>
 
+[22: Every open helmet has a face](Update-0022)<br>
+[21: New monsters that move](Update-0021)<br>
+[20: New armor for every body](Update-0020)<br>
+[19: New items with inventory icons](Update-0019)<br>
+[18: New placeables from Blender](Update-0018)<br>
+[17: New buildings blend in](Update-0017)<br>
+[16: It sees what tiles show](Update-0016)<br>
 [15: Every tileset, understood and changeable](Update-0015)<br>
 [14: A wiki you can find your way in](Update-0014)<br>
 [13: The docs as a wiki](Update-0013)<br>

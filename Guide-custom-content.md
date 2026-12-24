@@ -36,6 +36,6 @@ A module uses .hak files (models, tilesets, 2da tables) and at most one custom .
 
 <div align="center">
 
-⬅️ [Haks and 2da tables](Guide-haks)  ·  🏠 [Home](Home)  ·  [Placing objects](Guide-objects) ➡️
+⬅️ [New models](Guide-models)  ·  🏠 [Home](Home)  ·  [Placing objects](Guide-objects) ➡️
 
 </div>

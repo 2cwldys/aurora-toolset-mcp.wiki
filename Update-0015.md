@@ -32,6 +32,6 @@ you get that, with your old areas untouched. The files of the game and other peo
 
 <div align="center">
 
-⬅️ [Update 14](Update-0014)  ·  🏠 [Home](Home)
+⬅️ [Update 14](Update-0014)  ·  🏠 [Home](Home)  ·  [Update 16](Update-0016) ➡️
 
 </div>

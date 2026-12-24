@@ -17,7 +17,8 @@ Last updated 2026-12-24. "Proven" means done on the real toolset and then confir
 | Where buildings fit | The forecast compared with the toolset itself in 8 places, all the same |
 | Empty floor | 80 and 36 tiles changed to their plainest look |
 | Existing tilesets | All 33 of the game read. Every tile of 532 areas of the original campaigns (about 30,000) recognized. All buildings found by the names in the palette, also in its subfolders. 1,622 of 1,856 fit on empty ground at once, 103 with the ground prepared for them. Placed live in Castle Exterior, Medieval City 2 and Rural Winter, a mill with its stream and slope among them |
-| Changed tilesets | A new one based on Rural and a changed Castle Exterior and Rural, with buildings from the tile maker and from another tileset: accepted by the toolset, areas made, buildings and a door placed, an old area still right; the grass repainted. The tile maker's cottage and tower fit all of the game's tilesets on paper |
+| What tiles show | The models of all 33 tilesets read in under half a minute. Drawings compared with the toolset's own view: a plan of 8 x 8 tiles, the saved area and the toolset showed the same tiles. Looks chosen for 25 tiles, all as planned. The look over an area says little about the original areas themselves: two remarks or fewer for 25 of 41 |
+| Changed tilesets | A new one based on Rural and a changed Castle Exterior and Rural, with buildings from the tile maker and from another tileset: accepted by the toolset, areas made, buildings and a door placed, an old area still right; the grass repainted. The tile maker's cottage and tower fit all of the game's tilesets on paper. In Rural, Desert and Rural Winter they were placed with those tilesets' own roofs, walls and wood |
 | 2da and haks | All 601 tables of the game read and written back without a difference. A row added to the appearances and used by the module |
 | New tilesets | A tileset made from nothing, with a cottage and a tower from Blender: added to a module, area made, road painted, buildings and doors placed, all read back from the saved area. "Area verified successfully", says the toolset |
 | Modeling by the agent | A windmill with a doorway, made through rust-blender-mcp in a Blender without a window, exported, built into a tileset, and placed in the toolset with a road and its door |
@@ -25,6 +26,10 @@ Last updated 2026-12-24. "Proven" means done on the real toolset and then confir
 | Patch notes | The chain is checked by a test and on GitHub |
 | More of the tile maker | Cliffs raised, a plaza painted and roads laid exactly as planned; stairs and lift fit; a house of 2 x 2 tiles placed; own names in the palette |
 | The tile maker's models | Ten tilesets compared with those of the original exporter: same shapes, settings and walkable ground |
+| New placeables | A roofed well and a windmill from Blender: put into a hak with walk map, table row and blueprint, found in the palette, placed beside the game's own well and a person, and looked at |
+| New items | A sword, a shield, three helmets and a lantern from Blender: in the toolset's item windows, on the ground beside the game's own, and worn by guards. The sword copied and given cold damage. Icons compared with the game's in size and format |
+| New armor | A suit from Blender, 17 parts in the item's colors, fitted to 24 bodies: worn by human men and women, a dwarf, an elf, a half-orc and a heavy human in the toolset. Open helmets with a face that takes each wearer's skin color |
+| New monsters | A soft one on the troll's bones and a hard one on the stone golem's, also at 0.45 of the size: poses, shadows, portraits and blueprints seen in the toolset beside the originals. Bones and skin weights read from all 495 visible whole-model creatures of the game. Walking and fighting only show in the game |
 | Haks | Added to a module by name; the module built again and saved |
 | Trapped creatures | One in new woods was moved to free ground, and the area saved |
 | Fast mode | All one-call tools; also with the local agent. Eight kinds of jobs in one run of 90 seconds, recorded |

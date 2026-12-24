@@ -1,6 +1,6 @@
 <img src="images/header-Using-it.svg" alt="Using it: What to say, and what happens while it works" width="100%">
 
-**On this page:** [While it works](#while-it-works) · [Change your mind while it works](#change-your-mind-while-it-works) · [Fast mode](#fast-mode) · [The orange frame](#the-orange-frame) · [Hills, roads, caves and empty floors](#hills-roads-caves-and-empty-floors) · [Tilesets](#tilesets) · [Haks and 2da tables](#haks-and-2da-tables) · [Stop](#stop-ctrlaltend) · [Pictures and videos](#pictures-and-videos) · [Your module is safe](#your-module-is-safe) · [Teaching it](#teaching-it)
+**On this page:** [While it works](#while-it-works) · [Change your mind while it works](#change-your-mind-while-it-works) · [Fast mode](#fast-mode) · [The orange frame](#the-orange-frame) · [Hills, roads, caves and empty floors](#hills-roads-caves-and-empty-floors) · [Tilesets](#tilesets) · [Haks and 2da tables](#haks-and-2da-tables) · [New models](#new-models) · [Stop](#stop-ctrlaltend) · [Pictures and videos](#pictures-and-videos) · [Your module is safe](#your-module-is-safe) · [Teaching it](#teaching-it)
 
 ---
 
@@ -52,16 +52,27 @@ its plainest look. By hand: without a brush, Shift+right-click a tile until it i
 Ask which tilesets there are, what one can do, or to see its buildings. The agent reads all of it from the game's files and your haks, in seconds.
 Tell it what the place should feel like, and it chooses by look and by what the area needs.
 
+It also knows what single tiles show, so you can ask for "a loose grove with boulders", "mushrooms in the damp corner" or "no two tiles alike beside each other".
+Before a larger area it can draw the plan for you: ask to see it first. After building, ask it to look over the area, and what it would improve.
+Its remarks come from comparing your area with the original campaigns. They are suggestions: what is right for your story, you decide.
+
 There are three ways to something new:
 - **Change a tileset:** "add my tower to the rural tileset", "make its grass look like autumn", "take the chessboard out of the palette".
 - **Base a new one on it:** the same, with a name of its own beside the old one.
 - **Make one from nothing,** with the tile maker.
 
+Buildings you made with the tile maker take on the roofs, walls and wood of the tileset they join. Say so if one should keep its own look.
 Changes go into a hak of your own, and the agent adds it to the module. Your areas stay as they are. Whoever plays the module needs that hak.
 
 ## Haks and 2da tables
 Ask what is in a hak, why two haks don't work together, or what a row of a table says. The agent can change rows and add new ones: it starts from the
 table your module uses now, and puts the result into a hak of your own. It never changes a hak that someone else made.
+
+## New models
+Say what you want, such as "a well with a roof and a lantern", or give the agent a `.glb` file. It makes a placeable of it in a hak of your own: you
+find it in the palette under Custom. Say whether people can use it, whether it holds items, and how tall it is. Whoever plays the module needs that hak.
+Weapons, shields, helmets, armor, monsters and other things work the same way. They come with an inventory icon, and look right in the hand and on the ground.
+Only use models that are yours or that you may use.
 
 ## Stop: Ctrl+Alt+End
 Works from any program, and stops everything at once, even halfway through a step. It stays stopped. To go on, tell Claude to

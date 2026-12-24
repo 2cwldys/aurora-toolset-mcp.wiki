@@ -136,6 +136,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🚪 | [Transitions](Guide-transitions) | Ways between areas, linked in both directions |
 | 🧱 | [New and changed tilesets](Guide-tilesets) | From nothing, based on an existing one, or changed |
 | 🗃️ | [Haks and 2da tables](Guide-haks) | Look into them, change rows, make your own |
+| 🛠️ | [New models](Guide-models) | Placeables, items, armor and monsters modeled in Blender |
 | 📦 | [Custom content](Guide-custom-content) | CEP, haks, and files to share |
 | | **Who lives there** | |
 | 🪑 | [Placing objects](Guide-objects) | People, furniture, doors, sounds and stores |
@@ -157,9 +158,9 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
-- [Update 15: Every tileset, understood and changeable](Update-0015)
-- [Update 14: A wiki you can find your way in](Update-0014)
-- [Update 13: The docs as a wiki](Update-0013)
+- [Update 22: Every open helmet has a face](Update-0022)
+- [Update 21: New monsters that move](Update-0021)
+- [Update 20: New armor for every body](Update-0020)
 - 📰 [All patch notes](Patch-notes)
 
 ## For the curious

@@ -45,6 +45,6 @@ Two haks that both have the same table: read both with `look_in_hak`, then put t
 
 <div align="center">
 
-⬅️ [New and changed tilesets](Guide-tilesets)  ·  🏠 [Home](Home)  ·  [Custom content](Guide-custom-content) ➡️
+⬅️ [New and changed tilesets](Guide-tilesets)  ·  🏠 [Home](Home)  ·  [New models](Guide-models) ➡️
 
 </div>
