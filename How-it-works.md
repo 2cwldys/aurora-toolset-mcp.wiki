@@ -1,0 +1,118 @@
+<img src="images/header-How-it-works.svg" alt="How it works: Clicks without a mouse, and reading without guessing" width="100%">
+
+**On this page:** [Files in aurora_mcp\\](#files-in-aurora_mcp) · [Clicks without a mouse](#clicks-without-a-mouse) · [The shield](#the-shield) · [Names for every field](#names-for-every-field) · [The compiler's answer](#the-compilers-answer) · [Positions in an area](#positions-in-an-area) · [Planning the ground](#planning-the-ground) · [Fast mode](#fast-mode)
+
+---
+
+An MCP server in Python. It starts `nwtoolset.exe`, operates it by sending messages to its windows, and reads the saved `.mod`
+to prove what changed. It never writes a module file itself.
+
+```mermaid
+flowchart LR
+    You(["🧑 You"]) -- "plain words" --> Agent["🤖 Claude or<br>the local agent"]
+    Agent -- "tools" --> Server["Aurora toolset MCP"]
+    Server -- "its own clicks and keys" --> Toolset["Aurora toolset"]
+    Toolset -- "text and pictures" --> Server
+    Toolset -- "saves" --> Module[("NAME_agent.mod")]
+    Module -- "is read to check the result" --> Server
+    Module ~~~ Room[" "]
+    style Room fill:none,stroke:none
+```
+
+The same, as files:
+
+```text
+agent > aurora_mcp.py (tools) > driver.py (session, checks) > background.py (messages) > nwtoolset.exe
+                              > module_check.py, gameplay.py, terrain.py  <  saved .mod
+```
+
+## Files in aurora_mcp\
+| File | Job |
+|---|---|
+| `aurora_mcp.py` | The MCP tools. The wiki's Tools page is made from it |
+| `driver.py` | The session: numbered actions, working copy, backups, saving |
+| `background.py` | Clicks, keys, menus, trees and camera without the real mouse; closing; finding the area grid |
+| `forms.py` | Tabs, fields, choices and buttons of dialogs, by name |
+| `labels.py` | What each box in a dialog is called |
+| `delphi.py` | Reads the toolset's own list of controls: drawn labels, icons, colors, text grids. Never writes |
+| `tables.py` | Reads and changes tables: skills, feats, spells, faction feelings, search results |
+| `jobs.py` | Whole jobs in one call: ground, place, new area, properties, blueprints, conversations, links; each saved and checked |
+| `land.py` | Plans ground, heights and roads from the tileset's own tiles, before anything is clicked |
+| `walk.py` | Where a creature can stand, from the tiles' walk maps |
+| `palette.py` | The palettes' names, read from the game's files, which is instant |
+| `original.py` | Puts the copy into the user's module, after they tested it or with `dont_ask.txt` |
+| `file_window.py` | Open and Save windows: says the folder, uses the one the person asked for, reports the full path |
+| `popups.py` | What the toolset's questions mean |
+| `reference.py` | Searches the original game's scripts and tables, if that submodule is there |
+| `tilesets.py` | Runs the tile maker in `nwntilemaker` and brings its haks to the game |
+| `compiler.py` | Reads the script compiler's answer and explains it |
+| `shield.py` | Keeps the toolset away from the user's pointer and focus |
+| `pointer.py` | The agent's visible cursor, and the orange frames |
+| `panic.py` | Ctrl+Alt+End |
+| `capture.py`, `preview.py` | Pictures; small previews and videos, and their cleanup |
+| `leftovers.py` | Removes the temp folders of our own sessions |
+| `toolset_window.py` | Shared window code, and the optional real-mouse mode |
+| `terrain.py` | Map positions to clicks, reading terrain back, door slots |
+| `module_check.py`, `gameplay.py` | Checks on the saved module: fields, scripts, transitions, loot, creatures |
+| `content.py` | Haks, tlks and the CEP |
+| `inbox.py` | What the user says with `local_agent\tell.cmd` while the agent works |
+| `skills.py` | Notes and replayable steps, in `agent_data` |
+| `find_game.py` | Finds the game's folders |
+| `guides\` | What the agent reads for each kind of task |
+| `test_harness.py` | Tests with a pretend toolset |
+
+`local_agent\` is a second client of the same server: `agent.py` talks to a model in Ollama, `engine.py` gets and runs that Ollama, `terminal.py` is its chat window, `talks.py`
+keeps and cleans up its talks. `linux\aurora.sh` runs everything through Wine.
+
+## Clicks without a mouse
+The toolset is a 32-bit Delphi program. Its controls accept posted window messages, so nothing goes through the real mouse or
+keyboard. Three things needed more:
+
+- **Is it done?** `caught_up()` gives a tree control a harmless setting and waits until it reads back. All earlier messages have
+  been handled by then. Without it, Ctrl+S could arrive as a plain "s".
+- **Shift, Ctrl and Alt.** While the agent acts, the toolset is told that exactly the agent's keys are down, whatever the user
+  is typing elsewhere.
+- **Dragging.** During a drag a hidden window holds the mouse. `mouse_holder()` finds it, and the moves are posted there.
+
+## The shield
+In the toolset that we start, these Windows calls are patched in memory: `SetCursorPos`, `ClipCursor` and `SetForegroundWindow`
+do nothing; `GetCursorPos` gives the agent's cursor, so menus open there; `WindowFromPoint` gives the toolset's own control, so
+drops work while other windows cover it; `GetKeyState` gives the agent's keys.
+
+## Names for every field
+Most labels in the dialogs are only drawn, so Windows can't say which box is "Tag". Two sources together can:
+
+- Delphi attaches its own object to each window (property `ControlOfs<module><thread>`). The object holds its name: `eTag`.
+- `nwtoolset.exe` stores the layout of all 105 dialogs, with label texts and positions. `labels.py` reads them, joins the shared
+  frames, and pairs each box with its label.
+
+Both are only read. If that fails, fields still work by id, without labels.
+
+## The compiler's answer
+The script editor draws compiler output itself. `compiler.py` searches the toolset's memory for it. Text that wasn't there after
+the previous compile is the new answer.
+
+## Positions in an area
+`fit_view` looks straight down and zooms out until the whole area shows. The camera is then above the middle of the area, so one scale gives exact
+pixels for any position in meters, also on raised ground. The toolset's status bar, which names the spot under the pointer, confirms it.
+No grid is needed. If the camera or area changes, those spots no longer agree, and clicking is refused until it is calibrated again.
+
+## Planning the ground
+`land.py` knows a tile by its four corners (terrain, height) and four edges (road, stream, wall ...). The toolset can only show a combination
+that the tileset has a tile for, so a plan is checked in full before the first click. A road finds its way like a route planner, and takes a slope
+only where there is a tile for it. After saving, the area is read back and compared with the plan.
+
+## Fast mode
+Each question to the toolset is answered between two pictures it draws, about 8 milliseconds. So fast mode asks less: rows of trees come from its memory,
+only the value that is needed is read, and fixed pauses are replaced by `caught_up()`.
+
+`list_door_slots` computes where doors fit from the tileset's `.set` file and the placed tiles. It matches all 7 doors in the
+test module's original areas exactly.
+
+<br>
+
+<div align="center">
+
+⬅️ [Linux](Linux)  ·  🏠 [Home](Home)  ·  [Tools](Tools) ➡️
+
+</div>

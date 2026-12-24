@@ -1,0 +1,80 @@
+<img src="images/header-Status.svg" alt="Status: What is proven, and what is not" width="100%">
+
+**On this page:** [Proven](#proven) · [Built, not tried on the real toolset](#built-not-tried-on-the-real-toolset) · [Not done yet](#not-done-yet)
+
+---
+
+Last updated 2026-12-23. "Proven" means done on the real toolset and then confirmed in the saved module file.
+**Nothing has been played in the game yet.** The checks show that the data is right, not how it plays.
+
+## Proven
+| Area | What was done |
+|---|---|
+| Running beside the user | Own cursor, menus at that cursor, no focus taken, also with the game open (slower) |
+| Areas | New interior through the wizard; terrain painted; house and home interior placed on the intended tiles |
+| Ground | Hills raised and leveled, water, trees, roads (also up a slope), streams; checked tile by tile against the plan; Rural, Forest, City Exterior |
+| Caves | Two rooms and a corridor in "Mines and Caverns"; a cave mouth and a ramp put into a cliff |
+| Where buildings fit | The forecast compared with the toolset itself in 8 places, all the same |
+| Empty floor | 80 and 36 tiles changed to their plainest look |
+| New tilesets | A tileset made from nothing, with a cottage and a tower from Blender: added to a module, area made, road painted, buildings and doors placed, all read back from the saved area. "Area verified successfully", says the toolset |
+| Modeling by the agent | A windmill with a doorway, made through rust-blender-mcp in a Blender without a window, exported, built into a tileset, and placed in the toolset with a road and its door |
+| Looking things up | Searches of the game's scripts, the campaigns, the tables and the utility scripts, and reading what they found |
+| Patch notes | The chain is checked by a test and on GitHub |
+| More of the tile maker | Cliffs raised, a plaza painted and roads laid exactly as planned; stairs and lift fit; a house of 2 x 2 tiles placed; own names in the palette |
+| The tile maker's models | Ten tilesets compared with those of the original exporter: same shapes, settings and walkable ground |
+| Haks | Added to a module by name; the module built again and saved |
+| Trapped creatures | One in new woods was moved to free ground, and the area saved |
+| Fast mode | All one-call tools; also with the local agent. Eight kinds of jobs in one run of 90 seconds, recorded |
+| Views | `fit_view` outdoors and indoors, camera moves; changing between five open areas, one with 149 objects |
+| Turning buildings | Houses, inn, barn and farm by one, two and three quarters; read back from the saved tiles |
+| Doors | One in a house and one in its interior, both in the computed slots, linked both ways |
+| Transitions | Door to door (also of a turned building) and trigger to trigger, both ways, with arrival waypoints |
+| Whole jobs in one call | `place`, `new_area`, `shape_terrain`, `set_properties`, `edit_blueprint` (item with effects, creature, placeable), `write_conversation`, `make_script`, `link_areas` |
+| Creatures | Stats, tag, equipment, backpack, conversation |
+| Encounters | Drawn, with a spawn point |
+| Loot | Locked chest with items and random treasure |
+| Items | A copied weapon with its own name, tag, both descriptions and two effects with chosen strength |
+| The game's own scripts | Read; a changed copy of the default death script compiled and saved |
+| Merchants | Store placed, tag and prices changed |
+| Conversations | Lines, replies, condition ("Text Appears When"), action ("Actions Taken"), their parameters, animation, order |
+| Script wizard | The one in the conversation editor: a condition on class, item and variable, start to finish |
+| Journal, factions | One category with an entry; one faction |
+| Creature details | Skills, feats, spells, special abilities, portrait |
+| Factions table | Feelings between groups changed on the Advanced tab |
+| Lighting and weather | Light colors, wind, rain, fog, sky, always night |
+| Sounds, traps, waypoints | Placed; trap difficulty, patrol waypoint tags and map note text set |
+| Start location | Moved by placing it |
+| Item wizard | A magical sword, start to finish |
+| Creature wizard | A human fighter, start to finish |
+| Area size | New areas of 10x7 and 6x3; an area made larger one way and smaller the other, its links kept |
+| Area properties | Set while creating (rest, listening) and changed later (name, PvP, rest) |
+| Looks and tile lights | Head and hair color of a person; the light of one tile |
+| Verify Module | Run to the end (over a minute), its complaints read |
+| Find Instance, area statistics | Searched and read |
+| Export and import | A script exported to a chosen folder; import tried up to the page that lists what it would replace |
+| Warnings and questions | Read word for word, also the toolset's own drawn ones |
+| Scripts | Written, compiled, errors explained; attached to a module, area and placeable event and to dialogue |
+| Closing | With unsaved changes, both keeping and dropping them |
+| Previews | Pictures and videos, and their cleanup |
+
+## Built, not tried on the real toolset
+- Pressing Ctrl+Alt+End for real. The code behind it is tested with a simulated press.
+- Replacing the original module after your yes, or with `dont_ask.txt`: done with real module files, not yet at the end of a real session.
+- Real-mouse mode.
+- The CEP.
+- New tilesets in the game itself: light, fading walls, and walking up stairs and past buildings.
+- Linux: scripts written, never run with the real toolset.
+
+## Not done yet
+- Choosing monsters by level for a party, start to finish.
+- Opened and read, not finished: store, encounter, door, placeable, sound, trigger, waypoint and plot wizards; Rotate Area.
+- Item colors and shapes.
+- Starting the game to preview a module.
+
+<br>
+
+<div align="center">
+
+⬅️ [Tools](Tools)  ·  🏠 [Home](Home)  ·  [Working on it](Working-on-it) ➡️
+
+</div>

@@ -1,0 +1,92 @@
+<img src="images/header-Using-it.svg" alt="Using it: What to say, and what happens while it works" width="100%">
+
+**On this page:** [While it works](#while-it-works) · [Change your mind while it works](#change-your-mind-while-it-works) · [Fast mode](#fast-mode) · [The orange frame](#the-orange-frame) · [Hills, roads, caves and empty floors](#hills-roads-caves-and-empty-floors) · [Stop](#stop-ctrlaltend) · [Pictures and videos](#pictures-and-videos) · [Your module is safe](#your-module-is-safe) · [Teaching it](#teaching-it)
+
+---
+
+Close the toolset, then ask Claude for what you want in your own words. Start with a throwaway module. For example:
+
+1. `Open my module "test" in the Aurora toolset and tell me what is in it.`
+2. `Make a small 8x8 rural area with a pond and a house, and a cottage interior behind its door.`
+3. `Put a goblin warlord by the pond: level 9, handaxe and shield. Goblins should ambush players on the way.`
+4. `Lock a chest with low random treasure near him, DC 20.`
+5. `Give the guard a conversation that greets players differently the second time.`
+
+## While it works
+- You keep your mouse, keyboard and focus. The agent has its own blue cursor inside the toolset.
+- You can watch, cover the toolset with other windows, or play. Don't minimize it: the agent can't see it then.
+- Don't click in the toolset at the same time. Your click counts there, and gets in its way.
+- The toolset closes when Claude closes, and not before. The agent saves after each finished step, and
+  the server saves by itself every two minutes between steps. Both save the agent's copy, never your own module.
+
+## Change your mind while it works
+Just say so in the chat: Claude reads it before its next step and adjusts, as long as it is about the same module. If your program
+can't pass on messages in between, use `local_agent\tell.cmd`: type a line there and Claude gets it with its next answer.
+
+The toolset, and the area or editor you are in, stay open between requests. Ask if you want it closed.
+
+## Fast mode
+Say it in your request: "use fast mode", "quickly", "on autopilot". Nothing has to be switched on.
+
+<img src="images/fastmode.gif" alt="One run in fast mode with a clock: a new area, a hill, a pond, woods and a road, seven buildings, a magic sword, a script, a conversation, a captain, and people and lamps, all in 90 seconds" width="100%">
+
+- It is for that one request. Afterwards the normal pace is back; it also ends by itself after three minutes without a step.
+- Pauses go down to what the toolset itself needs, and the agent works without pictures unless something looks wrong.
+- What you left open, the agent decides, and tells you at the end.
+- Saving, checks, talking to it in between and Ctrl+Alt+End stay the same. It still asks before anything is deleted or overwritten.
+
+Take the normal pace when you want to watch closely and catch what you don't like.
+
+## The orange frame
+While the agent is in control, the toolset's windows have an orange frame. It goes away when you press Ctrl+Alt+End and when the agent's
+session ends. It is only a sign: clicks go through it.
+
+## Hills, roads, caves and empty floors
+You can ask for ground in plain words: "raise a hill there", "make the ground even", "lead a road up to it", "dig two rooms with a corridor".
+The agent first works out whether the tileset has tiles for it, and says so if not.
+
+The toolset strews rocks, bushes and rubble over new ground, and they can't be deleted. Ask for "an empty floor", and the agent swaps each tile for
+its plainest look. By hand: without a brush, Shift+right-click a tile until it is bare. Or click the same terrain on the same spot again and again.
+
+## Stop: Ctrl+Alt+End
+Works from any program, and stops everything at once, even halfway through a step. It stays stopped. To go on, tell Claude to
+continue. There is no key for that, so it never starts again by accident.
+
+## Pictures and videos
+Ask for a preview or a recording. They are small and low quality on purpose, but readable: a picture is about 50 KB, a
+100-second video about 150 KB. Videos are `.avif` files, which any browser plays. They go to `previews\`, are deleted after a
+day, and never take more than 20 files or 50 MB. Copy one elsewhere to keep it, or ask Claude to clear them all.
+
+## Your module is safe
+The agent works on `NAME_agent.mod`, a copy beside your module.
+
+```mermaid
+flowchart LR
+    Mine[("📦 Your module")] -- "is copied" --> Copy[("NAME_agent.mod")]
+    Agent["🤖 The agent"] -- "builds in" --> Copy
+    Copy --> Play{"🎮 You play it.<br>All fine?"}
+    Play -- "not yet" --> Agent
+    Play -- "yes" --> Backup["💾 Your module<br>is backed up"]
+    Backup --> Done[("✅ Replaced<br>by the copy")]
+    Done ~~~ Room[" "]
+    style Room fill:none,stroke:none
+```
+
+1. Play that copy in the game.
+2. If all is fine, say so: `I tested it, put it into my module.`
+3. The agent backs up your module, then replaces it with the copy.
+
+Don't want to be asked? Put an empty file `dont_ask.txt` in the main folder, beside `setup.cmd`. Then finished work goes into your
+module right away, still with a backup. More in [Safety](Safety).
+
+## Teaching it
+Edit the guides in `aurora_mcp\guides`: the agent reads them before each kind of task. It also keeps its own notes and
+replayable steps in `aurora_mcp\agent_data`.
+
+<br>
+
+<div align="center">
+
+⬅️ [Setup](Setup)  ·  🏠 [Home](Home)  ·  [Full tour](Full-tour) ➡️
+
+</div>

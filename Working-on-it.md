@@ -1,0 +1,75 @@
+<img src="images/header-Working-on-it.svg" alt="Working on it: For people who change the tool" width="100%">
+
+**On this page:** [Rules from the owner](#rules-from-the-owner) · [Patch notes](#patch-notes) · [Tests](#tests) · [Trying it on the real toolset](#trying-it-on-the-real-toolset) · [Pitfalls we hit](#pitfalls-we-hit) · [Updating the bundled packages](#updating-the-bundled-packages) · [Docs and wiki](#docs-and-wiki) · [Pitfalls of tables and drawn controls](#pitfalls-of-tables-and-drawn-controls)
+
+---
+
+For people and agents who continue this project. Read [How it works](How-it-works) first, then [Status](Status). If there is a
+`WISHLIST.md` beside the README, it holds what the owner wants. It is not in the repository.
+
+## Rules from the owner
+- Never take over their mouse, keyboard or focus, and no flickering or stray windows.
+- Try things only on the throwaway module `aurora_demo`.
+- Ask before touching a running game, and before running `connect.cmd`.
+- Never remove existing things unless asked.
+- Don't start the toolset in a way that outlives the server. It closes with Claude on purpose.
+
+## Patch notes
+Every update has a numbered note in `patchnotes`, which also goes into the wiki. `runtime\python.exe patchnotes\notes.py new "Short title"` starts the next one and
+links it to the one before. Write it for people who use the tool: what changed, and what it does for them. GitHub's check fails if code changed without a note.
+For something nobody notices, put `Patch-Notes: skip <the reason>` on a line of its own in the commit message.
+
+## Tests
+`test.cmd` runs everything; with names, only those: `test.cmd Tests.test_transitions`. They never open the toolset. Add a test
+for each fault you fix.
+
+GitHub runs them too, on each push (`.github\workflows`): setup, compiling, tests and doc links on Windows, the shell script and package
+checksums on Linux, the tests under Wine, and CodeQL.
+
+The tile maker has its own: `node --test "tools/test/*.test.js"` in `nwntilemaker`. After a change to how tiles are built, also run
+`node tools/regress.js ztf01 older.hak`: it compares a tileset with a `.hak` you built before. Nothing generated belongs in git.
+
+## Trying it on the real toolset
+Unit tests can't show whether the toolset accepts a click. Keep one server session open with an MCP client script (a
+`mcp.Client` over `stdio_client`), send it lists of tool calls, and stop at the first error. Always:
+
+1. Look at the picture after a step you haven't done before.
+2. End with `save_module` and a verify tool. "Done" only means that the click was sent.
+3. End with `close_toolset`. A session that is cut off makes the toolset ask about recovery next time.
+
+## Pitfalls we hit
+- **An object's right-click menu shows only "Focus on Object"** if its area isn't the one in front. Open the area first.
+- **Next in a wizard is greyed out** until everything on the page is chosen, such as a tileset.
+- **Tabs can be scrolled out of sight**, as in the conversation editor. `choose_tab` scrolls the row and checks which tab opened.
+- **Script boxes hold over 4,000 names.** Let Windows search them (`find_choice`), never read them all.
+- **OneDrive marks folders read-only**, so deleting needs `writable_then_again`.
+- **Palette folders look like blueprints.** "Area Transition" is a folder; "New Area Transition" in it is the thing to place.
+- **Several palette rows share a name.** Ask for `number`, don't guess.
+- **Menus without readable text** are listed as #1, #2 and so on.
+- **Conversation lines can't be moved by key.** Cut and paste puts a line last.
+- **Adding a faction** makes the next save rewrite many blueprints in today's format. Checked: no faction changed.
+- **A transition's arrival waypoint** may be made inside the trigger. `verify_transitions` reports it.
+
+## Updating the bundled packages
+Replace the files in `vendor\wheels` and run `py vendor\make_lock.py`. Each package keeps its own license inside its file.
+
+## Docs and wiki
+Edit the files in `docs\` and `aurora_mcp\guides\`. `docs\make_wiki.cmd` turns them into a GitHub wiki in `build\wiki`; the top of
+`docs\make_wiki.py` says how to publish it. `docs\wiki_look.py` holds the pages' names, order, icons and pictures: give a new page or guide a line there. A test fails if a link between docs is broken.
+
+## Pitfalls of tables and drawn controls
+- The offsets in `delphi.py` belong to this toolset version (v89.8193.37-17). After an update of the game, open Creature
+  Properties and compare `read_form` and `read_table` with the picture. If labels are gone, the offsets moved.
+- The feats grid never notices its own ticks. The summary box under it has the real list.
+- Row heights differ between grids. Tick boxes are at the left of their cell.
+- On the Spells tab the toolset answers one message per drawn picture (16 ms). `table_rows` therefore asks in parallel.
+- Clicking a row of a list may open a small typing box, and everything stays slow until that closes (`end_edit`).
+- Export writes its file only after the comments page, so `choose_file` can't always confirm it at once.
+
+<br>
+
+<div align="center">
+
+⬅️ [Status](Status)  ·  🏠 [Home](Home)
+
+</div>

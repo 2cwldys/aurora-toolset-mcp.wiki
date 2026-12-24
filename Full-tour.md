@@ -1,0 +1,345 @@
+<div align="center">
+
+<img src="images/banner.jpg" alt="A hamlet with a windmill, built by Claude in the Aurora toolset, under northern lights" width="100%">
+
+<br>
+
+<img src="images/badge_game.svg" alt="Neverwinter Nights: Enhanced Edition"> <img src="images/badge_toolset.svg" alt="Toolset 89.8193.37-17"> <img src="images/badge_mcp.svg" alt="MCP server"> <img src="images/badge_license.svg" alt="License: GPLv3">
+<br>
+<img src="images/badge_windows.svg" alt="Windows 11"> <img src="images/badge_python.svg" alt="Python 3.13 included"> <img src="images/badge_mouse.svg" alt="Your mouse stays yours"> <img src="images/badge_stop.svg" alt="Stop with Ctrl+Alt+End">
+
+**[Start](#-start)** · **[Fast mode](#-fast-mode)** · **[New tilesets](#-build-your-own-tilesets)** · **[See it work](#-see-it-work)** · **[What it can build](#-what-it-can-build)** · **[Local agent](#-no-claude-use-the-local-agent)** · **[Safety](#-safety)** · **[Documentation](#-documentation)** · **[Patch notes](Patch-notes)**
+
+</div>
+
+# Aurora toolset MCP
+
+Describe an area, a monster or a quest, and Claude builds it in **the Aurora toolset you already have**.<br>
+It uses the same windows, tiles and forms as you would.<br>
+The result is an ordinary module that you can open and change by hand.
+
+It works in the background with **its own cursor**, so your mouse and keyboard stay yours.<br>
+Watch it, talk to it while it works, or do something else.<br>
+An **orange frame** around the toolset shows that the agent is in control.
+
+<img src="images/collage.jpg" alt="Areas, interiors, characters and scripts, all made in the toolset" width="100%">
+
+**Things you can ask:**
+
+> *Make a small 8x8 rural area with a pond and a house, and a cottage interior behind its door.*
+
+> *Put a goblin warlord by the pond: level 9, handaxe and shield. Goblins should ambush players on the way.*
+
+> *Raise a hill in the north, lead a road up to it, and put a cave mouth into its side.*
+
+> *Give the guard a conversation that greets players differently the second time.*
+
+> *Make a longsword that deals cold damage, with a description that hints at its past.*
+
+> *When a goblin dies, its friends should flee. Change a copy of the default script for that.*
+
+> *Make a new tileset of a snowy village with timber houses, and build an area with it.*
+
+<img src="images/divider.svg" alt="" width="100%">
+
+## 🎬 See it work
+
+These are pictures from the real toolset, one after each step.
+
+<div align="center">
+
+### It builds
+
+<img src="images/building.gif" alt="Woods, a windmill, houses, a garden, a well and an orchard appear in a meadow; then the camera moves down to look at the hamlet by day and by night" width="640">
+
+### It turns buildings, and gives them doors and interiors
+
+<img src="images/buildings.gif" alt="A new 10 by 7 area; an inn is turned on the brush and placed, a barn, a farm, a house and a well follow; the inn gets a door, an interior and a link between both doors" width="640">
+
+<sub>You name the size of an area. Its properties and size can be changed later too.</sub>
+
+### It links areas
+
+<img src="images/transition.gif" alt="A transition zone is painted at the edge of the village and one at the edge of the meadow; both get a tag, are linked both ways, and players arrive beside the zone" width="640">
+
+### It writes scripts, and fixes its mistakes
+
+<img src="images/script.gif" alt="A script is written, fails to compile because of a missing semicolon, is fixed, and compiles" width="640">
+
+<sub>The missing semicolon was put in on purpose, to show what happens.</sub>
+
+### It makes items
+
+<img src="images/item.gif" alt="A plain longsword gets a new name, an enhancement bonus, cold damage and two descriptions, and starts to glow with frost" width="640">
+
+### It equips characters
+
+<img src="images/character.gif" alt="A copy of a guard gets full plate, a shield, the frost sword, a name, a portrait and a better Spot skill" width="640">
+
+### It writes conversations
+
+<img src="images/conversation.gif" alt="Lines and replies are added in the conversation editor, and a reply gets a script" width="640">
+
+</div>
+
+<img src="images/divider.svg" alt="" width="100%">
+
+## 🏰 What it can build
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🌲 Areas**<br>
+Outdoors, interiors and caves, hills, water, roads, buildings, lighting, weather, sounds
+
+**🚪 Ways between them**<br>
+Doors and transitions, linked in both directions
+
+**🧙 Creatures**<br>
+Classes, skills, feats, spells, equipment, portraits, colors, factions
+
+**🐺 Encounters**<br>
+Ambushes with their own spawn points
+
+</td>
+<td width="50%" valign="top">
+
+**💎 Loot and shops**<br>
+Items with their own names, effects and descriptions, locked chests, traps, random treasure, merchants
+
+**📜 Stories**<br>
+Conversations with conditions, actions and script parameters, and journal entries
+
+**🧩 Scripts**<br>
+Written, compiled and attached to events, errors explained; changes to the game's default scripts too
+
+**🔎 The original game as an example**<br>
+Searches the game's own scripts and tables to see how something was done
+
+**🧱 New tilesets**<br>
+Made from nothing, with [your own buildings from Blender](#-build-your-own-tilesets)
+
+**📦 Files**<br>
+Exports to the folder you name, and tells you the full path
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%"><img src="images/creature.jpg" alt="Creature Properties of the Meadow Guard, a human fighter"></td>
+<td>
+
+### It reads the windows
+Fields, lists, tables and warnings are read as text, not guessed from pictures. It scrolls through long lists by itself.
+
+### It checks its work
+After saving, it reads the module file again to see that what you asked for is in there.
+
+*This guard was made with the toolset's own Creature Wizard.*
+
+</td>
+</tr>
+</table>
+
+> [!NOTE]
+> These steps were done in the real toolset, and most were confirmed in the saved module.<br>
+> [Status](Status) lists exactly what is proven.
+
+<img src="images/divider.svg" alt="" width="100%">
+
+## 🚀 Start
+
+**You need:** Windows, Neverwinter Nights: Enhanced Edition with its toolset, and Claude Code or [Claude Desktop](Setup).<br>
+**On Linux:** there are [experimental scripts](Linux).
+
+1. Download this repository and run **`setup.cmd`**. It needs no internet and no administrator rights.
+2. Run **`connect.cmd`**, then start a new Claude session.
+3. Close the toolset and ask:
+
+   ```text
+   Open my module "test" in the Aurora toolset and tell me what is in it.
+   ```
+
+> [!TIP]
+> **Changed your mind?** Just say so while it works, and it adjusts.<br>
+> **Ctrl+Alt+End** stops it at once, from any program, until you tell it to go on.
+
+## ⚡ Fast mode
+
+Don't want to watch, just want it done? **Say so in your request:**
+
+> *Use **fast mode**: a village with six houses, a well, and a road to the gate.*
+
+> ***Quickly** give all three guards a shield and a greeting.*
+
+<div align="center">
+
+<img src="images/fastmode.gif" alt="One run in fast mode with a clock: a new area, a hill, a pond, woods and a road, seven buildings, a magic sword, a script, a conversation, a captain, and people and lamps, all in 90 seconds" width="100%">
+
+<sub>One run without a cut: a village, a sword, a script, a conversation and the people for it, in 90 seconds. Every step was saved and checked.</sub>
+
+</div>
+
+There is nothing to switch on. It lasts for that one request, then the normal pace is back.
+
+| | Normal | Fast mode |
+|---|---|---|
+| **Good for** | Watching, and changing your mind on the way | Getting results |
+| **Pace** | Short pauses, so you can follow | As fast as the toolset itself can go |
+| **Open details** | It may ask you | It decides, and tells you at the end |
+| **Checks and saving** | Yes | Yes, the same |
+
+It still asks before anything is deleted or overwritten.<br>
+You can still talk to it, and **Ctrl+Alt+End** still stops it at once.
+
+<details>
+<summary><b>How long things take in fast mode</b></summary>
+<br>
+
+Measured on one PC, each saved and checked:
+
+| Job | Seconds |
+|---|---|
+| A hill, a pond, woods and a road up the hill | 10 |
+| Two cave rooms and a corridor between them | 13 |
+| A sword with a name, a description and three effects | 8 |
+| New name, strength and conversation for a creature | 4 |
+| A conversation of eight lines with a condition and an action | 9 |
+| A script: written, compiled and saved | 4 to 7 |
+
+The agent's own thinking comes on top.
+
+</details>
+
+## 🧱 Build your own tilesets
+
+Nothing fits your world? **Build a tileset from scratch, and the agent uses it in the toolset right away.**
+
+> *Make a tileset of a green village with a cottage and a stone watchtower. Then build a small village with it.*
+
+<img src="images/tileset.jpg" alt="A cottage and a watchtower modeled in Blender, and the same buildings placed in the Aurora toolset with a road" width="100%">
+
+1. **It designs the tileset:** ground, walls, doors, roads, cliffs with stairs, colors and textures.
+2. **It models the buildings in Blender,** or you give it your own `.glb` files.
+3. **It builds and checks** hundreds of details in seconds, and looks at the pictures.
+4. **It puts the tileset into your module,** makes an area with it, and places the buildings.
+
+The result is an ordinary `.hak` file that works without this project.
+
+**You need:** [Node.js](https://nodejs.org) 22 or later and [Blender](https://www.blender.org) 4.2 or later (tested with 5.3). Then run **`nwntilemaker\setup.cmd`** once.<br>
+**To let the agent model by itself:** connect a Blender tool, with [three commands](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/submodules#set-up-rust-blender-mcp).<br>
+**By hand, and all details:** see the [tile maker](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/nwntilemaker).
+
+Finished tilesets are in `nwntilemaker\export`.<br>
+Everything you make stays on your computer: git ignores your models, pictures and tilesets.
+
+**The tile maker was made by Gryphoth,** and is published here with his permission. Thank you!
+
+<img src="images/divider.svg" alt="" width="100%">
+
+## 🏠 No Claude? Use the local agent
+
+A model on **your own computer** can use the same tools, with no account and no usage limit.<br>
+You talk to it in a terminal. It is smaller than Claude, so give it smaller tasks.
+
+```text
+❯ Add a goblin camp north of the pond
+● I'll open the module and look at the meadow first.
+  › Opens the module test
+  › Brings goblinmeadow into view
+❯ make it three tents, not two
+  Noted, for the next step.
+```
+
+1. In the folder `local_agent`, run **`install_agent.cmd`**. It looks at your graphics card, advises a model and asks once.
+2. Run **`agent.cmd`** there, and type what you want.
+
+Everything stays in that folder: a private copy of [Ollama](https://ollama.com), which runs the model, and the model itself.<br>
+Nothing is installed into Windows. `install_agent.cmd --remove` deletes it all again.
+
+| Your graphics memory | Model | Download, plus 1.8 GB for Ollama |
+|---|---|---|
+| 4 to 8 GB | `qwen3.5:4b` | 3.3 GB |
+| 12 to 16 GB | `qwen3.5:9b` | 6.6 GB |
+| 24 GB or more | `qwen3.8:27b` | 18 GB |
+
+On a 16 GB card, the first two each opened a module and did three requests in under a minute.<br>
+The 4B needs about 5 GB, so it is slower on a 4 GB card. The 27B is not tried yet.
+
+- **Same stop key:** Ctrl+Alt+End, or Esc in its window.
+- **Say several things at once,** or while it works. It does them all, and the program checks that none was forgotten.
+- **[Fast mode](#-fast-mode)** works here too: say "quickly", or type `/fast` before a request.
+- **It saves often,** into its own copy of your module.
+- **Long talks don't end:** the older part becomes a summary. `/resume` goes on with your last talk.
+- **It cleans up after itself:** talks stay on your computer, at most 10 of them, for at most 30 days.
+
+It is new: check its work. More in [The local agent](Local-agent).
+
+<img src="images/divider.svg" alt="" width="100%">
+
+## 🔧 How it works
+
+```mermaid
+flowchart LR
+    You(["🧑 You"]) -- "plain words" --> Agent["🤖 Claude or<br>the local agent"]
+    Agent -- "tools" --> Server["Aurora toolset MCP"]
+    Server -- "its own clicks and keys" --> Toolset["Aurora toolset"]
+    Toolset -- "text and pictures" --> Server
+    Toolset -- "saves" --> Module[("NAME_agent.mod")]
+    Module -- "is read to check the result" --> Server
+    Module ~~~ Room[" "]
+    style Room fill:none,stroke:none
+```
+
+Its clicks and keys go to the toolset only, not through your real mouse. More in [How it works](How-it-works).
+
+## 🔒 Safety
+
+- **It works on a copy,** `NAME_agent.mod`, and backs that up each time.
+- **You test first.** It asks if you played the copy and all is fine before it replaces your own module, and keeps a backup.
+- **Rather not be asked?** Put an empty file `dont_ask.txt` beside `setup.cmd`, and it just keeps going.
+- **Questions are read, not clicked away.** It is told to ask you before anything is overwritten or deleted.
+- **The server makes no internet connections.** Claude still sees the text and pictures it is shown.
+- **With the local agent,** even those stay on your computer.
+
+The limits are in [Safety](Safety).
+
+## 📚 Documentation
+
+| For builders | For people and agents who continue this project |
+|---|---|
+| [Setup](Setup) | [How it works](How-it-works) |
+| [Using it](Using-it) | [Working on it](Working-on-it) |
+| [The local agent](Local-agent) | [Status](Status) |
+| [Safety](Safety) | |
+| [Linux](Linux) | [Tile maker](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/nwntilemaker) |
+
+**[Patch notes](Patch-notes)** tell what each update changed and what it does for you.
+
+All of it, with the agent's guides and a list of all tools, is in the **[wiki](https://github.com/2cwldys/aurora-toolset-mcp/wiki)**.
+
+<img src="images/divider.svg" alt="" width="100%">
+
+<div align="center">
+
+[GPLv3](https://github.com/2cwldys/aurora-toolset-mcp/blob/main/LICENSE). The bundled packages in `vendor` and the projects in `submodules` keep their own licenses.<br>
+Tile maker by **Gryphoth** · [rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) by EL4CTEO · [baku](https://github.com/anomalyco/baku) by anomalyco<br>
+[NWNEEGameData](https://github.com/Finaldeath/NWNEEGameData) and [nwscript_utility_scripts](https://github.com/Finaldeath/nwscript_utility_scripts) by Finaldeath<br>
+[nwnexplorer](https://github.com/virusman/nwnexplorer) by Edward T. Smith and the Open Knights Consortium, kept by virusman<br>
+Whose work is what, and what each license asks: [submodules](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/submodules)
+
+<sub>A fan project, not made or endorsed by BioWare, Beamdog or Anthropic.<br>
+Neverwinter Nights and the Aurora toolset belong to their owners.</sub>
+
+</div>
+
+<br>
+
+<div align="center">
+
+⬅️ [Using it](Using-it)  ·  🏠 [Home](Home)  ·  [The local agent](Local-agent) ➡️
+
+</div>
