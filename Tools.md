@@ -4,7 +4,7 @@
 
 ---
 
-All 75 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
+All 82 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
 
 Click a name for the details.
 
@@ -88,7 +88,9 @@ Click a name for the details.
 |---|---|
 | [`calibrate_view`](#calibrate_view) | Tell the server where the area's four grid corners are in the picture, so click_world can hit exact positions |
 | [`click_world`](#click_world) | Click positions in the area with the brush or object already chosen in the palette |
-| [`describe_tileset`](#describe_tileset) | Terrain, crosser and building group names of a tileset resref such as 'ttr01', from the module's haks or the base game |
+| [`list_tilesets`](#list_tilesets) | Every tileset of the game and of the open module's haks, in a line each |
+| [`describe_tileset`](#describe_tileset) | What an existing tileset can do and how it is meant to be used |
+| [`original_areas`](#original_areas) | How the game's own makers used a tileset |
 | [`area_map`](#area_map) | The ground of a SAVED area as text maps, north at the top |
 | [`list_door_slots`](#list_door_slots) | Where doors can stand in a SAVED area |
 | [`verify_terrain`](#verify_terrain) | Check saved terrain |
@@ -120,6 +122,11 @@ Click a name for the details.
 |---|---|
 | [`list_custom_content`](#list_custom_content) | Installed haks, tlks and erfs, and which ones the saved module uses, in priority order |
 | [`install_custom_content`](#install_custom_content) | Copy .hak, .tlk, .erf and .bmu files from a folder, .zip or file the user named into the game's folders |
+| [`look_in_hak`](#look_in_hak) | What an installed hak holds |
+| [`read_2da`](#read_2da) | Read a .2da table as the game would use it |
+| [`change_2da`](#change_2da) | Change rows of a .2da table or add new ones, and put the whole table into a hak of your own |
+| [`make_hak`](#make_hak) | Make a hak of your own, or add and remove files in one you made |
+| [`change_tileset`](#change_tileset) | Make a new tileset based on an existing one, or change an existing one, and put it into a hak of your own |
 | [`make_tileset`](#make_tileset) | Make a new tileset from nothing with the tile maker, check it, and show it |
 | [`use_tileset`](#use_tileset) | Put a finished tileset into the open module |
 | [`add_haks`](#add_haks) | Add installed haks to the open module by name, the highest first, save, and check |
@@ -140,7 +147,7 @@ Click a name for the details.
 ### guide
 
 ```python
-guide(topic: Literal['start', 'terrain', 'areas', 'transitions', 'objects', 'monsters', 'creatures', 'encounters', 'loot', 'items', 'module', 'conversations', 'custom_content', 'scripts', 'nwscript', 'events', 'recipes'])
+guide(topic: Topic)
 ```
 
 How to do one kind of task. Read 'start' first; it also lists saved skills and notes.
@@ -637,23 +644,44 @@ outline=true draws a trigger or encounter: the spots are its corners in order, a
 turns rotates a feature or building before it is placed, in quarter turns counterclockwise: one spot, mode 'tile'.
 button "right" lowers the ground with the Raise/Lower brush. On raised ground give z, its height in meters, with each spot.
 
+### list_tilesets
+
+```python
+list_tilesets(contains: str = '')
+```
+
+Every tileset of the game and of the open module's haks, in a line each: its code such as ttr01, name, indoors or outdoors, kinds of
+ground, number of buildings. contains: only those with this word in that line, such as "Water", "indoors" or "castle". Use it to choose.
+
 ### describe_tileset
 
 ```python
-describe_tileset(tileset: str)
+describe_tileset(tileset: str, what: str = '', pictures: bool = False)
 ```
 
-Terrain, crosser and building group names of a tileset resref such as 'ttr01', from the module's haks or the
-base game.
+What an existing tileset can do and how it is meant to be used: which kinds of ground can lie side by side, hills, where roads, streams,
+walls and corridors can run, and every building with its size, doors and the ground it needs. tileset: its code such as 'ttr01', or its name.
+what: only buildings with this word or in this folder, such as "Barn". pictures shows them from above, to choose by look.
+
+### original_areas
+
+```python
+original_areas(tileset: str, show: str = '', contains: str = '')
+```
+
+How the game's own makers used a tileset: lists the areas of the original campaigns made with it, by name and size. show = one of
+these names shows it from above, with its ground, roads, buildings and furniture, as an example to learn from. contains: only names with this word, such
+as "inn". Look at one or two before you design an area in a tileset you don't know. Nothing is copied into the module.
 
 ### area_map
 
 ```python
-area_map(area: str)
+area_map(area: str, picture_too: bool = False)
 ```
 
 The ground of a SAVED area as text maps, north at the top: terrain and height at every corner, and the roads, streams and walls
-tile by tile. Also its features and buildings, with their quarter turns counterclockwise.
+tile by tile. Also its features and buildings, with their quarter turns counterclockwise. picture_too adds the whole area from above, with
+its doors (yellow), creatures (red) and placeables (white).
 
 ### list_door_slots
 
@@ -792,6 +820,57 @@ install_custom_content(source: str)
 Copy .hak, .tlk, .erf and .bmu files from a folder, .zip or file the user named into the game's folders. Never
 overwrites. This makes them available; adding them to the module is done in Module Properties.
 
+### look_in_hak
+
+```python
+look_in_hak(hak: str, contains: str = '')
+```
+
+What an installed hak holds: its tilesets, which rows its .2da tables change compared with the game, which files of the game it replaces,
+and what it fights over with the module's other haks (only the highest one counts). contains: list the files with this in their name.
+
+### read_2da
+
+```python
+read_2da(table: str, contains: str = '', rows: list[int] | None = None, columns: list[str] | None = None)
+```
+
+Read a .2da table as the game would use it: from the open module's haks in their order, else the game's own. Says where it is from, and
+which other haks have a version that loses. contains: only rows with this text. rows: [first, last]. columns: only these.
+Example: read_2da("placeables", contains="barrel", columns=["Label", "ModelName"]).
+
+### change_2da
+
+```python
+change_2da(table: str, changes: list[Row], hak: str)
+```
+
+Change rows of a .2da table or add new ones, and put the whole table into a hak of your own; read guide('haks') first. It starts from the version
+the module uses now, so nothing of its haks is lost. A hak made by someone else is never changed: give a new name, then add_haks puts it into the
+module. Example: change_2da("appearance", [{"row": "new", "copy_of": 6, "set": {"LABEL": "Frost_Giant_King", "WALKDIST": 1.8}}], "my_rules").
+
+### make_hak
+
+```python
+make_hak(hak: str, files: list[str] | None = None, remove: list[str] | None = None)
+```
+
+Make a hak of your own, or add and remove files in one you made. files: full paths of files or folders, or a file of another installed hak as
+"other_hak > plc_x01.mdl" (ask the user whether its maker allows that). A hak made by someone else is never changed. Then add_haks.
+
+### change_tileset
+
+```python
+change_tileset(base: str, hak: str, add: list[Added] | None = None, hide: list[str] | None = None, code: str | None = None, title: str | None = None, pictures: dict[str, str | list[float]] | None = None)
+```
+
+Make a new tileset based on an existing one, or change an existing one, and put it into a hak of your own; read guide('tilesets') first.
+add: buildings from other tilesets, [{"from": "village_green", "what": ["Cottage"], "ground": {"Floor": "Grass"}}]. from is a hak made with
+make_tileset, an installed hak, or a tileset's code; without what it adds all; ground only if the base has no such ground. hide: buildings to
+take out of the palette. pictures: a new look for the ground, {"ttr01_grass02": [1.3, 0.8, 0.4]} to tint it red, green, blue, or a picture file.
+With code (3 to 8 letters and digits, such as "myr01") and title it becomes a new tileset beside the old one. Without them the base itself gets
+the change, in this module only: its areas stay as they are and can use the new buildings. Then add_haks([hak], on_top=True).
+
 ### make_tileset
 
 ```python
@@ -816,11 +895,11 @@ toolset then builds the whole module again, which can take minutes. After that n
 ### add_haks
 
 ```python
-add_haks(haks: list[str])
+add_haks(haks: list[str], on_top: bool = False)
 ```
 
 Add installed haks to the open module by name, the highest first, save, and check. They go below the ones it already
-uses. A tileset in one of them can then be used with new_area.
+uses, or above them with on_top: the higher one wins if both have the same file. A tileset in one of them can then be used with new_area.
 
 ### verify_custom_content
 

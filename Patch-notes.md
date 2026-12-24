@@ -11,6 +11,7 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 15 | 2026-12-24 | [Every tileset, understood and changeable](Update-0015) |
 | 14 | 2026-12-23 | [A wiki you can find your way in](Update-0014) |
 | 13 | 2026-12-23 | [The docs as a wiki](Update-0013) |
 | 12 | 2026-12-23 | [It looks up how the original game does it](Update-0012) |

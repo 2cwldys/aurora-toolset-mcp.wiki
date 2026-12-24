@@ -134,7 +134,8 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🌲 | [Areas](Guide-areas) | New areas, doors, triggers, waypoints and sounds |
 | ⛰️ | [Terrain](Guide-terrain) | Hills, water, roads, caves and buildings |
 | 🚪 | [Transitions](Guide-transitions) | Ways between areas, linked in both directions |
-| 🧱 | [New tilesets](Guide-tilesets) | Your own tiles and buildings, made from nothing |
+| 🧱 | [New and changed tilesets](Guide-tilesets) | From nothing, based on an existing one, or changed |
+| 🗃️ | [Haks and 2da tables](Guide-haks) | Look into them, change rows, make your own |
 | 📦 | [Custom content](Guide-custom-content) | CEP, haks, and files to share |
 | | **Who lives there** | |
 | 🪑 | [Placing objects](Guide-objects) | People, furniture, doors, sounds and stores |
@@ -156,9 +157,9 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
+- [Update 15: Every tileset, understood and changeable](Update-0015)
 - [Update 14: A wiki you can find your way in](Update-0014)
 - [Update 13: The docs as a wiki](Update-0013)
-- [Update 12: It looks up how the original game does it](Update-0012)
 - 📰 [All patch notes](Patch-notes)
 
 ## For the curious

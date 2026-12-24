@@ -17,7 +17,8 @@
 🌲 [Areas](Guide-areas)<br>
 ⛰️ [Terrain](Guide-terrain)<br>
 🚪 [Transitions](Guide-transitions)<br>
-🧱 [New tilesets](Guide-tilesets)<br>
+🧱 [New and changed tilesets](Guide-tilesets)<br>
+🗃️ [Haks and 2da tables](Guide-haks)<br>
 📦 [Custom content](Guide-custom-content)<br>
 
 </details>
@@ -66,6 +67,7 @@
 <details>
 <summary><b>Each update</b></summary>
 
+[15: Every tileset, understood and changeable](Update-0015)<br>
 [14: A wiki you can find your way in](Update-0014)<br>
 [13: The docs as a wiki](Update-0013)<br>
 [12: It looks up how the original game does it](Update-0012)<br>

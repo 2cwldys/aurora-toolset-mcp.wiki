@@ -17,7 +17,7 @@ A module uses .hak files (models, tilesets, 2da tables) and at most one custom .
    of ready-made blueprints: File > Import. Read any overwrite warning.
 
 - Don't remove a hak that the module still uses. Missing content can crash the toolset or the game.
-- Two packs that change the same 2da need a merge hak. Tell the user; adding both is not enough.
+- Two packs that change the same 2da need a merge hak: adding both is not enough. `look_in_hak` shows such fights, guide `haks` how to solve them.
 - A pack that can't be found in the dropdown is usually in the wrong folder.
 
 ## Export and import (.erf)
@@ -36,6 +36,6 @@ A module uses .hak files (models, tilesets, 2da tables) and at most one custom .
 
 <div align="center">
 
-⬅️ [New tilesets](Guide-tilesets)  ·  🏠 [Home](Home)  ·  [Placing objects](Guide-objects) ➡️
+⬅️ [Haks and 2da tables](Guide-haks)  ·  🏠 [Home](Home)  ·  [Placing objects](Guide-objects) ➡️
 
 </div>

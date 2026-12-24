@@ -33,6 +33,6 @@ It can't tell whether a doorway is blocked. Walk the route in the game, or say i
 
 <div align="center">
 
-⬅️ [Terrain](Guide-terrain)  ·  🏠 [Home](Home)  ·  [New tilesets](Guide-tilesets) ➡️
+⬅️ [Terrain](Guide-terrain)  ·  🏠 [Home](Home)  ·  [New and changed tilesets](Guide-tilesets) ➡️
 
 </div>
