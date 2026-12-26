@@ -1,67 +1,22 @@
 <img src="images/banner.jpg" alt="Aurora toolset MCP" width="100%">
 
+[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_setup_tall.webp"><img src="images/sign_setup.webp" alt="A wooden sign: Set it up" title="Install it and connect it to Claude" width="25%"></picture>](Setup)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_words_tall.webp"><img src="images/sign_words.webp" alt="A wooden sign: What to say" title="Your own words, and what happens then" width="25%"></picture>](Using-it)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_previewer_tall.webp"><img src="images/sign_previewer.webp" alt="A wooden sign: See it first" title="Walk through everything before it is made, change it, say yes or no" width="25%"></picture>](See-it-first)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_control_tall.webp"><img src="images/sign_control.webp" alt="A wooden sign: Stay in control" title="Stop it at once, tell it something, take a step back" width="25%"></picture>](Stay-in-control)
+
+[<img src="images/tavern_door.webp" alt="The door: come in, and set it up" title="The door: come in, and set it up" width="14.5089%">](Setup)[<img src="images/tavern_guard.webp" alt="The guard: how your module stays safe" title="The guard: how your module stays safe" width="19.1220%">](Safety)[<img src="images/tavern_fire.webp" alt="The fire: an agent at home, on your own computer" title="The fire: an agent at home, on your own computer" width="10.6399%">](Local-agent)[<img src="images/tavern_table.webp" alt="The big table: what people say to it, and what happens then" title="The big table: what people say to it, and what happens then" width="25.7440%">](Using-it)[<img src="images/tavern_bar.webp" alt="The bar: what would you like?" title="The bar: what would you like?" width="29.9851%">](What-you-can-build)
+
+[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_tour_tall.webp"><img src="images/sign_tour.webp" alt="A wooden sign: The full tour" title="Everything it can do, in moving pictures" width="25%"></picture>](Full-tour)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_build_tall.webp"><img src="images/sign_build.webp" alt="A wooden sign: What you can build" title="Each area by itself, with pictures and step by step" width="25%"></picture>](What-you-can-build)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_journeys_tall.webp"><img src="images/sign_journeys.webp" alt="A wooden sign: Journeys" title="From the first sentence to something finished" width="25%"></picture>](Journeys)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_news_tall.webp"><img src="images/sign_news.webp" alt="A wooden sign: What is new" title="What each update changed, and what it does for you" width="25%"></picture>](Patch-notes)
+
+[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_inside_tall.webp"><img src="images/sign_inside.webp" alt="A wooden sign: How it is built" title="The engine, its libraries, and why they are like that" width="25%"></picture>](How-it-is-built)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_lessons_tall.webp"><img src="images/sign_lessons.webp" alt="A wooden sign: Lessons for agents" title="Tasks with solutions, for Claude and local agents" width="25%"></picture>](Lessons-for-agents)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_pitfalls_tall.webp"><img src="images/sign_pitfalls.webp" alt="A wooden sign: Pitfalls" title="What went wrong once, and what keeps it away" width="25%"></picture>](Pitfalls)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_part_tall.webp"><img src="images/sign_part.webp" alt="A wooden sign: Take part" title="Give something back, or make it your own" width="25%"></picture>](Take-part)
+
 <div align="center">
 
-<img src="images/wiki_book.webp" alt="A giant book with a golden goblet, scrolls, ink and quill, and coins" width="300">
-
-### Say what you want. It is built in the real Aurora toolset.
+### Come in and sit down by the fire. Say what you want, and it is built in the real Aurora toolset.
 
 It works in the background with its own cursor, so your mouse and keyboard stay yours.
 
-**[🚀 Set it up](Setup)**  ·  **[💬 What to say](Using-it)**  ·  **[🎬 Take the full tour](Full-tour)**
+<sub>Every sign is a door, and so are the people: ask the guard about safety, the bar about what you can have, and the big table about what others say.</sub>
 
 </div>
-
-## Where do you want to go?
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-[<img src="images/card-Setup.svg" alt="Setup" width="100%">](Setup)
-
-**[Setup](Setup)**<br>Install it and connect it to Claude
-
-</td>
-<td width="33%" valign="top" align="center">
-
-[<img src="images/card-Using-it.svg" alt="Using it" width="100%">](Using-it)
-
-**[Using it](Using-it)**<br>What to say, and what happens while it works
-
-</td>
-<td width="33%" valign="top" align="center">
-
-[<img src="images/card-Full-tour.svg" alt="Full tour" width="100%">](Full-tour)
-
-**[Full tour](Full-tour)**<br>Everything it can do, in moving pictures
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center">
-
-[<img src="images/card-Local-agent.svg" alt="The local agent" width="100%">](Local-agent)
-
-**[The local agent](Local-agent)**<br>A model on your own computer, without a usage limit
-
-</td>
-<td width="33%" valign="top" align="center">
-
-[<img src="images/card-Safety.svg" alt="Safety" width="100%">](Safety)
-
-**[Safety](Safety)**<br>How your module stays safe, and where the limits are
-
-</td>
-<td width="33%" valign="top" align="center">
-
-[<img src="images/card-Tools.svg" alt="Tools" width="100%">](Tools)
-
-**[Tools](Tools)**<br>Every tool the agent has, and what it does
-
-</td>
-</tr>
-</table>
 
 ## Your first area in four steps
 
@@ -73,7 +28,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | **4** | Play the copy it made. If all is fine, tell it to put it into your module | [Safety](Safety) |
 
 > [!TIP]
-> Changed your mind? Just say so while it works. **Ctrl+Alt+End** stops it at once, from any program.
+> Changed your mind? Just say so while it works. **Ctrl+Alt+End** stops it at once, from any program: [Stay in control](Stay-in-control).
 
 ## See it work
 
@@ -128,7 +83,39 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 </tr>
 </table>
 
-## Guides, by what you want to build
+## What is new
+
+- [Update 298: Checks that have nothing to do with a change stay away](Update-0298)
+- [Update 297: What is new is explained in the wiki with the same update](Update-0297)
+- [Update 296: Long pages with pictures, for you and as lessons for agents](Update-0296)
+- [Update 295: The wiki is an inn by the fire](Update-0295)
+- [Update 294: Three small things on the preview page](Update-0294)
+- 📰 [All patch notes](Patch-notes)
+
+## Where do you want to go?
+
+<img src="images/wiki_book.webp" alt="A giant book with a golden goblet, scrolls, ink and quill, and coins" width="240" align="right">
+
+| | What is there |
+|---|---|
+| [Set it up](Setup) | Install it and connect it to Claude |
+| [What to say](Using-it) | Your own words, and what happens then |
+| [See it first](See-it-first) | Walk through everything before it is made, change it, say yes or no |
+| [Stay in control](Stay-in-control) | Stop it at once, tell it something, take a step back |
+| [The full tour](Full-tour) | Everything it can do, in moving pictures |
+| [What you can build](What-you-can-build) | Each area by itself, with pictures and step by step |
+| [Journeys](Journeys) | From the first sentence to something finished |
+| [What is new](Patch-notes) | What each update changed, and what it does for you |
+| [How it is built](How-it-is-built) | The engine, its libraries, and why they are like that |
+| [Lessons for agents](Lessons-for-agents) | Tasks with solutions, for Claude and local agents |
+| [Pitfalls](Pitfalls) | What went wrong once, and what keeps it away |
+| [Take part](Take-part) | Give something back, or make it your own |
+| [Safety](Safety) | How your module stays safe, and where the limits are |
+| [The local agent](Local-agent) | A model on your own computer, without a usage limit |
+| [Tools](Tools) | Every tool the agent has, and what it does |
+
+<details>
+<summary><b>Every guide, by what you want to build</b></summary>
 
 | | Guide | What is in it |
 |:---:|---|---|
@@ -184,12 +171,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🤝 | [A helper of your own](Guide-helper) | Your local model does small jobs for Claude, without credits |
 | 🐧 | [A server with NWNX](Guide-nwnx) | More functions and events for a server on Linux |
 
-## What is new
-
-- [Update 294: Three small things on the preview page](Update-0294)
-- [Update 293: "At the bar" and "by the hearth" are found, and a bar is no barrel](Update-0293)
-- [Update 292: The wiki keeps up with every update](Update-0292)
-- 📰 [All patch notes](Patch-notes)
+</details>
 
 ## For the curious
 

@@ -1,11 +1,5 @@
 <img src="images/header-Guide-tilesets.svg" alt="New and changed tilesets: From nothing, based on an existing one, or changed" width="100%">
 
-<div align="center">
-
-<img src="images/tileset.jpg" alt="A cottage and a watchtower modeled in Blender, and the same buildings placed in the Aurora toolset with a road" width="640">
-
-</div>
-
 > [!NOTE]
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.

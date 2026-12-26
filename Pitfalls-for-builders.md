@@ -651,6 +651,19 @@ What an agent can step into while it builds a module is in the guide [pitfalls](
 - Export writes its file only after the comments page, so `choose_file` can't always confirm it at once.
 
 ## Git, patch notes and GitHub
+- **A file is nobody's, although a job looks at it** (`test_what_changed.py`): the lines `covers` of all jobs were thrown together before the question, so what one job leaves out with a `!` was left
+  out for all. Each line counts by itself. And a test of the code makes up its own page instead of reading a real one, or its job has to run whenever that page changes. Test:
+  `test_each_file_of_the_project_is_somebody_s`.
+- **A check of a copy looks at the pages of the original** (`make_wiki.py`): the bundled Python has the folder `aurora_mcp` of its own project on its path. In the copy that the harness makes, `import
+  study` took the module of the original, and with it that one's pages. A program puts its own folder before all others: `sys.path.insert(0, ...)`, never `append`. Test:
+  `test_the_wiki_is_made_from_its_own_copy`.
+- **The preview of a page from GitHub's interface shows a picture without its version for phones** (`make_wiki.py`): that interface takes `<picture>` inside of a link apart, the website keeps it
+  whole. Before you mend something that is right, look at a page that is online. There is no test for it: only the live page shows it.
+- **Several pictures side by side in the wiki have gaps, or steps of one point between them** (`wiki_tavern.py`, `room`): a space or a new line between two links is a gap, and widths in rounded
+  percent make each picture a little higher or lower than the next. Put them side by side without anything between them, with a width that is their exact share of the points, and give all of them the
+  same height. Test: `test_the_inn_has_a_door_behind_every_sign`.
+- **A sign on the front page of the wiki has no picture on a phone** (`wiki_tavern.py`, `signs`): GitHub shows Home under another address than all other pages. It mends the address of a link and of a
+  picture there, but not `srcset`, which holds the version for phones. That one needs the whole address of the repository. Test: `test_the_inn_has_a_door_behind_every_sign`.
 - **A test is red only on Linux: "File not found"** (`harness.py`, `unasked`): under Wine there is no git. The check that asks for `skipUnless(shutil.which("git"))` saw `subprocess.run(["git", ..])`,
   but not a call through `harness.git`. It sees both now. Test: `test_a_test_asks_whether_git_is_there`.
 - **The wiki is two hundred and sixty updates behind** (`workflow_harness/wiki.py`): publishing it was four steps by hand, left for the end. `harness.py ship` does it now once `main` is green. A fresh

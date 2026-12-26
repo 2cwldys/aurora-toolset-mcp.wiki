@@ -32,6 +32,6 @@ The page is easier to follow: you see at once who is new, what each step makes, 
 
 <div align="center">
 
-⬅️ [Update 293](Update-0293)  ·  🏠 [Home](Home)
+⬅️ [Update 293](Update-0293)  ·  🏠 [Home](Home)  ·  [Update 295](Update-0295) ➡️
 
 </div>

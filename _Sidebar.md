@@ -9,6 +9,71 @@
 🔒 [Safety](Safety)<br>
 🐧 [Linux](Linux)<br>
 
+**The rooms**
+
+<details open>
+<summary><b>🍺 What you can build</b></summary>
+
+➡️ [Each area by itself](What-you-can-build)<br>
+🛡️ [Stay in control](Stay-in-control)<br>
+👁️ [See it first](See-it-first)<br>
+
+</details>
+
+<details>
+<summary><b>⚙️ How it is built</b></summary>
+
+➡️ [The big parts underneath](How-it-is-built)<br>
+🏗️ [One engine, many libraries](One-engine-many-libraries)<br>
+
+</details>
+
+<details>
+<summary><b>🗺️ Journeys</b></summary>
+
+➡️ [From the first sentence to something finished](Journeys)<br>
+🍻 [The Gilded Oak](The-Gilded-Oak)<br>
+
+</details>
+
+<details>
+<summary><b>🎓 Lessons for agents</b></summary>
+
+➡️ [Tasks with solutions](Lessons-for-agents)<br>
+🍺 [A tavern with people in it](A-tavern-with-people-in-it)<br>
+
+</details>
+
+<details>
+<summary><b>💀 Pitfalls</b></summary>
+
+➡️ [What one sees](Pitfalls)<br>
+🕳️ [Files and haks](Pitfalls-Files-and-haks)<br>
+🕳️ [Shown first, then made](Pitfalls-Shown-first-then-made)<br>
+🕳️ [On paper, kept results and tests](Pitfalls-On-paper-kept-results-and-tests)<br>
+🕳️ [Models and pictures](Pitfalls-Models-and-pictures)<br>
+🕳️ [Models from Blender](Pitfalls-Models-from-Blender)<br>
+🕳️ [The user's words](Pitfalls-The-user-s-words)<br>
+🕳️ [People and their things](Pitfalls-People-and-their-things)<br>
+🕳️ [A place, and who and what is in it](Pitfalls-A-place-and-who-and-what-is-in-it)<br>
+🕳️ [Local models and other clients](Pitfalls-Local-models-and-other-clients)<br>
+🕳️ [Other programs](Pitfalls-Other-programs)<br>
+🕳️ [The toolset's windows](Pitfalls-The-toolset-s-windows)<br>
+🕳️ [Git, patch notes and GitHub](Pitfalls-Git-patch-notes-and-GitHub)<br>
+
+</details>
+
+<details>
+<summary><b>🏆 Take part</b></summary>
+
+➡️ [How to give something back](Take-part)<br>
+📬 [A pull request that gets in](A-pull-request-that-gets-in)<br>
+🌙 [Contribute with a local agent](Contribute-with-a-local-agent)<br>
+🤝 [Contribute with Claude](Contribute-with-Claude)<br>
+🔑 [Make it your own](Make-it-your-own)<br>
+
+</details>
+
 **Guides**
 
 <details>
@@ -99,6 +164,10 @@
 <details>
 <summary><b>The newest updates</b></summary>
 
+[298: Checks that have nothing to do with a change stay away](Update-0298)<br>
+[297: What is new is explained in the wiki with the same update](Update-0297)<br>
+[296: Long pages with pictures, for you and as lessons for agents](Update-0296)<br>
+[295: The wiki is an inn by the fire](Update-0295)<br>
 [294: Three small things on the preview page](Update-0294)<br>
 [293: "At the bar" and "by the hearth" are found, and a bar is no barrel](Update-0293)<br>
 [292: The wiki keeps up with every update](Update-0292)<br>
@@ -115,16 +184,16 @@
 [281: An area gets a loading screen of its own](Update-0281)<br>
 [280: After a mend only what was red is checked again](Update-0280)<br>
 [279: A model that you change in Blender before your yes is shown again](Update-0279)<br>
-[278: Somebody in own armor who holds a sword gets both](Update-0278)<br>
-[277: How well a hard wish came true is counted more strictly](Update-0277)<br>
-[276: On the phone you stand inside the hall](Update-0276)<br>
-[275: Cracks you can see, round is round, and a spear in the hand of a statue](Update-0275)<br>
 
 </details>
 
 <details>
-<summary><b>Updates 201 to 274</b></summary>
+<summary><b>Updates 201 to 278</b></summary>
 
+[278: Somebody in own armor who holds a sword gets both](Update-0278)<br>
+[277: How well a hard wish came true is counted more strictly](Update-0277)<br>
+[276: On the phone you stand inside the hall](Update-0276)<br>
+[275: Cracks you can see, round is round, and a spear in the hand of a statue](Update-0275)<br>
 [274: A chest of black iron keeps its golden lock](Update-0274)<br>
 [273: Cook Marta is a woman](Update-0273)<br>
 [272: The local model stops at once](Update-0272)<br>

@@ -268,7 +268,7 @@ Click a name for the details.
 guide(topic: Topic | str)
 ```
 
-How to do one kind of task. Read 'start' first; it also lists saved skills and notes. A tool's name gives all about that tool.
+How to do one kind of task. Read 'start' first; it also lists saved skills and notes. A tool's name gives all about that tool, 'study' the long lessons.
 
 ### open_module
 

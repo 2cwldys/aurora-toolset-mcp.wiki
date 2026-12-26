@@ -11,6 +11,10 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 298 | 2026-12-26 | [Checks that have nothing to do with a change stay away](Update-0298) |
+| 297 | 2026-12-26 | [What is new is explained in the wiki with the same update](Update-0297) |
+| 296 | 2026-12-26 | [Long pages with pictures, for you and as lessons for agents](Update-0296) |
+| 295 | 2026-12-26 | [The wiki is an inn by the fire](Update-0295) |
 | 294 | 2026-12-26 | [Three small things on the preview page](Update-0294) |
 | 293 | 2026-12-26 | ["At the bar" and "by the hearth" are found, and a bar is no barrel](Update-0293) |
 | 292 | 2026-12-26 | [The wiki keeps up with every update](Update-0292) |

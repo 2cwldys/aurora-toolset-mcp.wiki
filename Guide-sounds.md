@@ -1,11 +1,5 @@
 <img src="images/header-Guide-sounds.svg" alt="Sounds: Found by words, chosen by listening, placed with a sentence" width="100%">
 
-<div align="center">
-
-<img src="images/sounds.jpg" alt="The page with a list of creaking doors to listen to, each with its author, its license and a button to take it. Beside it a wolf with buttons that play its sounds" width="640">
-
-</div>
-
 > [!NOTE]
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.

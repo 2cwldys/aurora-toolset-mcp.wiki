@@ -1,11 +1,5 @@
 <img src="images/header-Guide-things.svg" alt="Things from a sentence: Say what it looks like, and it stands in your area" width="100%">
 
-<div align="center">
-
-<img src="images/things.jpg" alt="Eight things beside a person, each made from the sentence below it: a box of black metal with an X lattice, a mossy oak chest, a table with candles and a book, an inn sign, a gravestone with writing, a striped market stall, a torch with blue flames and an obelisk with glowing green runes" width="640">
-
-</div>
-
 > [!NOTE]
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.

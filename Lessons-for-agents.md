@@ -1,0 +1,23 @@
+<img src="images/header-Lessons-for-agents.svg" alt="Lessons for agents: Tasks with solutions, for Claude, a local agent, or both together" width="100%">
+
+Each lesson has a task, one way to do it with the exact calls, how to check it, and what often goes wrong. An agent reads them with `guide('study')`. Give one to a local agent to see how far it gets, or let Claude do the task first and the local agent repeat it.
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-A-tavern-with-people-in-it.svg" alt="A tavern with people in it" width="100%">](A-tavern-with-people-in-it)
+
+**[A tavern with people in it](A-tavern-with-people-in-it)**<br>A whole place from one sentence: room, people, talk, a check against the user's words, and one question
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+🏠 [Home](Home)
+
+</div>

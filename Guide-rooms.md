@@ -1,11 +1,5 @@
 <img src="images/header-Guide-rooms.svg" alt="Rooms and furniture: Thrones, set tables, beds and bars, each where it makes sense" width="100%">
 
-<div align="center">
-
-<img src="images/rooms.jpg" alt="Six furnished rooms as a player sees them: a royal dining hall with set tables and two thrones, a tavern with a bar and round tables, an evil temple with a purple carpet up to the altar, a treasure vault full of chests, a classroom with benches before the desk, and a goblin camp around a fire in a cave" width="640">
-
-</div>
-
 > [!NOTE]
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
