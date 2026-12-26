@@ -82,6 +82,6 @@ For a shape that no word above has: `make_armor` with a model of your own, see g
 
 <div align="center">
 
-⬅️ [Loot](Guide-loot)  ·  🏠 [Home](Home)  ·  [Hair, beards and faces](Guide-faces) ➡️
+⬅️ [New models](Guide-models)  ·  🏠 [Home](Home)  ·  [Sculpting](Guide-sculpting) ➡️
 
 </div>

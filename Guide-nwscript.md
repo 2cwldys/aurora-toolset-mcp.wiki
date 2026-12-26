@@ -95,6 +95,6 @@ excerpts only, the site refuses automated reading) plus community knowledge, not
 
 <div align="center">
 
-⬅️ [Script recipes](Guide-recipes)  ·  🏠 [Home](Home)  ·  [Script help](Guide-script-help) ➡️
+⬅️ [Script recipes](Guide-recipes)  ·  🏠 [Home](Home)  ·  [The story of a module](Guide-memory) ➡️
 
 </div>

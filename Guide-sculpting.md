@@ -8,7 +8,7 @@
 
 ---
 
-<!-- wiki: 🗿 | Sculpting | Models made in Blender by plain steps, for what no ready shape is there | The world -->
+<!-- wiki: 🗿 | Sculpting | Models made in Blender by plain steps, for what no ready shape is there | Things to find -->
 # Sculpting: a model of your own, step by step
 
 `make_thing` is quicker: use it for a chest, a table, an altar, also with patterns and writing. Where it would do, `sculpt` says so with the call. `sculpt` is for what it has no shape for: something bent, twisted, cut open, rounded, or a thing of the game that shall
@@ -86,6 +86,6 @@ yourself, `begin` is a placeable by its name or blueprint, a model such as `plc_
 
 <div align="center">
 
-⬅️ [Rooms and furniture](Guide-rooms)  ·  🏠 [Home](Home)  ·  [Sounds](Guide-sounds) ➡️
+⬅️ [Armor of your own](Guide-armor)  ·  🏠 [Home](Home)  ·  [Things from a sentence](Guide-things) ➡️
 
 </div>

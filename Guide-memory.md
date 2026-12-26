@@ -4,7 +4,7 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-<!-- wiki: 📖 | The story of a module | What was wished, made and decided, for the next talk | The world -->
+<!-- wiki: 📖 | The story of a module | What was wished, made and decided, for the next talk | Stories and scripts -->
 # The story of a module
 What is made writes itself down: each wish, in the user's words if they are known, with what came of it. `open_module` tells the newest of it, so go on where the last talk ended.
 
@@ -23,6 +23,6 @@ that you work on and their own module have one story. Nothing is written down of
 
 <div align="center">
 
-⬅️ [Areas for a level](Guide-levels)  ·  🏠 [Home](Home)  ·  [Rooms and furniture](Guide-rooms) ➡️
+⬅️ [NWScript](Guide-nwscript)  ·  🏠 [Home](Home)  ·  [Script help](Guide-script-help) ➡️
 
 </div>

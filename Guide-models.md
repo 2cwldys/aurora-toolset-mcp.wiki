@@ -155,6 +155,6 @@ players need.
 
 <div align="center">
 
-⬅️ [Haks and 2da tables](Guide-haks)  ·  🏠 [Home](Home)  ·  [Custom content](Guide-custom-content) ➡️
+⬅️ [Loot](Guide-loot)  ·  🏠 [Home](Home)  ·  [Armor of your own](Guide-armor) ➡️
 
 </div>

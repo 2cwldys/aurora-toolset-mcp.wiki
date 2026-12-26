@@ -4,7 +4,7 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-<!-- wiki: 🐉 | Tails, wings and horns | In the colors of skin and hair, with movements of their own | Things to find -->
+<!-- wiki: 🐉 | Tails, wings and horns | In the colors of skin and hair, with movements of their own | Who lives there -->
 # Tails, wings and horns
 `make_person("a red skinned tiefling with a long forked tail with a black tip and ram horns")`. No tool of its own is needed: the words stand in the sentence about somebody. `preview` shows them first.
 
@@ -29,6 +29,6 @@ The game's own devil tail is brown on everybody. So a tiefling gets a new one, p
 
 <div align="center">
 
-⬅️ [Peoples with a body of their own](Guide-races)  ·  🏠 [Home](Home)  ·  [New monsters](Guide-new-monsters) ➡️
+⬅️ [Peoples with a body of their own](Guide-races)  ·  🏠 [Home](Home)  ·  [People with something to do](Guide-life) ➡️
 
 </div>

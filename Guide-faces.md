@@ -4,7 +4,7 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-<!-- wiki: 🧔 | Hair, beards and faces | New heads from words: braids, a mohawk, a braided beard, scars, war paint, a crown | Things to find -->
+<!-- wiki: 🧔 | Hair, beards and faces | New heads from words: braids, a mohawk, a braided beard, scars, war paint, a crown | Who lives there -->
 # Hair, beards and faces
 `make_person("a dwarf with a braided red beard and a mohawk")`. No tool of its own is needed: the words stand in the sentence about somebody. `preview` shows them first.
 
@@ -33,6 +33,6 @@ If the game has a head that fits the words, somebody gets that one. What it lack
 
 <div align="center">
 
-⬅️ [Armor of your own](Guide-armor)  ·  🏠 [Home](Home)  ·  [Peoples with a body of their own](Guide-races) ➡️
+⬅️ [Encounters](Guide-encounters)  ·  🏠 [Home](Home)  ·  [Peoples with a body of their own](Guide-races) ➡️
 
 </div>

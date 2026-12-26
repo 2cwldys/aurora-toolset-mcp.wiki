@@ -63,6 +63,6 @@ named where the module is published. Sounds with other licenses are never offere
 
 <div align="center">
 
-⬅️ [Sculpting](Guide-sculpting)  ·  🏠 [Home](Home)  ·  [Things from a sentence](Guide-things) ➡️
+⬅️ [Rooms and furniture](Guide-rooms)  ·  🏠 [Home](Home)  ·  [New and changed tilesets](Guide-tilesets) ➡️
 
 </div>

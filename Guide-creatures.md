@@ -154,6 +154,6 @@ Sources:
 
 <div align="center">
 
-⬅️ [Placing objects](Guide-objects)  ·  🏠 [Home](Home)  ·  [Monsters](Guide-monsters) ➡️
+⬅️ [New and changed tilesets](Guide-tilesets)  ·  🏠 [Home](Home)  ·  [Monsters](Guide-monsters) ➡️
 
 </div>

@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="images/wiki_book.webp" alt="A giant book with a golden goblet, scrolls, ink and quill, and coins" width="300">
+
 ### Say what you want. It is built in the real Aurora toolset.
 
 It works in the background with its own cursor, so your mouse and keyboard stay yours.
@@ -136,31 +138,31 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | ⛰️ | [Terrain](Guide-terrain) | Hills, water, roads, caves and buildings |
 | 🦇 | [Caves, castles, houses](Guide-caves) | Rooms and mood from words, and what lies behind a door |
 | 🚪 | [Transitions](Guide-transitions) | Ways between areas, linked in both directions |
-| 🗃️ | [Haks and 2da tables](Guide-haks) | Look into them, change rows, make your own |
-| 🛠️ | [New models](Guide-models) | Placeables, items, armor and monsters modeled in Blender |
-| 📦 | [Custom content](Guide-custom-content) | CEP, haks, and files to share |
+| 🪑 | [Placing objects](Guide-objects) | People, furniture, doors, sounds and stores |
 | ⚖️ | [Areas for a level](Guide-levels) | Fights, chests and traps that fit who plays |
-| 📖 | [The story of a module](Guide-memory) | What was wished, made and decided, for the next talk |
+| 🎞️ | [Loading screens](Guide-loading) | While an area loads, players see a picture of that very place |
 | 🪑 | [Rooms and furniture](Guide-rooms) | Thrones, set tables, beds and bars, each where it makes sense |
-| 🗿 | [Sculpting](Guide-sculpting) | Models made in Blender by plain steps, for what no ready shape is there |
 | 🔊 | [Sounds](Guide-sounds) | Found by words, chosen by listening, placed with a sentence |
-| 🪄 | [Things from a sentence](Guide-things) | Say what it looks like, and it stands in your area |
 | 🧱 | [New and changed tilesets](Guide-tilesets) | From nothing, based on an existing one, or changed |
 | | **Who lives there** | |
-| 🪑 | [Placing objects](Guide-objects) | People, furniture, doors, sounds and stores |
 | 🧙 | [Creatures](Guide-creatures) | Classes, skills, spells and equipment |
 | 🐺 | [Monsters](Guide-monsters) | Finding the right creature for a party's level |
 | ⚔️ | [Encounters](Guide-encounters) | Ambushes, balance and experience |
+| 🧔 | [Hair, beards and faces](Guide-faces) | New heads from words: braids, a mohawk, a braided beard, scars, war paint, a crown |
+| 🦎 | [Peoples with a body of their own](Guide-races) | Lizardfolk that players can be: snout, scales, claws and a tail, in all armor of the game |
+| 🐉 | [Tails, wings and horns](Guide-tails) | In the colors of skin and hair, with movements of their own |
 | 🎭 | [People with something to do](Guide-life) | Kings on thrones, guards at doors, a jester who dances, and doors that lead nowhere |
+| 🐲 | [New monsters](Guide-new-monsters) | A new body, colors, movements and sounds on the bones of one of the game |
+| 🖼️ | [Portraits](Guide-portraits) | Everybody has a portrait of their own face |
 | 🗣️ | [Voices](Guide-speech) | Conversations that are spoken aloud, each person with a voice that fits them |
 | | **Things to find** | |
 | 💎 | [Items and shops](Guide-items) | Magic items, armor and merchants |
 | 🗝️ | [Loot](Guide-loot) | Chests, locks and random treasure |
+| 🛠️ | [New models](Guide-models) | Placeables, items, armor and monsters modeled in Blender |
 | 🛡️ | [Armor of your own](Guide-armor) | Own shapes, whole sets, in every color of the toolset |
-| 🧔 | [Hair, beards and faces](Guide-faces) | New heads from words: braids, a mohawk, a braided beard, scars, war paint, a crown |
-| 🦎 | [Peoples with a body of their own](Guide-races) | Lizardfolk that players can be: snout, scales, claws and a tail, in all armor of the game |
-| 🐉 | [Tails, wings and horns](Guide-tails) | In the colors of skin and hair, with movements of their own |
-| 🐲 | [New monsters](Guide-new-monsters) | A new body, colors, movements and sounds on the bones of one of the game |
+| 🗿 | [Sculpting](Guide-sculpting) | Models made in Blender by plain steps, for what no ready shape is there |
+| 🪄 | [Things from a sentence](Guide-things) | Say what it looks like, and it stands in your area |
+| | **Rules and magic** | |
 | 👑 | [Own races, classes and feats](Guide-rules) | Every level planned, compared with the game's own |
 | ✨ | [Spells of your own](Guide-spells) | From a sentence: light, sound, rules, script and scroll |
 | | **Stories and scripts** | |
@@ -169,6 +171,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🔔 | [Events](Guide-events) | When a script runs, and what it can ask for |
 | 🍲 | [Script recipes](Guide-recipes) | Ready-made pieces of NWScript |
 | 📐 | [NWScript](Guide-nwscript) | The language, its limits and compiler errors |
+| 📖 | [The story of a module](Guide-memory) | What was wished, made and decided, for the next talk |
 | 🔎 | [Script help](Guide-script-help) | Every function and our own notes, without the internet |
 | 🌐 | [Where to read more](Guide-web) | Pages about building modules, by topic |
 | | **The whole module** | |
@@ -176,18 +179,16 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🧭 | [How the agent works](Guide-start) | The first thing it reads before each job |
 | 🩹 | [When the toolset stumbles](Guide-pitfalls) | Faults, what they mean, and the ways around them |
 | 🪟 | [Step by step](Guide-windows) | Working in the toolset's own windows, by names |
+| 🗃️ | [Haks and 2da tables](Guide-haks) | Look into them, change rows, make your own |
+| 📦 | [Custom content](Guide-custom-content) | CEP, haks, and files to share |
 | 🤝 | [A helper of your own](Guide-helper) | Your local model does small jobs for Claude, without credits |
 | 🐧 | [A server with NWNX](Guide-nwnx) | More functions and events for a server on Linux |
-| | **Areas and buildings** | |
-| 🎞️ | [Loading screens](Guide-loading) | While an area loads, players see a picture of that very place |
-| | **People** | |
-| 🖼️ | [Portraits](Guide-portraits) | Everybody has a portrait of their own face |
 
 ## What is new
 
+- [Update 292: The wiki keeps up with every update](Update-0292)
 - [Update 291: Say what you want, and the game's own thing becomes it](Update-0291)
 - [Update 290: Your people speak aloud](Update-0290)
-- [Update 289: A crowd, a family or a whole story from a few words](Update-0289)
 - 📰 [All patch notes](Patch-notes)
 
 ## For the curious

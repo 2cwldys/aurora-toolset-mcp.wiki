@@ -34,6 +34,6 @@ It can't tell whether a doorway is blocked. Walk the route in the game, or say i
 
 <div align="center">
 
-⬅️ [Caves, castles, houses](Guide-caves)  ·  🏠 [Home](Home)  ·  [Haks and 2da tables](Guide-haks) ➡️
+⬅️ [Caves, castles, houses](Guide-caves)  ·  🏠 [Home](Home)  ·  [Placing objects](Guide-objects) ➡️
 
 </div>

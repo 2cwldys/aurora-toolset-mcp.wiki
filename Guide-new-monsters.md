@@ -8,7 +8,7 @@
 
 ---
 
-<!-- wiki: 🐲 | New monsters | A new body, colors, movements and sounds on the bones of one of the game | Things to find -->
+<!-- wiki: 🐲 | New monsters | A new body, colors, movements and sounds on the bones of one of the game | Who lives there -->
 # Monsters, animals and people of your own
 How to model in Blender, export and preview: guide `models`.
 
@@ -67,6 +67,6 @@ here, `{"attack": [14, "growl"]}`. Files: .wav or .mp3, 0.3 to 3 s, one channel 
 
 <div align="center">
 
-⬅️ [Tails, wings and horns](Guide-tails)  ·  🏠 [Home](Home)  ·  [Own races, classes and feats](Guide-rules) ➡️
+⬅️ [People with something to do](Guide-life)  ·  🏠 [Home](Home)  ·  [Portraits](Guide-portraits) ➡️
 
 </div>

@@ -4,7 +4,7 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-<!-- wiki: 🎞️ | Loading screens | While an area loads, players see a picture of that very place | Areas and buildings -->
+<!-- wiki: 🎞️ | Loading screens | While an area loads, players see a picture of that very place | The world -->
 # Loading screens
 While an area loads, players see a picture. Without a word it is one of the game's own for that kind of place. One of the area itself, with its own people, light and furniture, is painted in half a minute:
 
@@ -34,6 +34,6 @@ While an area loads, players see a picture. Without a word it is one of the game
 
 <div align="center">
 
-⬅️ [A server with NWNX](Guide-nwnx)  ·  🏠 [Home](Home)  ·  [Portraits](Guide-portraits) ➡️
+⬅️ [Areas for a level](Guide-levels)  ·  🏠 [Home](Home)  ·  [Rooms and furniture](Guide-rooms) ➡️
 
 </div>

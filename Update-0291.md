@@ -35,6 +35,6 @@ You describe a thing as you see it before you, and the MCP begins with the piece
 
 <div align="center">
 
-⬅️ [Update 290](Update-0290)  ·  🏠 [Home](Home)
+⬅️ [Update 290](Update-0290)  ·  🏠 [Home](Home)  ·  [Update 292](Update-0292) ➡️
 
 </div>

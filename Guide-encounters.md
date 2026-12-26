@@ -80,6 +80,6 @@ Sources:
 
 <div align="center">
 
-⬅️ [Monsters](Guide-monsters)  ·  🏠 [Home](Home)  ·  [People with something to do](Guide-life) ➡️
+⬅️ [Monsters](Guide-monsters)  ·  🏠 [Home](Home)  ·  [Hair, beards and faces](Guide-faces) ➡️
 
 </div>

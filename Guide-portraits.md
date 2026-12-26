@@ -4,7 +4,7 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-<!-- wiki: 🖼️ | Portraits | Everybody has a portrait of their own face | People -->
+<!-- wiki: 🖼️ | Portraits | Everybody has a portrait of their own face | Who lives there -->
 # Portraits
 Players see a portrait when they talk to somebody or look at them. `make_person` picks the one of the game's that fits best. One that shows somebody as they really look, with their own face, hair, clothes, armor and crown, is painted in about a second:
 
@@ -25,6 +25,6 @@ little to the side, and get a dark wall behind them in a color that is not one o
 
 <div align="center">
 
-⬅️ [Loading screens](Guide-loading)  ·  🏠 [Home](Home)
+⬅️ [New monsters](Guide-new-monsters)  ·  🏠 [Home](Home)  ·  [Voices](Guide-speech) ➡️
 
 </div>

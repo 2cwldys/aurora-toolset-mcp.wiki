@@ -26,6 +26,6 @@ What often goes wrong:
 
 <div align="center">
 
-⬅️ [People with something to do](Guide-life)  ·  🏠 [Home](Home)  ·  [Items and shops](Guide-items) ➡️
+⬅️ [Portraits](Guide-portraits)  ·  🏠 [Home](Home)  ·  [Items and shops](Guide-items) ➡️
 
 </div>

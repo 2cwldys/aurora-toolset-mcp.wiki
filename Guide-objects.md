@@ -46,6 +46,6 @@ Conversations are built in the conversation editor. Check the saved .dlg with `r
 
 <div align="center">
 
-⬅️ [New and changed tilesets](Guide-tilesets)  ·  🏠 [Home](Home)  ·  [Creatures](Guide-creatures) ➡️
+⬅️ [Transitions](Guide-transitions)  ·  🏠 [Home](Home)  ·  [Areas for a level](Guide-levels) ➡️
 
 </div>

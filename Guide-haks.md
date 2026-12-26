@@ -69,6 +69,6 @@ all of these, also what the module itself points to and is missing. Before you g
 
 <div align="center">
 
-⬅️ [Transitions](Guide-transitions)  ·  🏠 [Home](Home)  ·  [New models](Guide-models) ➡️
+⬅️ [Step by step](Guide-windows)  ·  🏠 [Home](Home)  ·  [Custom content](Guide-custom-content) ➡️
 
 </div>

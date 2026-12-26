@@ -19,15 +19,11 @@
 ⛰️ [Terrain](Guide-terrain)<br>
 🦇 [Caves, castles, houses](Guide-caves)<br>
 🚪 [Transitions](Guide-transitions)<br>
-🗃️ [Haks and 2da tables](Guide-haks)<br>
-🛠️ [New models](Guide-models)<br>
-📦 [Custom content](Guide-custom-content)<br>
+🪑 [Placing objects](Guide-objects)<br>
 ⚖️ [Areas for a level](Guide-levels)<br>
-📖 [The story of a module](Guide-memory)<br>
+🎞️ [Loading screens](Guide-loading)<br>
 🪑 [Rooms and furniture](Guide-rooms)<br>
-🗿 [Sculpting](Guide-sculpting)<br>
 🔊 [Sounds](Guide-sounds)<br>
-🪄 [Things from a sentence](Guide-things)<br>
 🧱 [New and changed tilesets](Guide-tilesets)<br>
 
 </details>
@@ -35,11 +31,15 @@
 <details>
 <summary><b>Who lives there</b></summary>
 
-🪑 [Placing objects](Guide-objects)<br>
 🧙 [Creatures](Guide-creatures)<br>
 🐺 [Monsters](Guide-monsters)<br>
 ⚔️ [Encounters](Guide-encounters)<br>
+🧔 [Hair, beards and faces](Guide-faces)<br>
+🦎 [Peoples with a body of their own](Guide-races)<br>
+🐉 [Tails, wings and horns](Guide-tails)<br>
 🎭 [People with something to do](Guide-life)<br>
+🐲 [New monsters](Guide-new-monsters)<br>
+🖼️ [Portraits](Guide-portraits)<br>
 🗣️ [Voices](Guide-speech)<br>
 
 </details>
@@ -49,11 +49,16 @@
 
 💎 [Items and shops](Guide-items)<br>
 🗝️ [Loot](Guide-loot)<br>
+🛠️ [New models](Guide-models)<br>
 🛡️ [Armor of your own](Guide-armor)<br>
-🧔 [Hair, beards and faces](Guide-faces)<br>
-🦎 [Peoples with a body of their own](Guide-races)<br>
-🐉 [Tails, wings and horns](Guide-tails)<br>
-🐲 [New monsters](Guide-new-monsters)<br>
+🗿 [Sculpting](Guide-sculpting)<br>
+🪄 [Things from a sentence](Guide-things)<br>
+
+</details>
+
+<details>
+<summary><b>Rules and magic</b></summary>
+
 👑 [Own races, classes and feats](Guide-rules)<br>
 ✨ [Spells of your own](Guide-spells)<br>
 
@@ -67,6 +72,7 @@
 🔔 [Events](Guide-events)<br>
 🍲 [Script recipes](Guide-recipes)<br>
 📐 [NWScript](Guide-nwscript)<br>
+📖 [The story of a module](Guide-memory)<br>
 🔎 [Script help](Guide-script-help)<br>
 🌐 [Where to read more](Guide-web)<br>
 
@@ -79,22 +85,10 @@
 🧭 [How the agent works](Guide-start)<br>
 🩹 [When the toolset stumbles](Guide-pitfalls)<br>
 🪟 [Step by step](Guide-windows)<br>
+🗃️ [Haks and 2da tables](Guide-haks)<br>
+📦 [Custom content](Guide-custom-content)<br>
 🤝 [A helper of your own](Guide-helper)<br>
 🐧 [A server with NWNX](Guide-nwnx)<br>
-
-</details>
-
-<details>
-<summary><b>Areas and buildings</b></summary>
-
-🎞️ [Loading screens](Guide-loading)<br>
-
-</details>
-
-<details>
-<summary><b>People</b></summary>
-
-🖼️ [Portraits](Guide-portraits)<br>
 
 </details>
 
@@ -103,8 +97,9 @@
 📰 [Patch notes](Patch-notes)
 
 <details>
-<summary><b>Each update</b></summary>
+<summary><b>The newest updates</b></summary>
 
+[292: The wiki keeps up with every update](Update-0292)<br>
 [291: Say what you want, and the game's own thing becomes it](Update-0291)<br>
 [290: Your people speak aloud](Update-0290)<br>
 [289: A crowd, a family or a whole story from a few words](Update-0289)<br>
@@ -124,6 +119,12 @@
 [275: Cracks you can see, round is round, and a spear in the hand of a statue](Update-0275)<br>
 [274: A chest of black iron keeps its golden lock](Update-0274)<br>
 [273: Cook Marta is a woman](Update-0273)<br>
+
+</details>
+
+<details>
+<summary><b>Updates 201 to 272</b></summary>
+
 [272: The local model stops at once](Update-0272)<br>
 [271: Openings, cracks and tips of a sculpture go where you say](Update-0271)<br>
 [270: A sculpture has to look like the thing it is](Update-0270)<br>
@@ -196,6 +197,12 @@
 [203: A whole wish is played on GitHub, too, in a small made-up game](Update-0203)<br>
 [202: Each pull request is asked: does it keep the rule of engine and libraries?](Update-0202)<br>
 [201: A wish is shown sooner](Update-0201)<br>
+
+</details>
+
+<details>
+<summary><b>Updates 101 to 200</b></summary>
+
 [200: What needs the installed game is tried before each push, too](Update-0200)<br>
 [199: One way to set variables](Update-0199)<br>
 [198: A conversation finds its speaker](Update-0198)<br>
@@ -296,6 +303,12 @@
 [103: Without a helmet means without one](Update-0103)<br>
 [102: Clothes are a library](Update-0102)<br>
 [101: Many libraries, short texts](Update-0101)<br>
+
+</details>
+
+<details>
+<summary><b>Updates 1 to 100</b></summary>
+
 [100: Planned areas say who made them](Update-0100)<br>
 [99: Each person keeps their own](Update-0099)<br>
 [98: Rooms are a library](Update-0098)<br>

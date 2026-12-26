@@ -28,6 +28,6 @@ Double-click an area in the left list to open it. The palettes on the right show
 
 <div align="center">
 
-⬅️ [When the toolset stumbles](Guide-pitfalls)  ·  🏠 [Home](Home)  ·  [A helper of your own](Guide-helper) ➡️
+⬅️ [When the toolset stumbles](Guide-pitfalls)  ·  🏠 [Home](Home)  ·  [Haks and 2da tables](Guide-haks) ➡️
 
 </div>

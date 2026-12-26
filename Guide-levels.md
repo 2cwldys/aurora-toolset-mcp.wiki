@@ -67,6 +67,6 @@ All of it counts with your own haks: another itemvalue.2da, other traps, other c
 
 <div align="center">
 
-⬅️ [Custom content](Guide-custom-content)  ·  🏠 [Home](Home)  ·  [The story of a module](Guide-memory) ➡️
+⬅️ [Placing objects](Guide-objects)  ·  🏠 [Home](Home)  ·  [Loading screens](Guide-loading) ➡️
 
 </div>

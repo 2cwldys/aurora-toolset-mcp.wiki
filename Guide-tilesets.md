@@ -125,6 +125,6 @@ Give the file in `files`: `{"art/tower.glb": "tower.glb"}`. A name alone is a fi
 
 <div align="center">
 
-⬅️ [Things from a sentence](Guide-things)  ·  🏠 [Home](Home)  ·  [Placing objects](Guide-objects) ➡️
+⬅️ [Sounds](Guide-sounds)  ·  🏠 [Home](Home)  ·  [Creatures](Guide-creatures) ➡️
 
 </div>

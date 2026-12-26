@@ -38,6 +38,6 @@ Never write a function or constant from memory when this can be asked.
 
 <div align="center">
 
-⬅️ [NWScript](Guide-nwscript)  ·  🏠 [Home](Home)  ·  [Where to read more](Guide-web) ➡️
+⬅️ [The story of a module](Guide-memory)  ·  🏠 [Home](Home)  ·  [Where to read more](Guide-web) ➡️
 
 </div>

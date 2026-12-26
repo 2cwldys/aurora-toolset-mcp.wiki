@@ -47,6 +47,6 @@ A local agent has think_tank, too, with its own model. helper it doesn't need: i
 
 <div align="center">
 
-⬅️ [Step by step](Guide-windows)  ·  🏠 [Home](Home)  ·  [A server with NWNX](Guide-nwnx) ➡️
+⬅️ [Custom content](Guide-custom-content)  ·  🏠 [Home](Home)  ·  [A server with NWNX](Guide-nwnx) ➡️
 
 </div>

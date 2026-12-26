@@ -40,6 +40,6 @@ Straight out of a module, without an .erf: `store("add", "Chapter1")`, then `sto
 
 <div align="center">
 
-⬅️ [New models](Guide-models)  ·  🏠 [Home](Home)  ·  [Areas for a level](Guide-levels) ➡️
+⬅️ [Haks and 2da tables](Guide-haks)  ·  🏠 [Home](Home)  ·  [A helper of your own](Guide-helper) ➡️
 
 </div>

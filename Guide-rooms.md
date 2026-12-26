@@ -56,6 +56,6 @@ room is, the plan knows the rest: beds with their heads to the wall, chairs at t
 
 <div align="center">
 
-⬅️ [The story of a module](Guide-memory)  ·  🏠 [Home](Home)  ·  [Sculpting](Guide-sculpting) ➡️
+⬅️ [Loading screens](Guide-loading)  ·  🏠 [Home](Home)  ·  [Sounds](Guide-sounds) ➡️
 
 </div>
