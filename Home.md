@@ -186,9 +186,9 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
+- [Update 294: Three small things on the preview page](Update-0294)
+- [Update 293: "At the bar" and "by the hearth" are found, and a bar is no barrel](Update-0293)
 - [Update 292: The wiki keeps up with every update](Update-0292)
-- [Update 291: Say what you want, and the game's own thing becomes it](Update-0291)
-- [Update 290: Your people speak aloud](Update-0290)
 - 📰 [All patch notes](Patch-notes)
 
 ## For the curious

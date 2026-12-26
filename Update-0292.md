@@ -32,6 +32,6 @@ Whatever you read in the wiki is what the newest version does. And you find it w
 
 <div align="center">
 
-⬅️ [Update 291](Update-0291)  ·  🏠 [Home](Home)
+⬅️ [Update 291](Update-0291)  ·  🏠 [Home](Home)  ·  [Update 293](Update-0293) ➡️
 
 </div>

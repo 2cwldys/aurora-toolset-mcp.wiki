@@ -99,6 +99,8 @@
 <details>
 <summary><b>The newest updates</b></summary>
 
+[294: Three small things on the preview page](Update-0294)<br>
+[293: "At the bar" and "by the hearth" are found, and a bar is no barrel](Update-0293)<br>
 [292: The wiki keeps up with every update](Update-0292)<br>
 [291: Say what you want, and the game's own thing becomes it](Update-0291)<br>
 [290: Your people speak aloud](Update-0290)<br>
@@ -117,14 +119,14 @@
 [277: How well a hard wish came true is counted more strictly](Update-0277)<br>
 [276: On the phone you stand inside the hall](Update-0276)<br>
 [275: Cracks you can see, round is round, and a spear in the hand of a statue](Update-0275)<br>
-[274: A chest of black iron keeps its golden lock](Update-0274)<br>
-[273: Cook Marta is a woman](Update-0273)<br>
 
 </details>
 
 <details>
-<summary><b>Updates 201 to 272</b></summary>
+<summary><b>Updates 201 to 274</b></summary>
 
+[274: A chest of black iron keeps its golden lock](Update-0274)<br>
+[273: Cook Marta is a woman](Update-0273)<br>
 [272: The local model stops at once](Update-0272)<br>
 [271: Openings, cracks and tips of a sculpture go where you say](Update-0271)<br>
 [270: A sculpture has to look like the thing it is](Update-0270)<br>

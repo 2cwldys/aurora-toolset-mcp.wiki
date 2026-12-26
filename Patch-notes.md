@@ -11,6 +11,8 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 294 | 2026-12-26 | [Three small things on the preview page](Update-0294) |
+| 293 | 2026-12-26 | ["At the bar" and "by the hearth" are found, and a bar is no barrel](Update-0293) |
 | 292 | 2026-12-26 | [The wiki keeps up with every update](Update-0292) |
 | 291 | 2026-12-26 | [Say what you want, and the game's own thing becomes it](Update-0291) |
 | 290 | 2026-12-26 | [Your people speak aloud](Update-0290) |
