@@ -85,11 +85,11 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
-- [Update 309: After a stop nothing is made twice, and the right agent stands still](Update-0309)
-- [Update 308: The wiki explains busy people, textures, a story that stays, helpers and Linux servers](Update-0308)
-- [Update 307: The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases](Update-0307)
-- [Update 306: The wiki explains its backend](Update-0306)
-- [Update 305: The wiki explains rooms, ways and doors, with a lesson for agents](Update-0305)
+- [Update 321: The wiki follows by itself, whoever merges and however](Update-0321)
+- [Update 320: A sword that you see first keeps its name, its price and its magic](Update-0320)
+- [Update 319: Armor and clothes are one library, and one table knows every place of equipment](Update-0319)
+- [Update 318: A fight is measured as a fight: four goblins by one fire are harder than one](Update-0318)
+- [Update 317: Ambushes, nests and waves from a sentence](Update-0317)
 - 📰 [All patch notes](Patch-notes)
 
 ## Where do you want to go?
@@ -126,7 +126,9 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🪑 | [Placing objects](Guide-objects) | People, furniture, doors, sounds and stores |
 | ⚖️ | [Areas for a level](Guide-levels) | Fights, chests and traps that fit who plays |
 | 🎞️ | [Loading screens](Guide-loading) | While an area loads, players see a picture of that very place |
+| 🎻 | [Music of your own](Guide-music) | A tune composed from a sentence, for an area by day, by night or in a fight |
 | 🪑 | [Rooms and furniture](Guide-rooms) | Thrones, set tables, beds and bars, each where it makes sense |
+| 🌌 | [Skies of your own](Guide-skies) | A sky painted from a sentence: two moons, northern lights, a storm over the sea |
 | 🔊 | [Sounds](Guide-sounds) | Found by words, chosen by listening, placed with a sentence |
 | 🧱 | [New and changed tilesets](Guide-tilesets) | From nothing, based on an existing one, or changed |
 | | **Who lives there** | |
@@ -136,6 +138,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🧔 | [Hair, beards and faces](Guide-faces) | New heads from words: braids, a mohawk, a braided beard, scars, war paint, a crown |
 | 🦎 | [Peoples with a body of their own](Guide-races) | Lizardfolk that players can be: snout, scales, claws and a tail, in all armor of the game |
 | 🐉 | [Tails, wings and horns](Guide-tails) | In the colors of skin and hair, with movements of their own |
+| 🏹 | [Ambushes](Guide-ambushes) | Ambushes, nests and waves of enemies from a sentence |
 | 🎭 | [People with something to do](Guide-life) | Kings on thrones, guards at doors, a jester who dances, and doors that lead nowhere |
 | 🐲 | [New monsters](Guide-new-monsters) | A new body, colors, movements and sounds on the bones of one of the game |
 | 🖼️ | [Portraits](Guide-portraits) | Everybody has a portrait of their own face |
@@ -168,6 +171,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 📦 | [Custom content](Guide-custom-content) | CEP, haks, and files to share |
 | 🤝 | [A helper of your own](Guide-helper) | Your local model does small jobs for Claude, without credits |
 | 🐧 | [A server with NWNX](Guide-nwnx) | More functions and events for a server on Linux |
+| 🧩 | [Working together](Guide-sharing) | Several people on one module: hand over a harbor, take in a castle, and nothing is lost |
 
 </details>
 

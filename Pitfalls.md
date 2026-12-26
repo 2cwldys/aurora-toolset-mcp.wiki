@@ -6,18 +6,18 @@ Every fault that was ever mended here is written down: what one sees, why it was
 
 | | Topic | |
 |:---:|---|---|
-| 🕳️ | [Files and haks](Pitfalls-Files-and-haks) | 21 things that went wrong once, and what keeps them away |
-| 🕳️ | [Shown first, then made](Pitfalls-Shown-first-then-made) | 47 things that went wrong once, and what keeps them away |
-| 🕳️ | [On paper, kept results and tests](Pitfalls-On-paper-kept-results-and-tests) | 38 things that went wrong once, and what keeps them away |
-| 🕳️ | [Models and pictures](Pitfalls-Models-and-pictures) | 23 things that went wrong once, and what keeps them away |
-| 🕳️ | [Models from Blender](Pitfalls-Models-from-Blender) | 65 things that went wrong once, and what keeps them away |
-| 🕳️ | [The user's words](Pitfalls-The-user-s-words) | 97 things that went wrong once, and what keeps them away |
-| 🕳️ | [People and their things](Pitfalls-People-and-their-things) | 63 things that went wrong once, and what keeps them away |
-| 🕳️ | [A place, and who and what is in it](Pitfalls-A-place-and-who-and-what-is-in-it) | 26 things that went wrong once, and what keeps them away |
-| 🕳️ | [Local models and other clients](Pitfalls-Local-models-and-other-clients) | 13 things that went wrong once, and what keeps them away |
+| 🕳️ | [Files and haks](Pitfalls-Files-and-haks) | 42 things that went wrong once, and what keeps them away |
+| 🕳️ | [Shown first, then made](Pitfalls-Shown-first-then-made) | 57 things that went wrong once, and what keeps them away |
+| 🕳️ | [On paper, kept results and tests](Pitfalls-On-paper-kept-results-and-tests) | 45 things that went wrong once, and what keeps them away |
+| 🕳️ | [Models and pictures](Pitfalls-Models-and-pictures) | 26 things that went wrong once, and what keeps them away |
+| 🕳️ | [Models from Blender](Pitfalls-Models-from-Blender) | 78 things that went wrong once, and what keeps them away |
+| 🕳️ | [The user's words](Pitfalls-The-user-s-words) | 115 things that went wrong once, and what keeps them away |
+| 🕳️ | [People and their things](Pitfalls-People-and-their-things) | 64 things that went wrong once, and what keeps them away |
+| 🕳️ | [A place, and who and what is in it](Pitfalls-A-place-and-who-and-what-is-in-it) | 38 things that went wrong once, and what keeps them away |
+| 🕳️ | [Local models and other clients](Pitfalls-Local-models-and-other-clients) | 15 things that went wrong once, and what keeps them away |
 | 🕳️ | [Other programs](Pitfalls-Other-programs) | 4 things that went wrong once, and what keeps them away |
-| 🕳️ | [The toolset's windows](Pitfalls-The-toolset-s-windows) | 14 things that went wrong once, and what keeps them away |
-| 🕳️ | [Git, patch notes and GitHub](Pitfalls-Git-patch-notes-and-GitHub) | 19 things that went wrong once, and what keeps them away |
+| 🕳️ | [The toolset's windows](Pitfalls-The-toolset-s-windows) | 15 things that went wrong once, and what keeps them away |
+| 🕳️ | [Git, patch notes and GitHub](Pitfalls-Git-patch-notes-and-GitHub) | 20 things that went wrong once, and what keeps them away |
 
 ## All in one place
 

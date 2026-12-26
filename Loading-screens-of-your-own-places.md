@@ -88,6 +88,6 @@ What an agent reads before each such job: [Loading screens](Guide-loading).
 
 <div align="center">
 
-⬅️ [Sounds from a sentence](Sounds-from-a-sentence)  ·  🏠 [Home](Home)  ·  [Spells, classes and races of your own](Spells-classes-and-races-of-your-own) ➡️
+⬅️ [A sky from a sentence](A-sky-from-a-sentence)  ·  🏠 [Home](Home)  ·  [Spells, classes and races of your own](Spells-classes-and-races-of-your-own) ➡️
 
 </div>

@@ -89,13 +89,20 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 </td>
 <td width="33%" valign="top" align="center">
 
+[<img src="images/card-Your-own-things.svg" alt="Your own things" width="100%">](Your-own-things)
+
+**[Your own things](Your-own-things)**<br>Say what a chest, a signpost or a table looks like, and it stands in your module. Change it as often as you like: it keeps its lock and its script
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
 [<img src="images/card-Tails-wings-and-horns.svg" alt="Tails, wings and horns" width="100%">](Tails-wings-and-horns)
 
 **[Tails, wings and horns](Tails-wings-and-horns)**<br>In the colors of skin and hair, with movements of their own
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Monsters-of-your-own.svg" alt="Monsters of your own" width="100%">](Monsters-of-your-own)
@@ -110,6 +117,15 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Fights, loot and traps that fit a level](Fights-loot-and-traps-that-fit-a-level)**<br>Ask how hard a place is, or make its chests, traps and fights fit who plays, room by room
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Ambushes-and-waves.svg" alt="Ambushes and waves" width="100%">](Ambushes-and-waves)
+
+**[Ambushes and waves](Ambushes-and-waves)**<br>Say who lies in wait and when they come. Where all have to pass and where nobody sees them is worked out from your area
+
+</td>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Sounds-from-a-sentence.svg" alt="Sounds from a sentence" width="100%">](Sounds-from-a-sentence)
@@ -117,8 +133,22 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Sounds from a sentence](Sounds-from-a-sentence)**<br>Crows by day, a waterfall heard from 30 m, a door that creaks: said in a sentence, chosen by listening
 
 </td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Music-for-every-place.svg" alt="Music for every place" width="100%">](Music-for-every-place)
+
+**[Music for every place](Music-for-every-place)**<br>A tune composed from your words, for an area by day, by night and in a fight. You hear it before it is made
+
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-A-sky-from-a-sentence.svg" alt="A sky from a sentence" width="100%">](A-sky-from-a-sentence)
+
+**[A sky from a sentence](A-sky-from-a-sentence)**<br>Two moons, northern lights or a storm over the sea: painted from your words, with the light, the mist and the weather that belong to it
+
+</td>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Loading-screens-of-your-own-places.svg" alt="Loading screens of your own places" width="100%">](Loading-screens-of-your-own-places)
@@ -133,6 +163,8 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Spells, classes and races of your own](Spells-classes-and-races-of-your-own)**<br>A storm knight with powers for forty levels, a ball of blue fire, lizardfolk players can choose: said in a sentence, shown before it exists
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Tilesets-changed-and-new.svg" alt="Tilesets, changed and new" width="100%">](Tilesets-changed-and-new)
@@ -140,8 +172,6 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Tilesets, changed and new](Tilesets-changed-and-new)**<br>New buildings in a tileset, a new color for its ground, a house set into a cliff, or a world from nothing
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Textures-found-and-sharpened.svg" alt="Textures, found and sharpened" width="100%">](Textures-found-and-sharpened)
@@ -156,6 +186,15 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Haks, your own and others'](Haks-your-own-and-others)**<br>Add a pack, find out which file wins, join two tables, and learn from what others built
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Build-together.svg" alt="Build together" width="100%">](Build-together)
+
+**[Build together](Build-together)**<br>Two or more people on one module, each with an agent of their own, and nothing that anybody made is lost
+
+</td>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-The-story-of-your-module.svg" alt="The story of your module" width="100%">](The-story-of-your-module)
@@ -163,8 +202,6 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[The story of your module](The-story-of-your-module)**<br>What you wished and decided is written down, so the next talk goes on where this one ended
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-A-helper-of-your-own.svg" alt="A helper of your own" width="100%">](A-helper-of-your-own)
@@ -172,6 +209,8 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[A helper of your own](A-helper-of-your-own)**<br>Your local model does small jobs for Claude without costing credits, and offers ideas
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-A-server-with-NWNX.svg" alt="A server with NWNX" width="100%">](A-server-with-NWNX)
@@ -197,7 +236,9 @@ What an agent reads before each job, and good to look something up. One line tel
 | 🪑 | [Placing objects](Guide-objects) | People, furniture, doors, sounds and stores |
 | ⚖️ | [Areas for a level](Guide-levels) | Fights, chests and traps that fit who plays |
 | 🎞️ | [Loading screens](Guide-loading) | While an area loads, players see a picture of that very place |
+| 🎻 | [Music of your own](Guide-music) | A tune composed from a sentence, for an area by day, by night or in a fight |
 | 🪑 | [Rooms and furniture](Guide-rooms) | Thrones, set tables, beds and bars, each where it makes sense |
+| 🌌 | [Skies of your own](Guide-skies) | A sky painted from a sentence: two moons, northern lights, a storm over the sea |
 | 🔊 | [Sounds](Guide-sounds) | Found by words, chosen by listening, placed with a sentence |
 | 🧱 | [New and changed tilesets](Guide-tilesets) | From nothing, based on an existing one, or changed |
 | | **Who lives there** | |
@@ -207,6 +248,7 @@ What an agent reads before each job, and good to look something up. One line tel
 | 🧔 | [Hair, beards and faces](Guide-faces) | New heads from words: braids, a mohawk, a braided beard, scars, war paint, a crown |
 | 🦎 | [Peoples with a body of their own](Guide-races) | Lizardfolk that players can be: snout, scales, claws and a tail, in all armor of the game |
 | 🐉 | [Tails, wings and horns](Guide-tails) | In the colors of skin and hair, with movements of their own |
+| 🏹 | [Ambushes](Guide-ambushes) | Ambushes, nests and waves of enemies from a sentence |
 | 🎭 | [People with something to do](Guide-life) | Kings on thrones, guards at doors, a jester who dances, and doors that lead nowhere |
 | 🐲 | [New monsters](Guide-new-monsters) | A new body, colors, movements and sounds on the bones of one of the game |
 | 🖼️ | [Portraits](Guide-portraits) | Everybody has a portrait of their own face |
@@ -239,6 +281,7 @@ What an agent reads before each job, and good to look something up. One line tel
 | 📦 | [Custom content](Guide-custom-content) | CEP, haks, and files to share |
 | 🤝 | [A helper of your own](Guide-helper) | Your local model does small jobs for Claude, without credits |
 | 🐧 | [A server with NWNX](Guide-nwnx) | More functions and events for a server on Linux |
+| 🧩 | [Working together](Guide-sharing) | Several people on one module: hand over a harbor, take in a castle, and nothing is lost |
 
 <br>
 

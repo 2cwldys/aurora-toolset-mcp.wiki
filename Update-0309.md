@@ -43,6 +43,6 @@ Press the keys whenever you like, also halfway through something. You always hea
 
 <div align="center">
 
-⬅️ [Update 308](Update-0308)  ·  🏠 [Home](Home)
+⬅️ [Update 308](Update-0308)  ·  🏠 [Home](Home)  ·  [Update 310](Update-0310) ➡️
 
 </div>

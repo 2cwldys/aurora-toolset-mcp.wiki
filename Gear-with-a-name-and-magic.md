@@ -28,6 +28,8 @@ edit_blueprint(name="Frostbite", kind="item", copy_of="nw_wswls001", values={"It
 
 `copy_of` can be any blueprint, also one of the game's. A standard item itself cannot be changed: you always get a copy of your own.
 
+It is shown first, with its name, shape and colors. What no picture can show, such as a price or cold damage, is named in the answer: *No picture shows this, it is set after the yes*. Until your yes you can change it as often as you like: *"no, with a red glow"*, *"and it costs 200 more"*. It stays one item.
+
 <div align="center">
 <img src="images/items_sword.webp" alt="A golden longsword standing on a grid, shown on its own page" width="60%">
 </div>
@@ -59,7 +61,7 @@ A shop is a store object that a conversation opens. The agent sets it up in the 
 ## When it goes wrong
 
 - **"A dwarf blacksmith who sells weapons and armor" sells nothing.** The smith is made and the answer says *Not used: 'sells weapons'*. Ask for the shop by name.
-- **An item made a moment ago "is not there".** On a preview, changing a new item a second time can fail with *The module has no item blueprint*. Say everything in the first call, or make it after the yes and change it then.
+- **The page shows no magic.** It can't: a bonus has no look. Read the answer for it, and after your yes look at the item in the toolset.
 - **A creature cannot use the weapon.** It needs the feat for it, and a small creature cannot wield a large weapon.
 - **The armor got heavier.** The torso piece decides the armor class. Changing its look can turn light armor into heavy.
 
@@ -71,6 +73,7 @@ A shop is a store object that a conversation opens. The agent sets it up in the 
 
 ## Its updates
 
+- [Update 320](Update-0320): A sword that you see first keeps its name, its price and its magic
 - [Update 307](Update-0307): The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases
 
 ## In short
@@ -81,6 +84,6 @@ What an agent reads before each such job: [Items and shops](Guide-items).
 
 <div align="center">
 
-⬅️ [Armor, coats and cloaks](Armor-coats-and-cloaks)  ·  🏠 [Home](Home)  ·  [Tails, wings and horns](Tails-wings-and-horns) ➡️
+⬅️ [Armor, coats and cloaks](Armor-coats-and-cloaks)  ·  🏠 [Home](Home)  ·  [Your own things](Your-own-things) ➡️
 
 </div>

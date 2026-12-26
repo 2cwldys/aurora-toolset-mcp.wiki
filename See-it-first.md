@@ -6,7 +6,7 @@
 
 </div>
 
-**On this page:** [What you see](#what-you-see) · [Say it like this](#say-it-like-this) · [Step by step](#step-by-step) · [Tags](#tags-point-at-what-you-mean) · [Everything in your module](#everything-in-your-module) · [Watch it being built](#watch-it-being-built) · [On your phone](#on-your-phone) · [When it goes wrong](#when-it-goes-wrong) · [Small things](#small-things) · [For agents](#for-agents)
+**On this page:** [What you see](#what-you-see) · [Say it like this](#say-it-like-this) · [Step by step](#step-by-step) · [Tags](#tags-point-at-what-you-mean) · [Everything in your module](#everything-in-your-module) · [Watch it being built](#watch-it-being-built) · [On your phone](#on-your-phone) · [When it goes wrong](#when-it-goes-wrong) · [Small things](#small-things) · [For agents](#for-agents) · [Its updates](#its-updates)
 
 ---
 
@@ -53,6 +53,7 @@ You never have to ask for a preview. Whatever is new is shown first.
 | "Yes, make it like that", or the button *Make it* | Exactly what you saw is made, in the agent's copy of your module |
 | "Forget it" | All of it is gone. Nothing was made, so nothing is left |
 | "Show me the troll and the ogre side by side" | Also what the game or your module has already can be looked at |
+| "Let me hear her voice first" | Voices, sounds and music come with a page where you play each one before your yes. A person who stands in the hall already gets the new voice only then |
 | "Show me preview 2 again" | Earlier ones are kept, also from yesterday |
 
 ## Step by step
@@ -155,6 +156,10 @@ save_preview(name="Gilded Oak, first try")
 **Mistakes that were made here:** asking after every single step; writing "the user agrees" where the user has said nothing; calling the finished thing made while the answer still begins with `SHOWN ONLY`; and building past the preview with clicks in the toolset, because that seemed quicker. The user sees all of that, and is right to stop you.
 
 **A local agent** does the same with the same calls. It hears after each step what is still missing from the wish and which call comes next: follow that line, it is made from the files and not from a guess.
+
+## Its updates
+
+- [Update 314](Update-0314): You hear a new voice before you say yes
 
 <br>
 

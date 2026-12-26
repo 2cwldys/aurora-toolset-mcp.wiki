@@ -26,15 +26,20 @@
 🗣️ [Conversations and voices](Conversations-and-voices)<br>
 🛡️ [Armor, coats and cloaks](Armor-coats-and-cloaks)<br>
 🗡️ [Gear with a name and magic](Gear-with-a-name-and-magic)<br>
+🪄 [Your own things](Your-own-things)<br>
 🐉 [Tails, wings and horns](Tails-wings-and-horns)<br>
 🐲 [Monsters of your own](Monsters-of-your-own)<br>
 ⚖️ [Fights, loot and traps that fit a level](Fights-loot-and-traps-that-fit-a-level)<br>
+🏹 [Ambushes and waves](Ambushes-and-waves)<br>
 🔊 [Sounds from a sentence](Sounds-from-a-sentence)<br>
+🎻 [Music for every place](Music-for-every-place)<br>
+🌌 [A sky from a sentence](A-sky-from-a-sentence)<br>
 🎞️ [Loading screens of your own places](Loading-screens-of-your-own-places)<br>
 👑 [Spells, classes and races of your own](Spells-classes-and-races-of-your-own)<br>
 🧱 [Tilesets, changed and new](Tilesets-changed-and-new)<br>
 🪵 [Textures, found and sharpened](Textures-found-and-sharpened)<br>
 📦 [Haks, your own and others'](Haks-your-own-and-others)<br>
+🤝 [Build together](Build-together)<br>
 📖 [The story of your module](The-story-of-your-module)<br>
 🤝 [A helper of your own](A-helper-of-your-own)<br>
 🐧 [A server with NWNX](A-server-with-NWNX)<br>
@@ -123,7 +128,9 @@
 🪑 [Placing objects](Guide-objects)<br>
 ⚖️ [Areas for a level](Guide-levels)<br>
 🎞️ [Loading screens](Guide-loading)<br>
+🎻 [Music of your own](Guide-music)<br>
 🪑 [Rooms and furniture](Guide-rooms)<br>
+🌌 [Skies of your own](Guide-skies)<br>
 🔊 [Sounds](Guide-sounds)<br>
 🧱 [New and changed tilesets](Guide-tilesets)<br>
 
@@ -138,6 +145,7 @@
 🧔 [Hair, beards and faces](Guide-faces)<br>
 🦎 [Peoples with a body of their own](Guide-races)<br>
 🐉 [Tails, wings and horns](Guide-tails)<br>
+🏹 [Ambushes](Guide-ambushes)<br>
 🎭 [People with something to do](Guide-life)<br>
 🐲 [New monsters](Guide-new-monsters)<br>
 🖼️ [Portraits](Guide-portraits)<br>
@@ -190,6 +198,7 @@
 📦 [Custom content](Guide-custom-content)<br>
 🤝 [A helper of your own](Guide-helper)<br>
 🐧 [A server with NWNX](Guide-nwnx)<br>
+🧩 [Working together](Guide-sharing)<br>
 
 </details>
 
@@ -200,6 +209,18 @@
 <details>
 <summary><b>The newest updates</b></summary>
 
+[321: The wiki follows by itself, whoever merges and however](Update-0321)<br>
+[320: A sword that you see first keeps its name, its price and its magic](Update-0320)<br>
+[319: Armor and clothes are one library, and one table knows every place of equipment](Update-0319)<br>
+[318: A fight is measured as a fight: four goblins by one fire are harder than one](Update-0318)<br>
+[317: Ambushes, nests and waves from a sentence](Update-0317)<br>
+[316: A sky of its own over your world](Update-0316)<br>
+[315: A tune of its own for every place](Update-0315)<br>
+[314: You hear a new voice before you say yes](Update-0314)<br>
+[313: Say what no list has, such as a raven on a tree stump, and it is built and stands in its place](Update-0313)<br>
+[312: Nothing and nobody ends up inside a wall any more](Update-0312)<br>
+[311: Your own things keep what you gave them, in every module that has your hak](Update-0311)<br>
+[310: Several people on one module: hand over your part, take in theirs, and nothing is lost](Update-0310)<br>
 [309: After a stop nothing is made twice, and the right agent stands still](Update-0309)<br>
 [308: The wiki explains busy people, textures, a story that stays, helpers and Linux servers](Update-0308)<br>
 [307: The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases](Update-0307)<br>
@@ -208,7 +229,19 @@
 [304: The wiki explains people, voices and areas](Update-0304)<br>
 [303: The README shows live whether everything works](Update-0303)<br>
 [302: When you stop it, it stays stopped until you have said how it goes on](Update-0302)<br>
+
+</details>
+
+<details>
+<summary><b>Updates 301 to 301</b></summary>
+
 [301: A new library begins with its page in the wiki](Update-0301)<br>
+
+</details>
+
+<details>
+<summary><b>Updates 201 to 300</b></summary>
+
 [300: The wiki says what the docs say, and keeps what you write there](Update-0300)<br>
 [299: What the makers of another toolset found out is at hand](Update-0299)<br>
 [298: Checks that have nothing to do with a change stay away](Update-0298)<br>
@@ -220,12 +253,6 @@
 [292: The wiki keeps up with every update](Update-0292)<br>
 [291: Say what you want, and the game's own thing becomes it](Update-0291)<br>
 [290: Your people speak aloud](Update-0290)<br>
-
-</details>
-
-<details>
-<summary><b>Updates 201 to 289</b></summary>
-
 [289: A crowd, a family or a whole story from a few words](Update-0289)<br>
 [288: Your own swords, towers and monsters can be changed, and keep what they got](Update-0288)<br>
 [287: Two quick saves are told apart](Update-0287)<br>

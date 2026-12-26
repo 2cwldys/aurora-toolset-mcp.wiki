@@ -97,6 +97,6 @@ The toolset moves nobody. Ask the user to look in the game: do they sit well on 
 
 <div align="center">
 
-⬅️ [Tails, wings and horns](Guide-tails)  ·  🏠 [Home](Home)  ·  [New monsters](Guide-new-monsters) ➡️
+⬅️ [Ambushes](Guide-ambushes)  ·  🏠 [Home](Home)  ·  [New monsters](Guide-new-monsters) ➡️
 
 </div>

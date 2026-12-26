@@ -1,6 +1,6 @@
 <img src="images/header-Sounds-from-a-sentence.svg" alt="Sounds from a sentence: Crows by day, a waterfall heard from 30 m, a door that creaks: said in a sentence, chosen by listening" width="100%">
 
-**On this page:** [Say it like this](#say-it-like-this) · [Step by step](#step-by-step) · [When it goes wrong](#when-it-goes-wrong) · [For agents](#for-agents) · [Its updates](#its-updates) · [In short](#in-short)
+**On this page:** [Say it like this](#say-it-like-this) · [Step by step](#step-by-step) · [When it goes wrong](#when-it-goes-wrong) · [For agents](#for-agents) · [What went wrong here once](#what-went-wrong-here-once) · [Its updates](#its-updates) · [In short](#in-short)
 
 ---
 
@@ -66,6 +66,17 @@ One quiet thing for the whole area (wind, a crowd), then what stands there (a fi
 - Give the same `name` again to change a sound. Only what you say changes.
 - Read the answer: it says what was made, what was placed and what was not.
 
+## What went wrong here once
+
+1 faults were mended here. They are written down so that nobody falls into them again.
+
+<details>
+<summary><b>Show them</b></summary>
+
+- **"Other music plays there", about the tune that was made for it** (`libraries/sounds/listened.py`): rows were compared with those that the game has for a tavern, and a row of one's own is none of these. Whatever stands behind the last row of the game was put there on purpose. `test_listened.py`.
+
+</details>
+
 ## Its updates
 
 - [Update 307](Update-0307): The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases
@@ -78,6 +89,6 @@ What an agent reads before each such job: [Sounds](Guide-sounds).
 
 <div align="center">
 
-⬅️ [Fights, loot and traps that fit a level](Fights-loot-and-traps-that-fit-a-level)  ·  🏠 [Home](Home)  ·  [Loading screens of your own places](Loading-screens-of-your-own-places) ➡️
+⬅️ [Ambushes and waves](Ambushes-and-waves)  ·  🏠 [Home](Home)  ·  [Music for every place](Music-for-every-place) ➡️
 
 </div>

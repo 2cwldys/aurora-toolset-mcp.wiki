@@ -87,6 +87,6 @@ What an agent reads before each such job: [Tails, wings and horns](Guide-tails).
 
 <div align="center">
 
-⬅️ [Gear with a name and magic](Gear-with-a-name-and-magic)  ·  🏠 [Home](Home)  ·  [Monsters of your own](Monsters-of-your-own) ➡️
+⬅️ [Your own things](Your-own-things)  ·  🏠 [Home](Home)  ·  [Monsters of your own](Monsters-of-your-own) ➡️
 
 </div>

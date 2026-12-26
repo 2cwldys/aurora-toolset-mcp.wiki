@@ -107,7 +107,7 @@ An **orange frame** around the toolset shows that the agent is in control.
 <a href="#monsters"><img src="images/card_monsters.webp" alt="Monsters: with movements and a voice" width="264"></a>
 <a href="#-new-models"><img src="images/card_models.webp" alt="New models: from Blender into your palette" width="264"></a>
 <a href="#it-makes-items"><img src="images/card_loot.webp" alt="Loot and shops: chests, traps, treasure, merchants" width="264"></a>
-<a href="Using-it"><img src="images/card_encounters.webp" alt="Encounters: ambushes that wait for players" width="264"></a>
+<a href="Using-it#ambushes-and-waves"><img src="images/card_encounters.webp" alt="Encounters: ambushes that wait for players" width="264"></a>
 <a href="#it-writes-conversations"><img src="images/card_stories.webp" alt="Stories: talks with choices, and a journal" width="264"></a>
 <a href="#it-writes-scripts-and-fixes-its-mistakes"><img src="images/card_scripts.webp" alt="Scripts: written, compiled, and corrected" width="264"></a>
 <a href="Using-it#haks-and-2da-tables"><img src="images/card_tables.webp" alt="Haks and tables: explained, checked, joined, packed" width="264"></a>
@@ -131,8 +131,10 @@ An **orange frame** around the toolset shows that the agent is in control.
 | 🚪&nbsp;**Ways&nbsp;between&nbsp;them** | Doors and transitions, [linked in both directions](#it-links-areas) |
 | 🧱&nbsp;**Tilesets** | Knows every tileset you have, [changes them, and makes new ones](#-tilesets) |
 | 🔊&nbsp;**Sounds** | [From the game, made here, or free ones from the internet](#-sounds) |
+| 🎻&nbsp;**Music** | [A new tune for each place](Using-it#music-of-your-own), composed from your words, by day, by night and in a fight |
+| 🌌&nbsp;**Skies** | [Painted from your words](Using-it#skies-of-your-own): two moons, northern lights, a storm over the sea |
 | 🧙&nbsp;**People** | [From one sentence](#-people-clothes-and-colors), or step by step: classes, skills, feats, spells, portraits, factions |
-| 🐺&nbsp;**Encounters** | Ambushes with their own spawn points |
+| 🐺&nbsp;**Encounters** | [Ambushes, nests and waves](Using-it#ambushes-and-waves): where all have to pass, and out of the dark |
 | 💎&nbsp;**Loot&nbsp;and&nbsp;shops** | Items with names, effects and descriptions, locked chests, traps, random treasure, merchants |
 | 📜&nbsp;**Stories** | Conversations with conditions, actions and script parameters, and journal entries |
 | 🧩&nbsp;**Scripts** | Written, compiled and attached, errors explained; changes to the game's default scripts, too |
@@ -651,6 +653,7 @@ You listen in your browser and take the one you like. They come from three place
 - **Monsters and things:** what a wolf sounds like when it attacks, or a chest when it opens.
 - **Only free ones:** public domain, or free with the author's name, which is kept in your hak.
 - **You are asked first.** You see the words that go out to the internet, and nothing else goes out.
+- **Music of its own:** *"a merry fiddle by day, a quiet harp by night"* is composed here, and you hear it first ([more](Using-it#music-of-your-own)).
 - **Conversations can be spoken aloud:** *"give the king and his servants a voice"*. You choose between three for each person, and all of it is made on your computer ([more](Using-it#voices)).
 - **It remembers what you prefer:** *"always look online for sounds"* or *"never go online"*.
 
@@ -876,7 +879,7 @@ Its clicks and keys go to the toolset only, not through your real mouse. More in
 
 <picture>
   <source media="(max-width: 600px)" srcset="images/flow_engine_tall.svg">
-  <img src="images/flow_engine.svg" alt="A shelf with a book for each library: rooms, people, clothes, weapons, things, monsters, tilesets, sounds, and an empty one for yours. Libraries know what to build. They all stand on the engine, which knows how to build: it has the toolset, files, backups, safety, preview and checks" width="100%">
+  <img src="images/flow_engine.svg" alt="A shelf with a book for each library: rooms, people, equipment, weapons, things, monsters, tilesets, sounds, and an empty one for yours. Libraries know what to build. They all stand on the engine, which knows how to build: it has the toolset, files, backups, safety, preview and checks" width="100%">
 </picture>
 
 - **The engine** works the toolset and the game's files, and keeps your module safe. It has never heard of a tavern or a goblin.

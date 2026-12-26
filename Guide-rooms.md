@@ -50,6 +50,6 @@ room is, the plan knows the rest: beds with their heads to the wall, chairs at t
 
 <div align="center">
 
-⬅️ [Loading screens](Guide-loading)  ·  🏠 [Home](Home)  ·  [Sounds](Guide-sounds) ➡️
+⬅️ [Music of your own](Guide-music)  ·  🏠 [Home](Home)  ·  [Skies of your own](Guide-skies) ➡️
 
 </div>

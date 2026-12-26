@@ -96,6 +96,6 @@ with the module, haks and .tlk. Saying "run my module" again renews module, haks
 
 <div align="center">
 
-⬅️ [A helper of your own](Guide-helper)  ·  🏠 [Home](Home)
+⬅️ [A helper of your own](Guide-helper)  ·  🏠 [Home](Home)  ·  [Working together](Guide-sharing) ➡️
 
 </div>

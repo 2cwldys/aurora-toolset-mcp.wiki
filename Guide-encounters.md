@@ -4,11 +4,13 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-**On this page:** [Make one](#make-one) · [Properties](#properties-saved-in-encounter-list-in-the-git-blueprint-ute) · [How creatures are chosen](#how-creatures-are-chosen) · [Challenge rating](#challenge-rating) · [Balance rules of thumb](#balance-rules-of-thumb-all-unconfirmed-guidance-play-test) · [XP and loot](#xp-and-loot) · [Fixed creature or encounter](#fixed-creature-or-encounter)
+**On this page:** [Make one by hand](#make-one-by-hand) · [Properties](#properties-saved-in-encounter-list-in-the-git-blueprint-ute) · [How creatures are chosen](#how-creatures-are-chosen) · [Challenge rating](#challenge-rating) · [Balance rules of thumb](#balance-rules-of-thumb-all-unconfirmed-guidance-play-test) · [XP and loot](#xp-and-loot) · [Fixed creature or encounter](#fixed-creature-or-encounter)
 
 ---
 
-## Make one
+**Quickest:** `make_encounter` with the user's own words, "four goblins ambush the party at the bridge": it finds the spot, who comes, from where, and how hard it is, also waves, nests and "only at night" (guide `ambushes`).
+
+## Make one by hand
 Choose an encounter in the palette (or Wizards > Encounter Wizard), then `click_world` with mode "meters" and outline=true. Draw it across the
 path, so players are inside it before they see the spawn points. The first corner is the object's location.
 Then right-click > Add Spawn Point and click walkable ground; repeat. Spawn points show only while the encounter is selected.

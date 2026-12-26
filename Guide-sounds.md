@@ -57,6 +57,6 @@ named where the module is published. Sounds with other licenses are never offere
 
 <div align="center">
 
-⬅️ [Rooms and furniture](Guide-rooms)  ·  🏠 [Home](Home)  ·  [New and changed tilesets](Guide-tilesets) ➡️
+⬅️ [Skies of your own](Guide-skies)  ·  🏠 [Home](Home)  ·  [New and changed tilesets](Guide-tilesets) ➡️
 
 </div>

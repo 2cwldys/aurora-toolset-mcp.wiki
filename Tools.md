@@ -1,10 +1,10 @@
 <img src="images/header-Tools.svg" alt="Tools: Every tool the agent has, and what it does" width="100%">
 
-**On this page:** [🔌 Opening, stopping and going on](#-opening-stopping-and-going-on) · [⚡ Whole jobs in one call](#-whole-jobs-in-one-call) · [👀 Seeing](#-seeing) · [🖱️ Clicking and typing](#️-clicking-and-typing) · [🪟 Windows and forms, by name](#-windows-and-forms-by-name) · [🗺️ The area view](#️-the-area-view) · [💾 Saving and checking](#-saving-and-checking) · [⚔️ Gameplay](#️-gameplay) · [📦 Custom content](#-custom-content) · [Looking before anything is made](#looking-before-anything-is-made) · [Nothing new without a look, see rehearsal.py](#nothing-new-without-a-look-see-rehearsalpy) · [📓 Notes and skills](#-notes-and-skills) · [📚 Library](#-library-helper) · [📚 Library](#-library-levels) · [📚 Library](#-library-loading) · [📚 Library](#-library-memory) · [📚 Library](#-library-monsters) · [📚 Library](#-library-nwnx) · [📚 Library](#-library-portraits) · [📚 Library](#-library-rules) · [📚 Library](#-library-sculpting) · [📚 Library](#-library-sounds) · [📚 Library](#-library-speech) · [📚 Library](#-library-textures) · [📚 Library](#-library-tilesets)
+**On this page:** [🔌 Opening, stopping and going on](#-opening-stopping-and-going-on) · [⚡ Whole jobs in one call](#-whole-jobs-in-one-call) · [👀 Seeing](#-seeing) · [🖱️ Clicking and typing](#️-clicking-and-typing) · [🪟 Windows and forms, by name](#-windows-and-forms-by-name) · [🗺️ The area view](#️-the-area-view) · [💾 Saving and checking](#-saving-and-checking) · [⚔️ Gameplay](#️-gameplay) · [📦 Custom content](#-custom-content) · [Looking before anything is made](#looking-before-anything-is-made) · [Nothing new without a look, see rehearsal.py](#nothing-new-without-a-look-see-rehearsalpy) · [📓 Notes and skills](#-notes-and-skills) · [📚 Library](#-library-encounters) · [📚 Library](#-library-helper) · [📚 Library](#-library-levels) · [📚 Library](#-library-loading) · [📚 Library](#-library-memory) · [📚 Library](#-library-monsters) · [📚 Library](#-library-music) · [📚 Library](#-library-nwnx) · [📚 Library](#-library-portraits) · [📚 Library](#-library-rules) · [📚 Library](#-library-sculpting) · [📚 Library](#-library-sharing) · [📚 Library](#-library-skies) · [📚 Library](#-library-sounds) · [📚 Library](#-library-speech) · [📚 Library](#-library-textures) · [📚 Library](#-library-tilesets)
 
 ---
 
-All 125 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
+All 129 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
 
 Click a name for the details.
 
@@ -155,7 +155,7 @@ Click a name for the details.
 
 | Tool | What it does |
 |---|---|
-| [`make_it`](#make_it) | Make exactly what preview showed, without sending it again, in the open module and its palette |
+| [`make_it`](#make_it) | Make exactly what preview showed, without sending it again, in the open module |
 | [`look_at_tags`](#look_at_tags) | What the user tagged on the preview page ("look at my 3rd tag") |
 | [`repair_model`](#repair_model) | Look for faults in a 3D model (.glb or .gltf) and repair them in a copy |
 | [`study_movements`](#study_movements) | Understand how something moves before you change it |
@@ -172,6 +172,12 @@ Click a name for the details.
 | [`world`](#world) | The palette of the user's world |
 | [`prefer`](#prefer) | Remember for all later talks what the user likes, when they say so |
 | [`save_note`](#save_note) | Remember one short, lasting fact about the toolset's interface |
+
+**📚 Library: encounters**
+
+| Tool | What it does |
+|---|---|
+| [`make_encounter`](#make_encounter) | Ambushes, nests and waves of enemies in the user's words |
 
 **📚 Library: helper**
 
@@ -204,6 +210,12 @@ Click a name for the details.
 |---|---|
 | [`make_monster`](#make_monster) | Make a new monster, animal or person with a body, movements or sounds of its own, in a hak of your own |
 
+**📚 Library: music**
+
+| Tool | What it does |
+|---|---|
+| [`make_music`](#make_music) | Music of its own for an area |
+
 **📚 Library: nwnx**
 
 | Tool | What it does |
@@ -228,6 +240,18 @@ Click a name for the details.
 |---|---|
 | [`sculpt`](#sculpt) | Model a thing in Blender |
 
+**📚 Library: sharing**
+
+| Tool | What it does |
+|---|---|
+| [`share_work`](#share_work) | Several people on one module |
+
+**📚 Library: skies**
+
+| Tool | What it does |
+|---|---|
+| [`make_sky`](#make_sky) | A sky of its own over an area, painted from a sentence |
+
 **📚 Library: sounds**
 
 | Tool | What it does |
@@ -239,7 +263,7 @@ Click a name for the details.
 
 | Tool | What it does |
 |---|---|
-| [`give_voice`](#give_voice) | Conversations spoken aloud |
+| [`give_voice`](#give_voice) | Speaks conversations aloud |
 
 **📚 Library: textures**
 
@@ -574,7 +598,7 @@ look_up(question: str, where: Literal['all', *reference.PLACES] = 'all', web: bo
 
 Stuck or unsure? Looks through all guides, notes, faults, functions, tables and the store at once, and answers with the few lines that matter.
 If nothing fits, the user is asked for the web; web=true asks at once.
-where: only there, each line with that text, such as "nw_it_torch001", or functions by plain words.
+where: only there, each line with that text, such as "nw_it_torch001"; functions also by plain words.
 
 game: its standard scripts. campaigns: the scripts of all official modules. tables: rows of the .2da tables, or a whole one by its name, such as "armor.2da". utility: Finaldeath's helper functions (MIT license). nwnx: functions for servers. functions: notes, engine functions and constants by name or plain words ("make a creature sit"). read_script then shows a script.
 
@@ -853,7 +877,7 @@ original_areas(tileset: str, show: str = '', contains: str = '')
 
 How the game's own makers used a tileset: lists the areas of the original campaigns made with it, by name and size. show = one of these names shows it
 from above, with its ground, roads, buildings and furniture. contains: only names with this word, such as "inn". Look at one or two before you design an
-area in a tileset you don't know. Nothing is copied into the module.
+area in a tileset you don't know. Nothing is copied.
 
 ### area_map
 
@@ -910,7 +934,7 @@ update_original(module: str, user_said: str | None = None)
 ```
 
 Replace the user's own module with the saved work from its copy NAME_agent.mod; a backup is made first. Call it when a piece of work is finished and saved,
-first without user_said: it changes nothing and gives the question for the user, who must have tested the copy. After their yes call it again with user_said =
+first without user_said: that changes nothing and gives the question for the user, who must have tested the copy. After their yes call it again with user_said =
 their own words, never yours. With a file dont_ask.txt of the user the first call replaces it at once. Never make that file.
 
 ### inspect_module
@@ -1229,15 +1253,14 @@ preview(what: str = '', name: str = '', area: str = '', tileset: str = '', size:
 Show in the user's browser how it will look in the game, and you one small picture. Nothing is made. The tools show what is new by themselves like this: go on as if it was there, all of
 a wish is one preview, and make_it makes it after the user's yes. This is for the rest:
 drop: takes steps of preview number out again: "3", "2-4" or "all".
-area "NAME > DOOR" or "NAME > x, y, north" (meters): what a player sees there, "NAME > way in", "NAME > heart": the finished scene.
-what: the sentence for make_person or make_thing, with name as there; each line is one of them, side by side. Or the name of anything there is: creature,
+area "NAME > DOOR" or "NAME > x, y, north" (meters): what a player sees there, "NAME > sky": looking up, "NAME > way in", "NAME > heart": the finished scene.
+what: the sentence for make_person or make_thing, with name as there; each line is one of them, side by side. Or the name of anything: creature,
 placeable, item, door, model, area, tileset, building of tileset, or what the list on the page has: "conversation Ann (mill.dlg)".
-area with steps as in shape_terrain and things as in place: a plan. A new area: tileset and size [wide, high] in tiles as well. number: go on with that plan, or alone: shows that preview again.
+area with steps as in shape_terrain and things as in place: a plan; a new area: also tileset and size [wide, high] in tiles. number: go on with that plan; alone: shows it again.
 tool with values: what that tool would make. wait: at most so many seconds for the user's answer.
 
 tool is one of new_area, furnish, make_placeable, make_item, make_armor, make_monster, change_armor, edit_blueprint,
-change_tileset or build_into. All other tools that make something show it by themselves, unless the user wants no previews or fast mode is on. What only looks (area_map, review_area, find_blueprints,
-the verify tools) sees the module as it will be.
+change_tileset or build_into. The others show it by themselves, except in fast mode. What only looks (area_map, review_area, find_blueprints, the verify tools) sees the module as it will be.
 
 ## Nothing new without a look, see rehearsal.py
 
@@ -1247,8 +1270,8 @@ the verify tools) sees the module as it will be.
 make_it(number: int = 0, area: str = '', x: float | None = None, y: float | None = None, next_to: str = '', user_said: str = '')
 ```
 
-Make exactly what preview showed, without sending it again, in the open module and its palette; a plan is built. area with x and y in meters, or next_to,
-also places it. number: of an earlier preview, else the last. Only after the user's yes, by the page's button or in the chat.
+Make exactly what preview showed, without sending it again, in the open module. area with x and y in meters, or next_to, also places it.
+number: of an earlier preview, else the last. Only after the user's yes, by the page's button or in the chat.
 user_said: their own words then, never yours.
 
 ### look_at_tags
@@ -1366,6 +1389,17 @@ save_note(text: str)
 
 Remember one short, lasting fact about the toolset's interface.
 
+## 📚 Library: encounters
+
+### make_encounter
+
+```python
+make_encounter(area: str, what: str)
+```
+
+Ambushes, nests and waves of enemies in the user's words: who, where, when. "four bandits at the bridge, two archers behind the rocks, only at night, comes back after 10 minutes". Then "make it harder", "add two wolves to the
+ambush", "which are there?", "remove it".
+
 ## 📚 Library: helper
 
 ### helper
@@ -1453,6 +1487,21 @@ Without moves_like it is the creature that comes nearest to its name.
 cells: other columns of appearance.2da. It is checked to be compatible with the creature it moves like. Faults of the model are repaired, and the answer
 says which; repair=false leaves them.
 
+## 📚 Library: music
+
+### make_music
+
+```python
+make_music(what: str, area: str = '', hak: str = 'my_things')
+```
+
+Music of its own for an area: "a merry tavern dance with a fiddle", "by night: a quiet lute", or a file of the user's.
+
+Several at once: "by day a merry dance, by night a quiet lute, and war drums in a fight". What can be said: the kind of place or scene, sad, merry, slow, fast, who plays (lute, harp, flute, fiddle, horns, choir,
+organ, bagpipe, drums ..), without somebody, "two minutes long", "without a pause". Then for the same area: "another one", "slower by night", "with a flute" change what plays there; "the game's own" takes it back.
+area: a name, several with commas, or "everywhere"; without it the music is only made. A file: its whole path, .mp3 or .wav, "C:/music/inn.mp3, by night".
+One of the game's pieces without a word about who plays: shape_terrain with "mood".
+
 ## 📚 Library: nwnx
 
 ### nwnx_server
@@ -1503,7 +1552,7 @@ sculpt(name: str = '', steps: list[str] | str = '', begin: str = '', look_at: st
 ```
 
 Model a thing in Blender. name: ALL of the user's words for it, as they were said, and NO steps: name="a wooden signpost with a skull on top and rusty fittings". The steps are made of these words, on the nearest thing of the game. The answer
-shows it, and names what was LEFT OUT because the game has no such thing or no place for it: tell the user, and add no ideas of your own. Then make_thing("sculpted NAME", next_to=...).
+shows it, and names what was LEFT OUT because the game has no such thing or no place for it: tell the user, and add no ideas of your own. With its place in the words ("a crypt with a stone coffin") it is brought there at once, else: make_thing("sculpted NAME", area=...).
 
 steps: only for a change of it that the user asks for (name: as the answer calls it), or to build what the game has nothing like, the largest piece first. One sentence each, NAME is a piece:
 "add a cylinder called body, 0.5 m across, 1.2 m high, green glass", "add a ring around the top of the NAME, bronze", "add four legs under the corners of the NAME, 0.1 x 0.1 x 0.2 m, oak", "add 8 spikes in a circle around the NAME, steel",
@@ -1512,6 +1561,39 @@ steps: only for a change of it that the user asks for (name: as the answer calls
 "repeat the NAME 3 times to the right, 0.5 m apart", "mirror the NAME from left to right", "paint the NAME dark red leather", "paint the bands brass", "the lid opens at the back", "the wheel turns", "undo".
 begin: only to choose it yourself: a blueprint or name of the game ("plc_chest2"), a .glb file, or a sentence for make_thing; "?" shows the three nearest things of the game; "from scratch" only if the user wants no original.
 look_at: "back", "top", or a piece by its name, for another picture.
+
+## 📚 Library: sharing
+
+### share_work
+
+```python
+share_work(what: str)
+```
+
+Several people on one module: "pack the harbor for Anna", "take in bens.zip", "I work on the harbor".
+
+pack: areas, people, things, scripts, conversations by name, several with commas, "all since yesterday", "all since the last pack" or "everything". All they need comes along, also rows, models and texts
+of the user's own haks. The answer says what is missing, and what others made: the user has to ask them before it goes on to somebody.
+take in: the file of another. It is shown first, and nothing of the user's is replaced without their word. What only they changed comes in, what both changed is asked with a number, both sides beside each
+other: ask the user, then call it once more with their answer, "take in bens.zip: his for 1 and 3, mine for the rest". What nobody decides stays as the user has it.
+"I work on the harbor", "the harbor is done", "who works where": a small list in the folder that all of them share, prefer("shared folder", ...). Whoever changes something there is told about it.
+Names, tags and numbers that both used for different things get out of each other's way by themselves. If both take in the other's pack, both have the same in the end.
+
+## 📚 Library: skies
+
+### make_sky
+
+```python
+make_sky(what: str, area: str = '', hak: str = 'my_things')
+```
+
+A sky of its own over an area, painted from a sentence: "a red evening sky with two moons", "a storm over the harbor with lightning".
+
+What can be said: morning, day, evening or night, or several: "by day blue with small clouds, by night northern lights"; colors of the sky, the clouds, the stars and the moons; how many moons, planets (with rings),
+comets, suns; an eclipse, the milky way, falling stars, a rainbow; clouds, storm, rain, snow, mist; what stands on the horizon: hills, mountains, woods, the sea, a desert, a town, a village, a castle, a volcano.
+The area gets the light, the mist and the weather that belong to it; "only the sky" leaves them, "keep the light" that alone. Then for the same area: "with three moons", "darker", "without clouds", "another one" change it.
+"the game's own, a storm" or "no sky" takes it away.
+area: a name, several with commas, or "everywhere"; without it the sky is only painted. Skies of the game without anything special: shape_terrain with "mood".
 
 ## 📚 Library: sounds
 
@@ -1549,9 +1631,9 @@ What creatures and placeables sound like: edit_blueprint with {"Sounds": "attack
 give_voice(who: str, area: str = '', hak: str = 'my_things')
 ```
 
-Conversations spoken aloud: "the king and his servants", "Marta: older".
+Speaks conversations aloud: "the king", "Marta: older".
 
-Each person gets a voice that fits them. One sentence in each line, also "everybody", "voice 2 for Marta". Whom you name must have a conversation; all that they say in it is spoken, brackets and *gestures* aren't: [whispers], [shouts], [laughs], [sad], [tired] tell how it is said. "the guard whispers 'Halt!'" is for one line.
+"the king and his servants": each person gets a voice that fits them. One sentence in each line, also "everybody", "voice 2 for Marta". Whom you name must have a conversation; all that they say in it is spoken, brackets and *gestures* aren't: [whispers], [shouts], [laughs], [sad], [tired] tell how it is said. "the guard whispers 'Halt!'" is for one line.
 What can be said of a voice: old, young, child, deep, high, gruff, gentle, slow, quick, a dwarf, a giant, a ghost, a man, a woman, and older, younger, deeper, higher, rougher, slower, faster than now.
 The voice stays with the person. Call it again after their conversation has changed: only new lines are spoken. "Marta: silent" takes it away, and "say Xvim as Zvim" teaches a name for good.
 A line that has a sound of the user's own keeps it, unless you add "instead of their own". area: only those who stand there.

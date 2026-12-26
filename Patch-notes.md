@@ -11,6 +11,18 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 321 | 2026-12-26 | [The wiki follows by itself, whoever merges and however](Update-0321) |
+| 320 | 2026-12-26 | [A sword that you see first keeps its name, its price and its magic](Update-0320) |
+| 319 | 2026-12-26 | [Armor and clothes are one library, and one table knows every place of equipment](Update-0319) |
+| 318 | 2026-12-26 | [A fight is measured as a fight: four goblins by one fire are harder than one](Update-0318) |
+| 317 | 2026-12-26 | [Ambushes, nests and waves from a sentence](Update-0317) |
+| 316 | 2026-12-26 | [A sky of its own over your world](Update-0316) |
+| 315 | 2026-12-26 | [A tune of its own for every place](Update-0315) |
+| 314 | 2026-12-26 | [You hear a new voice before you say yes](Update-0314) |
+| 313 | 2026-12-26 | [Say what no list has, such as a raven on a tree stump, and it is built and stands in its place](Update-0313) |
+| 312 | 2026-12-26 | [Nothing and nobody ends up inside a wall any more](Update-0312) |
+| 311 | 2026-12-26 | [Your own things keep what you gave them, in every module that has your hak](Update-0311) |
+| 310 | 2026-12-26 | [Several people on one module: hand over your part, take in theirs, and nothing is lost](Update-0310) |
 | 309 | 2026-12-26 | [After a stop nothing is made twice, and the right agent stands still](Update-0309) |
 | 308 | 2026-12-26 | [The wiki explains busy people, textures, a story that stays, helpers and Linux servers](Update-0308) |
 | 307 | 2026-12-26 | [The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases](Update-0307) |

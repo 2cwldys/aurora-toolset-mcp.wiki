@@ -64,6 +64,6 @@ What an agent reads before each such job: [The story of a module](Guide-memory).
 
 <div align="center">
 
-⬅️ [Haks, your own and others'](Haks-your-own-and-others)  ·  🏠 [Home](Home)  ·  [A helper of your own](A-helper-of-your-own) ➡️
+⬅️ [Build together](Build-together)  ·  🏠 [Home](Home)  ·  [A helper of your own](A-helper-of-your-own) ➡️
 
 </div>

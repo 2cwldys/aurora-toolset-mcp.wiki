@@ -29,6 +29,6 @@ The game's own devil tail is brown on everybody. So a tiefling gets a new one, p
 
 <div align="center">
 
-⬅️ [Peoples with a body of their own](Guide-races)  ·  🏠 [Home](Home)  ·  [People with something to do](Guide-life) ➡️
+⬅️ [Peoples with a body of their own](Guide-races)  ·  🏠 [Home](Home)  ·  [Ambushes](Guide-ambushes) ➡️
 
 </div>

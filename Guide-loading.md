@@ -34,6 +34,6 @@ While an area loads, players see a picture. Without a word it is one of the game
 
 <div align="center">
 
-⬅️ [Areas for a level](Guide-levels)  ·  🏠 [Home](Home)  ·  [Rooms and furniture](Guide-rooms) ➡️
+⬅️ [Areas for a level](Guide-levels)  ·  🏠 [Home](Home)  ·  [Music of your own](Guide-music) ➡️
 
 </div>
