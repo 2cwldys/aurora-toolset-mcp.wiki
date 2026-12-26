@@ -15,16 +15,29 @@
 <summary><b>🍺 What you can build</b></summary>
 
 ➡️ [Each area by itself](What-you-can-build)<br>
+🗺️ [Areas and the land](Areas-and-the-land)<br>
 🛡️ [Stay in control](Stay-in-control)<br>
 👁️ [See it first](See-it-first)<br>
+🗣️ [Conversations and voices](Conversations-and-voices)<br>
+🚪 [Ways and doors](Ways-and-doors)<br>
+🧑‍🌾 [People from one sentence](People-from-one-sentence)<br>
+🪑 [Rooms that furnish themselves](Rooms-that-furnish-themselves)<br>
 
 </details>
 
 <details>
-<summary><b>⚙️ How it is built</b></summary>
+<summary><b>⚙️ Backend: how it works inside</b></summary>
 
-➡️ [The big parts underneath](How-it-is-built)<br>
+➡️ [The way of a wish](How-it-is-built)<br>
+🧭 [From a sentence to a module](From-a-sentence-to-a-module)<br>
+🖱️ [How the toolset is driven](How-the-toolset-is-driven)<br>
+🗃️ [What a module is made of](What-a-module-is-made-of)<br>
+🪟 [Inside the previewer](Inside-the-previewer)<br>
 🏗️ [One engine, many libraries](One-engine-many-libraries)<br>
+🌙 [Inside the local agent](Inside-the-local-agent)<br>
+🎫 [The line for heavy work](The-line-for-heavy-work)<br>
+🧪 [How it is tested](How-it-is-tested)<br>
+📜 [Notes, updates and this wiki](Notes-updates-and-this-wiki)<br>
 
 </details>
 
@@ -41,6 +54,7 @@
 
 ➡️ [Tasks with solutions](Lessons-for-agents)<br>
 🍺 [A tavern with people in it](A-tavern-with-people-in-it)<br>
+🕳️ [A village with a secret below](A-village-with-a-secret-below)<br>
 
 </details>
 
@@ -164,6 +178,11 @@
 <details>
 <summary><b>The newest updates</b></summary>
 
+[306: The wiki explains its backend](Update-0306)<br>
+[305: The wiki explains rooms, ways and doors, with a lesson for agents](Update-0305)<br>
+[304: The wiki explains people, voices and areas](Update-0304)<br>
+[303: The README shows live whether everything works](Update-0303)<br>
+[302: When you stop it, it stays stopped until you have said how it goes on](Update-0302)<br>
 [301: A new library begins with its page in the wiki](Update-0301)<br>
 [300: The wiki says what the docs say, and keeps what you write there](Update-0300)<br>
 [299: What the makers of another toolset found out is at hand](Update-0299)<br>
@@ -179,17 +198,17 @@
 [289: A crowd, a family or a whole story from a few words](Update-0289)<br>
 [288: Your own swords, towers and monsters can be changed, and keep what they got](Update-0288)<br>
 [287: Two quick saves are told apart](Update-0287)<br>
+
+</details>
+
+<details>
+<summary><b>Updates 201 to 286</b></summary>
+
 [286: Minimize the toolset, and the work goes on](Update-0286)<br>
 [285: In fast mode a whole wish goes into the module in one go](Update-0285)<br>
 [284: The guard greets your dwarf, and the baker remembers you](Update-0284)<br>
 [283: A preview can't become ugly any more without somebody noticing it](Update-0283)<br>
 [282: Big modules and big haks are answered much faster](Update-0282)<br>
-
-</details>
-
-<details>
-<summary><b>Updates 201 to 281</b></summary>
-
 [281: An area gets a loading screen of its own](Update-0281)<br>
 [280: After a mend only what was red is checked again](Update-0280)<br>
 [279: A model that you change in Blender before your yes is shown again](Update-0279)<br>

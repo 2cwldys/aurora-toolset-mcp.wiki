@@ -30,6 +30,6 @@ Every new thing that somebody adds comes with an explanation that you can look a
 
 <div align="center">
 
-⬅️ [Update 300](Update-0300)  ·  🏠 [Home](Home)
+⬅️ [Update 300](Update-0300)  ·  🏠 [Home](Home)  ·  [Update 302](Update-0302) ➡️
 
 </div>

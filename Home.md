@@ -6,7 +6,7 @@
 
 [<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_tour_tall.webp"><img src="images/sign_tour.webp" alt="A wooden sign: The full tour" title="Everything it can do, in moving pictures" width="25%"></picture>](Full-tour)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_build_tall.webp"><img src="images/sign_build.webp" alt="A wooden sign: What you can build" title="Each area by itself, with pictures and step by step" width="25%"></picture>](What-you-can-build)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_journeys_tall.webp"><img src="images/sign_journeys.webp" alt="A wooden sign: Journeys" title="From the first sentence to something finished" width="25%"></picture>](Journeys)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_news_tall.webp"><img src="images/sign_news.webp" alt="A wooden sign: What is new" title="What each update changed, and what it does for you" width="25%"></picture>](Patch-notes)
 
-[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_inside_tall.webp"><img src="images/sign_inside.webp" alt="A wooden sign: How it is built" title="The engine, its libraries, and why they are like that" width="25%"></picture>](How-it-is-built)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_lessons_tall.webp"><img src="images/sign_lessons.webp" alt="A wooden sign: Lessons for agents" title="Tasks with solutions, for Claude and local agents" width="25%"></picture>](Lessons-for-agents)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_pitfalls_tall.webp"><img src="images/sign_pitfalls.webp" alt="A wooden sign: Pitfalls" title="What went wrong once, and what keeps it away" width="25%"></picture>](Pitfalls)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_part_tall.webp"><img src="images/sign_part.webp" alt="A wooden sign: Take part" title="Give something back, or make it your own" width="25%"></picture>](Take-part)
+[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_inside_tall.webp"><img src="images/sign_inside.webp" alt="A wooden sign: Backend" title="How it works inside: the way of a wish, the toolset, the files, the checks" width="25%"></picture>](How-it-is-built)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_lessons_tall.webp"><img src="images/sign_lessons.webp" alt="A wooden sign: Lessons for agents" title="Tasks with solutions, for Claude and local agents" width="25%"></picture>](Lessons-for-agents)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_pitfalls_tall.webp"><img src="images/sign_pitfalls.webp" alt="A wooden sign: Pitfalls" title="What went wrong once, and what keeps it away" width="25%"></picture>](Pitfalls)[<picture><source media="(max-width: 600px)" srcset="https://github.com/2cwldys/aurora-toolset-mcp/wiki/images/sign_part_tall.webp"><img src="images/sign_part.webp" alt="A wooden sign: Take part" title="Give something back, or make it your own" width="25%"></picture>](Take-part)
 
 <div align="center">
 
@@ -85,11 +85,11 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
-- [Update 301: A new library begins with its page in the wiki](Update-0301)
-- [Update 300: The wiki says what the docs say, and keeps what you write there](Update-0300)
-- [Update 299: What the makers of another toolset found out is at hand](Update-0299)
-- [Update 298: Checks that have nothing to do with a change stay away](Update-0298)
-- [Update 297: What is new is explained in the wiki with the same update](Update-0297)
+- [Update 306: The wiki explains its backend](Update-0306)
+- [Update 305: The wiki explains rooms, ways and doors, with a lesson for agents](Update-0305)
+- [Update 304: The wiki explains people, voices and areas](Update-0304)
+- [Update 303: The README shows live whether everything works](Update-0303)
+- [Update 302: When you stop it, it stays stopped until you have said how it goes on](Update-0302)
 - 📰 [All patch notes](Patch-notes)
 
 ## Where do you want to go?
@@ -104,7 +104,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | [What you can build](What-you-can-build) | Each area by itself, with pictures and step by step |
 | [Journeys](Journeys) | From the first sentence to something finished |
 | [What is new](Patch-notes) | What each update changed, and what it does for you |
-| [How it is built](How-it-is-built) | The engine, its libraries, and why they are like that |
+| [Backend](How-it-is-built) | How it works inside: the way of a wish, the toolset, the files, the checks |
 | [Lessons for agents](Lessons-for-agents) | Tasks with solutions, for Claude and local agents |
 | [Pitfalls](Pitfalls) | What went wrong once, and what keeps it away |
 | [Take part](Take-part) | Give something back, or make it your own |

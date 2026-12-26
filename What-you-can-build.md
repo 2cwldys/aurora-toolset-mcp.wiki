@@ -6,6 +6,13 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 <tr>
 <td width="33%" valign="top" align="center">
 
+[<img src="images/card-Areas-and-the-land.svg" alt="Areas and the land" width="100%">](Areas-and-the-land)
+
+**[Areas and the land](Areas-and-the-land)**<br>A village from one sentence, or a hill with a road laid corner by corner: tilesets, water, roads, buildings and a larger map later
+
+</td>
+<td width="33%" valign="top" align="center">
+
 [<img src="images/card-Stay-in-control.svg" alt="Stay in control" width="100%">](Stay-in-control)
 
 **[Stay in control](Stay-in-control)**<br>Stop it at once, tell it something, take a step back, and decide yourself what counts
@@ -16,6 +23,38 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 [<img src="images/card-See-it-first.svg" alt="See it first" width="100%">](See-it-first)
 
 **[See it first](See-it-first)**<br>Walk through everything before it is made, change it, and only then say yes
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Conversations-and-voices.svg" alt="Conversations and voices" width="100%">](Conversations-and-voices)
+
+**[Conversations and voices](Conversations-and-voices)**<br>A whole talk in one go, with branches, scripts and a voice for each person that you hear on the page first
+
+</td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Ways-and-doors.svg" alt="Ways and doors" width="100%">](Ways-and-doors)
+
+**[Ways and doors](Ways-and-doors)**<br>What lies behind a door: a house, a cellar below it, both ways linked and checked
+
+</td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-People-from-one-sentence.svg" alt="People from one sentence" width="100%">](People-from-one-sentence)
+
+**[People from one sentence](People-from-one-sentence)**<br>Somebody with a face, clothes, a place and something to do: a harbor master, a crowd by a well, a portrait of their own
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Rooms-that-furnish-themselves.svg" alt="Rooms that furnish themselves" width="100%">](Rooms-that-furnish-themselves)
+
+**[Rooms that furnish themselves](Rooms-that-furnish-themselves)**<br>Halls, crypts and caves from a sentence: thrones at the head, coffins in the crypt, a lake with a bridge, and something more whenever you ask
 
 </td>
 </tr>

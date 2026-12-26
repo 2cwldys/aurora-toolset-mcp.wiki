@@ -160,6 +160,6 @@ save_preview(name="Gilded Oak, first try")
 
 <div align="center">
 
-⬅️ [Stay in control](Stay-in-control)  ·  🏠 [Home](Home)
+⬅️ [Stay in control](Stay-in-control)  ·  🏠 [Home](Home)  ·  [Conversations and voices](Conversations-and-voices) ➡️
 
 </div>

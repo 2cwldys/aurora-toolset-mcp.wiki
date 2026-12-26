@@ -110,6 +110,6 @@ A helper changes only its own area, and never the same one as you. What it bring
 
 <div align="center">
 
-🏠 [Home](Home)
+🏠 [Home](Home)  ·  [A village with a secret below](A-village-with-a-secret-below) ➡️
 
 </div>

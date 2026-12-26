@@ -4,9 +4,16 @@
 
 <br>
 
+<!-- the third row is live: a badge for each file in .github/workflows, with what its last run on main said. The last one is written by hand, until the Node toolset can do everything -->
 <img src="images/badge_game.svg" alt="Neverwinter Nights: Enhanced Edition"> <img src="images/badge_toolset.svg" alt="Toolset 89.8193.37-17"> <img src="images/badge_mcp.svg" alt="MCP server"> <img src="images/badge_license.svg" alt="License: GPLv3">
 <br>
 <img src="images/badge_windows.svg" alt="Windows 11"> <img src="images/badge_python.svg" alt="Python 3.13 included"> <img src="images/badge_mouse.svg" alt="Your mouse stays yours"> <img src="images/badge_stop.svg" alt="Stop with Ctrl+Alt+End">
+<br>
+<a href="https://github.com/2cwldys/aurora-toolset-mcp/actions/workflows/checks.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/2cwldys/aurora-toolset-mcp/checks.yml?branch=main&label=build&labelColor=1b2136&logo=githubactions&logoColor=white" alt="Build: whether all checks of the last update passed" title="All tests, on Windows and Linux"></a>
+<a href="https://github.com/2cwldys/aurora-toolset-mcp/actions/workflows/previewer.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/2cwldys/aurora-toolset-mcp/previewer.yml?branch=main&label=previewer&labelColor=1b2136&logo=threedotjs&logoColor=white" alt="Previewer: whether its servers and its page work, and a real browser draws a room" title="The previewer, tried with a real browser"></a>
+<a href="https://github.com/2cwldys/aurora-toolset-mcp/actions/workflows/codeql.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/2cwldys/aurora-toolset-mcp/codeql.yml?branch=main&label=CodeQL&labelColor=1b2136&logo=github&logoColor=white" alt="CodeQL: whether the last security scan went through" title="GitHub's own scan for security faults"></a>
+<a href="https://github.com/2cwldys/aurora-toolset-mcp/actions/workflows/wiki.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/2cwldys/aurora-toolset-mcp/wiki.yml?branch=main&label=wiki&labelColor=1b2136&logo=gitbook&logoColor=white" alt="Wiki: whether it says what the docs say" title="The wiki, compared with the docs"></a>
+<a href="Status#the-node-toolset"><img src="https://img.shields.io/badge/node_toolset-under_construction-9e6a03?labelColor=1b2136&logo=nodedotjs&logoColor=white" alt="Node toolset: our own toolset, which exports to Aurora, to Moonglow or straight into the game. Under construction" title="Our own toolset, without Aurora and without Moonglow. Under construction"></a>
 
 <br>
 
@@ -257,7 +264,7 @@ Pictures from the real toolset, one after each step.
 > [!TIP]
 > **No module yet?** Just say what you want: *"a dining hall in a castle"*. You get a new module.<br>
 > **Changed your mind?** Just say so while it works, and it adjusts.<br>
-> **Ctrl+Alt+End** stops it at once, from any program, until you tell it to go on.
+> **Ctrl+Alt+End** stops it at once, from any program. Then you say how it goes on.
 
 ## 📱 Mobile mode
 
@@ -893,6 +900,8 @@ Its clicks and keys go to the toolset only, not through your real mouse. More in
 - **It works on a copy,** `NAME_agent.mod`. Your own module is never opened.
 - **You test first.** Only when you say that all is fine it replaces your own module, and keeps a backup.
 - **You can go back in time:** *"Make it as it was half an hour ago."*
+- **Ctrl+Alt+End locks it** until you say: go on, take the last step back, or something else.
+- **Only your own click as a yes?** Say so once, and nothing changes without it.
 - **It stays where it belongs:** the toolset, this project, the game and your Neverwinter Nights folder.
 - **Any other folder needs your yes.** The question goes to you, not to the agent.
 - **It asks before anything is overwritten or deleted.** Questions of the toolset are read, not clicked away.

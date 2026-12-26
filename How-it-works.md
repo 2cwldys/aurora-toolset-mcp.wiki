@@ -5,7 +5,8 @@
 ---
 
 An MCP server in Python. It starts `nwtoolset.exe`, operates it by sending messages to its windows, and reads the saved `.mod`
-to prove what changed. It never writes a module file itself.
+to prove what changed. The toolset saves the module. Only while no program has it open does the server write into the file itself, such as the
+first area of a new one, and it reads the new file back before that takes the old one's place.
 
 <picture>
   <source media="(max-width: 600px)" srcset="images/flow_work_tall.svg">
@@ -144,7 +145,8 @@ agent > aurora_mcp.py (tools) > driver.py (session, checks) > background.py (mes
 | `compiler.py` | Reads the script compiler's answer and explains it |
 | `shield.py` | Keeps the toolset away from the user's pointer and focus, and lets it answer faster in fast mode |
 | `pointer.py` | The agent's visible cursor, and the orange frames |
-| `panic.py` | Ctrl+Alt+End |
+| `panic.py` | Ctrl+Alt+End: one key for the whole program, watched from its start. Each time the keys go down is a new stop |
+| `held.py` | The user's word: a stop that holds until they have said how it goes on, also for the next program (`agent_data/stopped`), what their words after it mean, the module as it was before the last step, and `yes: button` |
 | `capture.py`, `preview.py` | Pictures; small previews and videos, and their cleanup |
 | `seen.py` | What is new in a picture, so that an answer carries only that |
 | `brief.py` | Lists as short tables |
@@ -153,13 +155,14 @@ agent > aurora_mcp.py (tools) > driver.py (session, checks) > background.py (mes
 | `terrain.py` | Map positions to clicks, reading terrain back, door slots |
 | `module_check.py`, `gameplay.py` | Checks on the saved module: fields, scripts, transitions, loot, creatures |
 | `content.py` | Haks, tlks and the CEP |
-| `inbox.py` | What the user says with `local_agent\tell.cmd` while the agent works |
+| `inbox.py` | What the user says while the agent works, with `local_agent\tell.cmd` or with a button of the preview page |
 | `ownscripts.py` | The user's own scripts in `workspace\scripts`: calls with names to fill in, checked whole before the first step |
 | `skills.py` | Notes and recorded clicks, in `agent_data` |
 | `find_game.py` | Finds the game's folders: from `settings.txt`, the registry (only read), the usual places, the lists of Steam, Heroic, Lutris and Bottles on Linux, or by asking |
 | `guides\` | What the agent reads for each kind of task |
 | `test_pitfalls.py`, `test_slips.py`, `test_lookup.py`, `test_moonglow.py`, `test_growing.py`, `test_newmodule.py` | Tests of faults, refused calls, looking up, restarts, backups and the search, of areas that grow, and of new modules |
 | `test_meant.py`, `test_ontop.py` | Tests of names as people write them, and of small things that stand on others |
+| `test_held.py` | Tests of the stop and the yes that hold: what counts as an answer, what goes back, and that nobody answers in the user's place |
 | `test_worlds.py` | Tests of the palette of a world: sorting, replacing, forgetting, places with rules of their own |
 | `test_turns.py` | Tests of the line for heavy programs, with real ones that wait, crash and want too much |
 | `kept.py`, `paper.py`, `digests.py` | Results of fixed wishes that are kept and compared: the whole server on files in memory, and what came of it as a short text. See [Quality](Quality) |
@@ -172,6 +175,7 @@ agent > aurora_mcp.py (tools) > driver.py (session, checks) > background.py (mes
 | `test_progress.py`, `test_drafts.py` | Tests of how far a long step is, and of helpers: they only draft, and reach neither the module nor a window |
 | `test_whole.py` | Tests of finished areas: what people wear, chests hold and shops sell arrives whole, from the wish to the module |
 | `test_harness.py`, `test_preview.py`, `test_switcher.py`, `test_phone.py`, `test_phonetags.py`, `test_release.py` | Tests with a pretend toolset, of the preview and its list of all there is, of mobile mode with a pretend browser, of the page for the phone in a real one without a window (`phone_taps.mjs`, `phone_list.mjs`, both by `phone_browser.mjs`), and of releases with a pretend game folder |
+| `test_page.py` | The page of the previews in a real browser without a window: it draws a room of a made-up game, and the question after a stop can be made small, moved out of the way and answered (`page_card.mjs`) |
 
 `workflow_harness\` finds here what would turn GitHub's checks red: `harness.py` runs them all and waits for GitHub's, `all_tests.py` runs only the tests, side by side, and is what `test.cmd` starts, `what_changed.py` skips those of which nothing changed, `as_github.py` hides the game and gives the names of Linux, `causes.py` knows what each error means.
 `patchnotes\notes.py` is the same for the patch notes: it holds them against git's history, so that each thing that was made has its own.

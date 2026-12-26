@@ -100,6 +100,6 @@ What an agent reads before each such job: [How the agent works](Guide-start).
 
 <div align="center">
 
-🏠 [Home](Home)
+⬅️ [Inside the previewer](Inside-the-previewer)  ·  🏠 [Home](Home)  ·  [Inside the local agent](Inside-the-local-agent) ➡️
 
 </div>

@@ -16,7 +16,7 @@ Click a name for the details.
 | [`open_module`](#open_module) | Start the toolset |
 | [`fast_mode`](#fast_mode) | Only when the user asks for speed ("quickly", "fast mode", "just get it done") |
 | [`mobile_mode`](#mobile_mode) | When the user says they are away from the PC or on their phone |
-| [`resume`](#resume) | Continue after the user stopped you |
+| [`resume`](#resume) | After a stop |
 | [`close_toolset`](#close_toolset) | Close the toolset and answer all its questions about unsaved scripts, areas and the module |
 
 **⚡ Whole jobs in one call**
@@ -305,10 +305,10 @@ send them, preview also makes a page for the phone, and nothing opens on the PC.
 ### resume
 
 ```python
-resume()
+resume(user_said: str = '')
 ```
 
-Continue after the user stopped you. Only call this once the user has said to go on in a new message.
+After a stop: asks the user how it goes on. user_said: what they wrote since, letter by letter, never your words.
 
 ### close_toolset
 
@@ -1356,7 +1356,7 @@ prefer(what: str, choice: str)
 ```
 
 Remember for all later talks what the user likes, when they say so. preview: "browser" (the page opens by itself), "address" (you only tell where it is),
-"off" (only small pictures in the chat).
+"off" (only small pictures in the chat). yes: "button" (only clicks count).
 
 ### save_note
 

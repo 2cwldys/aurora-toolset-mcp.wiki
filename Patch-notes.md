@@ -11,6 +11,11 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 306 | 2026-12-26 | [The wiki explains its backend](Update-0306) |
+| 305 | 2026-12-26 | [The wiki explains rooms, ways and doors, with a lesson for agents](Update-0305) |
+| 304 | 2026-12-26 | [The wiki explains people, voices and areas](Update-0304) |
+| 303 | 2026-12-26 | [The README shows live whether everything works](Update-0303) |
+| 302 | 2026-12-26 | [When you stop it, it stays stopped until you have said how it goes on](Update-0302) |
 | 301 | 2026-12-26 | [A new library begins with its page in the wiki](Update-0301) |
 | 300 | 2026-12-26 | [The wiki says what the docs say, and keeps what you write there](Update-0300) |
 | 299 | 2026-12-26 | [What the makers of another toolset found out is at hand](Update-0299) |

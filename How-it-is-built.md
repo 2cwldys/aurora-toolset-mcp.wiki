@@ -1,4 +1,4 @@
-<img src="images/header-How-it-is-built.svg" alt="How it is built: The big parts underneath, why they are like that, and how to add to them" width="100%">
+<img src="images/header-How-it-is-built.svg" alt="Backend: how it works inside: The way of a wish, the toolset, the files, the checks: how it works, and why" width="100%">
 
 Behind the bar, where the work is done. These pages are for whoever wants to know why it works, trust it with a module, or build on it.
 
@@ -6,9 +6,69 @@ Behind the bar, where the work is done. These pages are for whoever wants to kno
 <tr>
 <td width="33%" valign="top" align="center">
 
+[<img src="images/card-From-a-sentence-to-a-module.svg" alt="From a sentence to a module" width="100%">](From-a-sentence-to-a-module)
+
+**[From a sentence to a module](From-a-sentence-to-a-module)**<br>The whole way of one wish, step by step, with the file that does each step
+
+</td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-How-the-toolset-is-driven.svg" alt="How the toolset is driven" width="100%">](How-the-toolset-is-driven)
+
+**[How the toolset is driven](How-the-toolset-is-driven)**<br>Window messages, a cursor of its own, an orange frame, and what it never does
+
+</td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-What-a-module-is-made-of.svg" alt="What a module is made of" width="100%">](What-a-module-is-made-of)
+
+**[What a module is made of](What-a-module-is-made-of)**<br>Areas, blueprints, haks, tables and texts, and how each is read, written and checked
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Inside-the-previewer.svg" alt="Inside the previewer" width="100%">](Inside-the-previewer)
+
+**[Inside the previewer](Inside-the-previewer)**<br>Its small server, the page, scenes and tags, and who tells whom what
+
+</td>
+<td width="33%" valign="top" align="center">
+
 [<img src="images/card-One-engine-many-libraries.svg" alt="One engine, many libraries" width="100%">](One-engine-many-libraries)
 
 **[One engine, many libraries](One-engine-many-libraries)**<br>The engine knows how to build. The libraries know what. Why it is like that, and how yours gets a place beside them
+
+</td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Inside-the-local-agent.svg" alt="Inside the local agent" width="100%">](Inside-the-local-agent)
+
+**[Inside the local agent](Inside-the-local-agent)**<br>Which tools a small model gets, how its slips are mended, and how the talk stays small
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-The-line-for-heavy-work.svg" alt="The line for heavy work" width="100%">](The-line-for-heavy-work)
+
+**[The line for heavy work](The-line-for-heavy-work)**<br>One line for everything that needs the computer, however many agents there are, and what gives way to a game
+
+</td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-How-it-is-tested.svg" alt="How it is tested" width="100%">](How-it-is-tested)
+
+**[How it is tested](How-it-is-tested)**<br>Paper runs, kept results, the harness on your computer, the checks on GitHub, and why a job is skipped
+
+</td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Notes-updates-and-this-wiki.svg" alt="Notes, updates and this wiki" width="100%">](Notes-updates-and-this-wiki)
+
+**[Notes, updates and this wiki](Notes-updates-and-this-wiki)**<br>How one change becomes a patch note, a pitfall and a page of the wiki
 
 </td>
 </tr>
