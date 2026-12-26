@@ -1,6 +1,6 @@
 <img src="images/header-A-pull-request-that-gets-in.svg" alt="A pull request that gets in: What belongs into it, who looks at it and what they look for, and how you find out before you send it" width="100%">
 
-**On this page:** [What it can be](#what-it-can-be) · [Step by step](#step-by-step) · [What is looked for](#what-is-looked-for) · [What happens then](#what-happens-then) · [For agents](#for-agents) · [Its updates](#its-updates)
+**On this page:** [What it can be](#what-it-can-be) · [Step by step](#step-by-step) · [What is looked for](#what-is-looked-for) · [What happens then](#what-happens-then) · [Small things](#small-things) · [For agents](#for-agents) · [Its updates](#its-updates)
 
 ---
 
@@ -107,6 +107,11 @@ These are the same checks as on GitHub. What is red says why, and what helps. Th
 - **Somebody asks for a change?** That is the usual way, and not a no.
 - **It is in?** Then it gets its number among the [updates](Patch-notes) and its place in this wiki, and the history keeps your name.
 
+## Small things
+
+- **A mistake on a page of this wiki?** Each page is made from a file of the project. Change it there, and the wiki follows with the next update. You don't know which file? Change the page here, if GitHub lets you:
+  a job compares both, says which file it belongs into, and what you wrote stays until it stands there.
+
 ## For agents
 
 - Work in the user's fork, on a branch of its own, never on `main`. A pull request is public: push and open it only when the user has said so.
@@ -119,6 +124,7 @@ These are the same checks as on GitHub. What is red says why, and what helps. Th
 
 ## Its updates
 
+- [Update 300](Update-0300): The wiki says what the docs say, and keeps what you write there
 - [Update 297](Update-0297): What is new is explained in the wiki with the same update
 
 <br>

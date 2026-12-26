@@ -164,6 +164,9 @@
 <details>
 <summary><b>The newest updates</b></summary>
 
+[301: A new library begins with its page in the wiki](Update-0301)<br>
+[300: The wiki says what the docs say, and keeps what you write there](Update-0300)<br>
+[299: What the makers of another toolset found out is at hand](Update-0299)<br>
 [298: Checks that have nothing to do with a change stay away](Update-0298)<br>
 [297: What is new is explained in the wiki with the same update](Update-0297)<br>
 [296: Long pages with pictures, for you and as lessons for agents](Update-0296)<br>
@@ -181,15 +184,15 @@
 [284: The guard greets your dwarf, and the baker remembers you](Update-0284)<br>
 [283: A preview can't become ugly any more without somebody noticing it](Update-0283)<br>
 [282: Big modules and big haks are answered much faster](Update-0282)<br>
-[281: An area gets a loading screen of its own](Update-0281)<br>
-[280: After a mend only what was red is checked again](Update-0280)<br>
-[279: A model that you change in Blender before your yes is shown again](Update-0279)<br>
 
 </details>
 
 <details>
-<summary><b>Updates 201 to 278</b></summary>
+<summary><b>Updates 201 to 281</b></summary>
 
+[281: An area gets a loading screen of its own](Update-0281)<br>
+[280: After a mend only what was red is checked again](Update-0280)<br>
+[279: A model that you change in Blender before your yes is shown again](Update-0279)<br>
 [278: Somebody in own armor who holds a sword gets both](Update-0278)<br>
 [277: How well a hard wish came true is counted more strictly](Update-0277)<br>
 [276: On the phone you stand inside the hall](Update-0276)<br>

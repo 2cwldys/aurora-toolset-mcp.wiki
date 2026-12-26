@@ -85,11 +85,11 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
+- [Update 301: A new library begins with its page in the wiki](Update-0301)
+- [Update 300: The wiki says what the docs say, and keeps what you write there](Update-0300)
+- [Update 299: What the makers of another toolset found out is at hand](Update-0299)
 - [Update 298: Checks that have nothing to do with a change stay away](Update-0298)
 - [Update 297: What is new is explained in the wiki with the same update](Update-0297)
-- [Update 296: Long pages with pictures, for you and as lessons for agents](Update-0296)
-- [Update 295: The wiki is an inn by the fire](Update-0295)
-- [Update 294: Three small things on the preview page](Update-0294)
 - 📰 [All patch notes](Patch-notes)
 
 ## Where do you want to go?

@@ -11,6 +11,9 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 301 | 2026-12-26 | [A new library begins with its page in the wiki](Update-0301) |
+| 300 | 2026-12-26 | [The wiki says what the docs say, and keeps what you write there](Update-0300) |
+| 299 | 2026-12-26 | [What the makers of another toolset found out is at hand](Update-0299) |
 | 298 | 2026-12-26 | [Checks that have nothing to do with a change stay away](Update-0298) |
 | 297 | 2026-12-26 | [What is new is explained in the wiki with the same update](Update-0297) |
 | 296 | 2026-12-26 | [Long pages with pictures, for you and as lessons for agents](Update-0296) |

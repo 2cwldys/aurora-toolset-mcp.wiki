@@ -1,6 +1,6 @@
 <img src="images/header-One-engine-many-libraries.svg" alt="One engine, many libraries: The engine knows how to build. The libraries know what. Why it is like that, and how yours gets a place beside them" width="100%">
 
-**On this page:** [Why it is like that](#why-it-is-like-that) · [How it works](#how-it-works) · [Add to it](#add-to-it) · [When it goes wrong](#when-it-goes-wrong) · [For agents](#for-agents) · [In short](#in-short)
+**On this page:** [Why it is like that](#why-it-is-like-that) · [How it works](#how-it-works) · [Add to it](#add-to-it) · [Small things](#small-things) · [When it goes wrong](#when-it-goes-wrong) · [For agents](#for-agents) · [Its updates](#its-updates) · [In short](#in-short)
 
 ---
 
@@ -54,7 +54,7 @@ The engine is always first. If a library needs something that others could use a
 You don't have to be a programmer. An agent can write a library with you, and these two commands tell it and you what is still missing:
 
 ```
-runtime\python.exe aurora_mcp\shelf.py new lanterns      makes one that works at once, with a tool, a guide and tests
+runtime\python.exe aurora_mcp\shelf.py new lanterns      makes one that works at once, with a tool, a guide, tests and a draft of its wiki page
 runtime\python.exe aurora_mcp\shelf.py check lanterns    says in plain words what it still lacks
 ```
 
@@ -64,6 +64,10 @@ runtime\python.exe aurora_mcp\shelf.py check lanterns    says in plain words wha
 4. **Let it show itself.** New things are drawn by themselves. For a light or a sound your library says how it is shown.
 5. **Keep one result for each tool.** From then on everybody notices if it comes out differently.
 6. **Send it,** if you like: [A pull request that gets in](A-pull-request-that-gets-in). Or keep it for yourself: [Make it your own](Make-it-your-own).
+
+## Small things
+
+- **What others found out is at hand, too.** The makers of [Moonglow](https://github.com/jadzziaa/moonglow-toolset), another toolset for the same modules, wrote down how the game really behaves, and how they checked it. Fetch it once, see [other people's projects](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/submodules#moonglow-for-what-its-makers-found-out), and ask: *"What does Moonglow say about haks over 2 GB?"* An agent asks with `look_up("haks over 2 GB", where="moonglow")`. A plain `look_up` finds it, too.
 
 ## When it goes wrong
 
@@ -82,6 +86,11 @@ runtime\python.exe aurora_mcp\shelf.py check lanterns    says in plain words wha
 - Reading the project's own code to change it? First [What a library may use](Engine-and-libraries), then the library `nwnx`: it is small and whole.
 - Ask one thing before you write a file: *would another library want this, too?* Yes: engine, as a pull request of its own. No: library.
 - Never copy a function out of the engine because it is nearly right. Say what is missing, and let the engine learn it.
+
+## Its updates
+
+- [Update 301](Update-0301): A new library begins with its page in the wiki
+- [Update 299](Update-0299): What the makers of another toolset found out is at hand
 
 ## In short
 

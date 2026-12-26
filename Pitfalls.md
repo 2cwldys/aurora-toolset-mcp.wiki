@@ -17,7 +17,7 @@ Every fault that was ever mended here is written down: what one sees, why it was
 | 🕳️ | [Local models and other clients](Pitfalls-Local-models-and-other-clients) | 10 things that went wrong once, and what keeps them away |
 | 🕳️ | [Other programs](Pitfalls-Other-programs) | 4 things that went wrong once, and what keeps them away |
 | 🕳️ | [The toolset's windows](Pitfalls-The-toolset-s-windows) | 13 things that went wrong once, and what keeps them away |
-| 🕳️ | [Git, patch notes and GitHub](Pitfalls-Git-patch-notes-and-GitHub) | 16 things that went wrong once, and what keeps them away |
+| 🕳️ | [Git, patch notes and GitHub](Pitfalls-Git-patch-notes-and-GitHub) | 18 things that went wrong once, and what keeps them away |
 
 ## All in one place
 
