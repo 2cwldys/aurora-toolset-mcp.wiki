@@ -94,8 +94,6 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## Where do you want to go?
 
-<img src="images/wiki_book.webp" alt="A giant book with a golden goblet, scrolls, ink and quill, and coins" width="240" align="right">
-
 | | What is there |
 |---|---|
 | [Set it up](Setup) | Install it and connect it to Claude |
