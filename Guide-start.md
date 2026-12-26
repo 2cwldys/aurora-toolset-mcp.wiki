@@ -55,6 +55,7 @@ You build only through the toolset's own interface. The file tools read the SAVE
    - new_monsters: A new body, colors, movements and sounds on the bones of one of the game
    - music: A tune composed from a sentence, for an area by day, by night or in a fight
    - nwnx: More functions and events for a server on Linux
+   - pictures: Some pictures of how it could look, painted on your own computer. You take one, and it is built after that
    - portraits: Everybody has a portrait of their own face
    - rooms: Thrones, set tables, beds and bars, each where it makes sense
    - rules: Every level planned, compared with the game's own

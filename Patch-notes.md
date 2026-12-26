@@ -11,6 +11,16 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 331 | 2026-12-26 | [The tests on GitHub are done in half the time](Update-0331) |
+| 330 | 2026-12-26 | [The painter's setup is in the local agent's folder too, and its page shows how they work together](Update-0330) |
+| 329 | 2026-12-26 | [The preview of a sentence comes two to three seconds sooner](Update-0329) |
+| 328 | 2026-12-26 | [What somebody wears stands around them, each thing with its picture](Update-0328) |
+| 327 | 2026-12-26 | [The goblins fit the level, too, and not only their chests](Update-0327) |
+| 326 | 2026-12-26 | [Dressed from head to foot by one sentence, and others see the spurs on the boots](Update-0326) |
+| 325 | 2026-12-26 | [Birch is birch, an arch opens to its side, and a robe holds at the belt](Update-0325) |
+| 324 | 2026-12-26 | [Three programs beside this one, each one yes away, and Moonglow looks over your module](Update-0324) |
+| 323 | 2026-12-26 | [Everybody in your module can speak with a natural voice](Update-0323) |
+| 322 | 2026-12-26 | [See it painted first, then it is built after the picture you take](Update-0322) |
 | 321 | 2026-12-26 | [The wiki follows by itself, whoever merges and however](Update-0321) |
 | 320 | 2026-12-26 | [A sword that you see first keeps its name, its price and its magic](Update-0320) |
 | 319 | 2026-12-26 | [Armor and clothes are one library, and one table knows every place of equipment](Update-0319) |

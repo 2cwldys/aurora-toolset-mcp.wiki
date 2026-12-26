@@ -83,6 +83,6 @@ What an agent reads before each such job: [Custom content](Guide-custom-content)
 
 <div align="center">
 
-⬅️ [Textures, found and sharpened](Textures-found-and-sharpened)  ·  🏠 [Home](Home)  ·  [Build together](Build-together) ➡️
+⬅️ [Textures, found and sharpened](Textures-found-and-sharpened)  ·  🏠 [Home](Home)  ·  [Things to fetch besides](Things-to-fetch-besides) ➡️
 
 </div>

@@ -1,10 +1,10 @@
 <img src="images/header-Tools.svg" alt="Tools: Every tool the agent has, and what it does" width="100%">
 
-**On this page:** [🔌 Opening, stopping and going on](#-opening-stopping-and-going-on) · [⚡ Whole jobs in one call](#-whole-jobs-in-one-call) · [👀 Seeing](#-seeing) · [🖱️ Clicking and typing](#️-clicking-and-typing) · [🪟 Windows and forms, by name](#-windows-and-forms-by-name) · [🗺️ The area view](#️-the-area-view) · [💾 Saving and checking](#-saving-and-checking) · [⚔️ Gameplay](#️-gameplay) · [📦 Custom content](#-custom-content) · [Looking before anything is made](#looking-before-anything-is-made) · [Nothing new without a look, see rehearsal.py](#nothing-new-without-a-look-see-rehearsalpy) · [📓 Notes and skills](#-notes-and-skills) · [📚 Library](#-library-encounters) · [📚 Library](#-library-helper) · [📚 Library](#-library-levels) · [📚 Library](#-library-loading) · [📚 Library](#-library-memory) · [📚 Library](#-library-monsters) · [📚 Library](#-library-music) · [📚 Library](#-library-nwnx) · [📚 Library](#-library-portraits) · [📚 Library](#-library-rules) · [📚 Library](#-library-sculpting) · [📚 Library](#-library-sharing) · [📚 Library](#-library-skies) · [📚 Library](#-library-sounds) · [📚 Library](#-library-speech) · [📚 Library](#-library-textures) · [📚 Library](#-library-tilesets)
+**On this page:** [🔌 Opening, stopping and going on](#-opening-stopping-and-going-on) · [⚡ Whole jobs in one call](#-whole-jobs-in-one-call) · [👀 Seeing](#-seeing) · [🖱️ Clicking and typing](#️-clicking-and-typing) · [🪟 Windows and forms, by name](#-windows-and-forms-by-name) · [🗺️ The area view](#️-the-area-view) · [💾 Saving and checking](#-saving-and-checking) · [⚔️ Gameplay](#️-gameplay) · [📦 Custom content](#-custom-content) · [Looking before anything is made](#looking-before-anything-is-made) · [Nothing new without a look, see rehearsal.py](#nothing-new-without-a-look-see-rehearsalpy) · [📓 Notes and skills](#-notes-and-skills) · [📚 Library](#-library-encounters) · [📚 Library](#-library-helper) · [📚 Library](#-library-levels) · [📚 Library](#-library-loading) · [📚 Library](#-library-memory) · [📚 Library](#-library-monsters) · [📚 Library](#-library-music) · [📚 Library](#-library-nwnx) · [📚 Library](#-library-pictures) · [📚 Library](#-library-portraits) · [📚 Library](#-library-rules) · [📚 Library](#-library-sculpting) · [📚 Library](#-library-sharing) · [📚 Library](#-library-skies) · [📚 Library](#-library-sounds) · [📚 Library](#-library-speech) · [📚 Library](#-library-textures) · [📚 Library](#-library-tilesets)
 
 ---
 
-All 129 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
+All 130 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
 
 Click a name for the details.
 
@@ -222,11 +222,17 @@ Click a name for the details.
 |---|---|
 | [`nwnx_server`](#nwnx_server) | Run a module on a Linux server with NWNX:EE, which adds script functions and events |
 
+**📚 Library: pictures**
+
+| Tool | What it does |
+|---|---|
+| [`imagine`](#imagine) | Paint how something could look BEFORE you make it, and the user takes one |
+
 **📚 Library: portraits**
 
 | Tool | What it does |
 |---|---|
-| [`portrait`](#portrait) | Paints somebody's portrait as they really look, with their own face, clothes and armor, and gives it to them |
+| [`portrait`](#portrait) | Paints somebody's portrait with their own face, clothes and armor, and gives it to them |
 
 **📚 Library: rules**
 
@@ -277,7 +283,7 @@ Click a name for the details.
 | Tool | What it does |
 |---|---|
 | [`change_tileset`](#change_tileset) | Make a new tileset based on an existing one, or change an existing one, in a hak of your own |
-| [`study_places`](#study_places) | The difficult places of a tileset, to set a building into with build_into |
+| [`study_places`](#study_places) | The difficult places of a tileset, for build_into |
 | [`build_into`](#build_into) | Set a building into a difficult place of a tileset (cliff, castle wall, water) as a new building of it in your hak |
 | [`make_tileset`](#make_tileset) | Make a new tileset from nothing with the tile maker, check it, and show it |
 | [`use_tileset`](#use_tileset) | Put a finished tileset into the open module |
@@ -944,7 +950,7 @@ inspect_module(name: str | None = None)
 ```
 
 Read the saved module. No name: areas, scripts and what the latest save changed. With an area's name: what stands
-there, with positions in meters. With a resource such as 'guard.utc' or 'area001.are': its contents. For scripts use
+there, with positions in meters. With somebody's name: what they wear, place by place. With a resource such as 'guard.utc' or 'area001.are': its contents. For scripts use
 read_script.
 
 ### read_fields
@@ -1436,7 +1442,7 @@ grade(area: str, what: str = 'how hard is it?')
 
 Make an area or some of its rooms fit a level, or tell how hard it is: "make this fit for a level 5 party of four, but the last chamber for level 8", "harder from chamber to chamber, level
 3 to 8", "better loot, the chest at the back is the best one", "fill the chests again after 20 minutes", "three traps in the first chamber and one on the chest, no gas", "how hard is it?".
-"leave the altar as it is".
+"leave the altar as it is", "also the goblins" who stood there before.
 
 ## 📚 Library: loading
 
@@ -1514,6 +1520,23 @@ Run a module on a Linux server with NWNX:EE, which adds script functions and eve
 "what went wrong", "get the includes", "check my scripts", "which function renames players?", "when a player drops an item". Read guide('nwnx') before you write such a script.
 Without module: the open one.
 
+## 📚 Library: pictures
+
+### imagine
+
+```python
+imagine(what: str = '', like: str = '', place: str = '', different: str = '', many: int = 3, take: int = 0)
+```
+
+Paint how something could look BEFORE you make it, and the user takes one: imagine("a dwarven war hammer with glowing runes"). Then build after that. Only if image help is on: guide("pictures").
+
+what: ALL of the user's words for it: a weapon, armor, a thing, a creature, a building, a room, a landscape, a sign.
+like: what it goes by: a picture file of the user's, the name of a thing, creature or model of the game ("Chest"), or an area of the open module, for its build and proportions.
+place: where it belongs, the name of a tileset or words: "Drow Interior", "a snowy pass".
+different: what the user wants otherwise than on the last pictures, in their words.
+take: the number of the one that they took, if they said it in the chat.
+The answer says in numbers and words what is on the picture, also for a model that sees none.
+
 ## 📚 Library: portraits
 
 ### portrait
@@ -1522,7 +1545,7 @@ Without module: the open one.
 portrait(of: str, how: str = '', picture: str = '', hak: str = 'my_things')
 ```
 
-Paints somebody's portrait as they really look, with their own face, clothes and armor, and gives it to them: players see it when they talk to them. For people who are in the module;
+Paints somebody's portrait with their own face, clothes and armor, and gives it to them: players see it when they talk to them. For people who are in the module;
 for a new one say it in make_person: "an old smith with a portrait of his own".
 
 of: a name, several with commas, "everybody in Royal Hall", or "everybody". Of a crowd each gets the picture of their own face.
@@ -1692,7 +1715,7 @@ If the base itself gets the change, its areas stay as they are and can use the n
 study_places(tileset: str, place: str | None = None, wide: int = 1, front: int = 0, behind: int = 0)
 ```
 
-The difficult places of a tileset, to set a building into with build_into: in a cliff, against a castle or city wall, at or in the water, over a road or bridge.
+The difficult places of a tileset, for build_into: in a cliff, against a castle or city wall, at or in the water, over a road or bridge.
 Without place: every kind it has. With place, such as "cliff", "Goodcastle", "Water beside Grass" or the number of a tile: its heights, its steep face or wall,
 and a .glb of it to model the building around in Blender.
 

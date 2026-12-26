@@ -165,6 +165,6 @@ What an agent reads before each such job: [Working together](Guide-sharing).
 
 <div align="center">
 
-⬅️ [Haks, your own and others'](Haks-your-own-and-others)  ·  🏠 [Home](Home)  ·  [The story of your module](The-story-of-your-module) ➡️
+⬅️ [Things to fetch besides](Things-to-fetch-besides)  ·  🏠 [Home](Home)  ·  [The story of your module](The-story-of-your-module) ➡️
 
 </div>

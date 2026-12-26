@@ -123,6 +123,7 @@ Blender builds it on your computer, and no window opens. It begins with the near
 |---|---|
 | *"The stump shall be half as large again"* | Only the stump grows. The raven goes up with it |
 | *"Take that back"* | It is as it was before |
+| *"An archway on the left side of the tower"* | It opens to the left, leans as the wall does, and stands on the ground, so that somebody can walk in. A small one stays up in the wall, as a window |
 | *"Put it beside the fire"* | It stands in your area. You see it there first, as always |
 
 What could not be made stands in the answer, with the reason.
@@ -166,6 +167,7 @@ To build in the right size, ask for a model of the game to put beside yours: *"G
 ## Small things
 
 - **It lies on its side:** *"Lay the statue down."* It lies on the ground then, and not in it.
+- **Which wood, which metal:** *birch wood*, *walnut wood*, *old oak*, *gold metal*, *black iron*, *white marble*. Each has a look of its own. Without a word it is what such a thing is made of in the game.
 - **On a table, on an altar:** say what it stands on. Small things beside somebody at a table go onto that table by themselves.
 - **"Next to", "in the corner", "against the wall":** it gets a free spot there and looks into the room.
 - **Weapons, shields, armor and clothes** are made by the same kind of sentence: *"a black battleaxe with gold trim and a purplish red glow"*.
@@ -215,6 +217,7 @@ make_it(2, user_said="Yes.")
 
 ## Its updates
 
+- [Update 325](Update-0325): Birch is birch, an arch opens to its side, and a robe holds at the belt
 - [Update 313](Update-0313): Say what no list has, such as a raven on a tree stump, and it is built and stands in its place
 - [Update 311](Update-0311): Your own things keep what you gave them, in every module that has your hak
 

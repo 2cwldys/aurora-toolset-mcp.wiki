@@ -75,6 +75,13 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 <tr>
 <td width="33%" valign="top" align="center">
 
+[<img src="images/card-Pictures-before-models.svg" alt="Pictures before models" width="100%">](Pictures-before-models)
+
+**[Pictures before models](Pictures-before-models)**<br>A few pictures of how it could look, painted on your own computer. You take one, and it is built after that
+
+</td>
+<td width="33%" valign="top" align="center">
+
 [<img src="images/card-Armor-coats-and-cloaks.svg" alt="Armor, coats and cloaks" width="100%">](Armor-coats-and-cloaks)
 
 **[Armor, coats and cloaks](Armor-coats-and-cloaks)**<br>Armor of your own shape, whole sets, long coats and cloaks, in the colors of the toolset
@@ -87,6 +94,8 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Gear with a name and magic](Gear-with-a-name-and-magic)**<br>A sword that deals cold, plate in black and gold: items of your own with effects and colors, and how shops are set up
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Your-own-things.svg" alt="Your own things" width="100%">](Your-own-things)
@@ -94,8 +103,6 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Your own things](Your-own-things)**<br>Say what a chest, a signpost or a table looks like, and it stands in your module. Change it as often as you like: it keeps its lock and its script
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Tails-wings-and-horns.svg" alt="Tails, wings and horns" width="100%">](Tails-wings-and-horns)
@@ -110,6 +117,8 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Monsters of your own](Monsters-of-your-own)**<br>A frost troll, an ember golem, a half sized whelp: new creatures on the bones of the game's own, with their movements and sounds
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Fights-loot-and-traps-that-fit-a-level.svg" alt="Fights, loot and traps that fit a level" width="100%">](Fights-loot-and-traps-that-fit-a-level)
@@ -117,8 +126,6 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Fights, loot and traps that fit a level](Fights-loot-and-traps-that-fit-a-level)**<br>Ask how hard a place is, or make its chests, traps and fights fit who plays, room by room
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Ambushes-and-waves.svg" alt="Ambushes and waves" width="100%">](Ambushes-and-waves)
@@ -133,6 +140,8 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Sounds from a sentence](Sounds-from-a-sentence)**<br>Crows by day, a waterfall heard from 30 m, a door that creaks: said in a sentence, chosen by listening
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Music-for-every-place.svg" alt="Music for every place" width="100%">](Music-for-every-place)
@@ -140,8 +149,6 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Music for every place](Music-for-every-place)**<br>A tune composed from your words, for an area by day, by night and in a fight. You hear it before it is made
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-A-sky-from-a-sentence.svg" alt="A sky from a sentence" width="100%">](A-sky-from-a-sentence)
@@ -156,6 +163,8 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Loading screens of your own places](Loading-screens-of-your-own-places)**<br>While an area loads, players see that very place, with its people and light
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Spells-classes-and-races-of-your-own.svg" alt="Spells, classes and races of your own" width="100%">](Spells-classes-and-races-of-your-own)
@@ -163,8 +172,6 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Spells, classes and races of your own](Spells-classes-and-races-of-your-own)**<br>A storm knight with powers for forty levels, a ball of blue fire, lizardfolk players can choose: said in a sentence, shown before it exists
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Tilesets-changed-and-new.svg" alt="Tilesets, changed and new" width="100%">](Tilesets-changed-and-new)
@@ -179,6 +186,8 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Textures, found and sharpened](Textures-found-and-sharpened)**<br>Find a picture of the game by what it shows, and make any texture larger and sharper on your graphics card
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Haks-your-own-and-others.svg" alt="Haks, your own and others&#x27;" width="100%">](Haks-your-own-and-others)
@@ -186,8 +195,13 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Haks, your own and others'](Haks-your-own-and-others)**<br>Add a pack, find out which file wins, join two tables, and learn from what others built
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Things-to-fetch-besides.svg" alt="Things to fetch besides" width="100%">](Things-to-fetch-besides)
+
+**[Things to fetch besides](Things-to-fetch-besides)**<br>A painter, natural voices and a second toolset: three programs of other people, each one yes away, that keep themselves up to date
+
+</td>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-Build-together.svg" alt="Build together" width="100%">](Build-together)
@@ -195,6 +209,8 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[Build together](Build-together)**<br>Two or more people on one module, each with an agent of their own, and nothing that anybody made is lost
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-The-story-of-your-module.svg" alt="The story of your module" width="100%">](The-story-of-your-module)
@@ -209,8 +225,6 @@ Take a seat at the bar. Each of these pages is about one thing that you can ask 
 **[A helper of your own](A-helper-of-your-own)**<br>Your local model does small jobs for Claude without costing credits, and offers ideas
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 
 [<img src="images/card-A-server-with-NWNX.svg" alt="A server with NWNX" width="100%">](A-server-with-NWNX)
@@ -258,6 +272,7 @@ What an agent reads before each job, and good to look something up. One line tel
 | 🗝️ | [Loot](Guide-loot) | Chests, locks and random treasure |
 | 🛠️ | [New models](Guide-models) | Placeables, items, armor and monsters modeled in Blender |
 | 🛡️ | [Armor of your own](Guide-armor) | Own shapes, whole sets, in every color of the toolset |
+| 🎨 | [Pictures before models](Guide-pictures) | Some pictures of how it could look, painted on your own computer. You take one, and it is built after that |
 | 🗿 | [Sculpting](Guide-sculpting) | Models made in Blender by plain steps, for what no ready shape is there |
 | 🪄 | [Things from a sentence](Guide-things) | Say what it looks like, and it stands in your area |
 | | **Rules and magic** | |

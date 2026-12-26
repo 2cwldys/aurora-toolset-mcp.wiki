@@ -85,11 +85,11 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
-- [Update 321: The wiki follows by itself, whoever merges and however](Update-0321)
-- [Update 320: A sword that you see first keeps its name, its price and its magic](Update-0320)
-- [Update 319: Armor and clothes are one library, and one table knows every place of equipment](Update-0319)
-- [Update 318: A fight is measured as a fight: four goblins by one fire are harder than one](Update-0318)
-- [Update 317: Ambushes, nests and waves from a sentence](Update-0317)
+- [Update 331: The tests on GitHub are done in half the time](Update-0331)
+- [Update 330: The painter's setup is in the local agent's folder too, and its page shows how they work together](Update-0330)
+- [Update 329: The preview of a sentence comes two to three seconds sooner](Update-0329)
+- [Update 328: What somebody wears stands around them, each thing with its picture](Update-0328)
+- [Update 327: The goblins fit the level, too, and not only their chests](Update-0327)
 - 📰 [All patch notes](Patch-notes)
 
 ## Where do you want to go?
@@ -148,6 +148,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🗝️ | [Loot](Guide-loot) | Chests, locks and random treasure |
 | 🛠️ | [New models](Guide-models) | Placeables, items, armor and monsters modeled in Blender |
 | 🛡️ | [Armor of your own](Guide-armor) | Own shapes, whole sets, in every color of the toolset |
+| 🎨 | [Pictures before models](Guide-pictures) | Some pictures of how it could look, painted on your own computer. You take one, and it is built after that |
 | 🗿 | [Sculpting](Guide-sculpting) | Models made in Blender by plain steps, for what no ready shape is there |
 | 🪄 | [Things from a sentence](Guide-things) | Say what it looks like, and it stands in your area |
 | | **Rules and magic** | |

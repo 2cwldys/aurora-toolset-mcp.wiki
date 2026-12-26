@@ -24,6 +24,7 @@
 🧑‍🌾 [People from one sentence](People-from-one-sentence)<br>
 🎭 [People with something to do](People-with-something-to-do)<br>
 🗣️ [Conversations and voices](Conversations-and-voices)<br>
+🎨 [Pictures before models](Pictures-before-models)<br>
 🛡️ [Armor, coats and cloaks](Armor-coats-and-cloaks)<br>
 🗡️ [Gear with a name and magic](Gear-with-a-name-and-magic)<br>
 🪄 [Your own things](Your-own-things)<br>
@@ -39,6 +40,7 @@
 🧱 [Tilesets, changed and new](Tilesets-changed-and-new)<br>
 🪵 [Textures, found and sharpened](Textures-found-and-sharpened)<br>
 📦 [Haks, your own and others'](Haks-your-own-and-others)<br>
+🧰 [Things to fetch besides](Things-to-fetch-besides)<br>
 🤝 [Build together](Build-together)<br>
 📖 [The story of your module](The-story-of-your-module)<br>
 🤝 [A helper of your own](A-helper-of-your-own)<br>
@@ -160,6 +162,7 @@
 🗝️ [Loot](Guide-loot)<br>
 🛠️ [New models](Guide-models)<br>
 🛡️ [Armor of your own](Guide-armor)<br>
+🎨 [Pictures before models](Guide-pictures)<br>
 🗿 [Sculpting](Guide-sculpting)<br>
 🪄 [Things from a sentence](Guide-things)<br>
 
@@ -209,6 +212,16 @@
 <details>
 <summary><b>The newest updates</b></summary>
 
+[331: The tests on GitHub are done in half the time](Update-0331)<br>
+[330: The painter's setup is in the local agent's folder too, and its page shows how they work together](Update-0330)<br>
+[329: The preview of a sentence comes two to three seconds sooner](Update-0329)<br>
+[328: What somebody wears stands around them, each thing with its picture](Update-0328)<br>
+[327: The goblins fit the level, too, and not only their chests](Update-0327)<br>
+[326: Dressed from head to foot by one sentence, and others see the spurs on the boots](Update-0326)<br>
+[325: Birch is birch, an arch opens to its side, and a robe holds at the belt](Update-0325)<br>
+[324: Three programs beside this one, each one yes away, and Moonglow looks over your module](Update-0324)<br>
+[323: Everybody in your module can speak with a natural voice](Update-0323)<br>
+[322: See it painted first, then it is built after the picture you take](Update-0322)<br>
 [321: The wiki follows by itself, whoever merges and however](Update-0321)<br>
 [320: A sword that you see first keeps its name, its price and its magic](Update-0320)<br>
 [319: Armor and clothes are one library, and one table knows every place of equipment](Update-0319)<br>
@@ -219,6 +232,12 @@
 [314: You hear a new voice before you say yes](Update-0314)<br>
 [313: Say what no list has, such as a raven on a tree stump, and it is built and stands in its place](Update-0313)<br>
 [312: Nothing and nobody ends up inside a wall any more](Update-0312)<br>
+
+</details>
+
+<details>
+<summary><b>Updates 301 to 311</b></summary>
+
 [311: Your own things keep what you gave them, in every module that has your hak](Update-0311)<br>
 [310: Several people on one module: hand over your part, take in theirs, and nothing is lost](Update-0310)<br>
 [309: After a stop nothing is made twice, and the right agent stands still](Update-0309)<br>
@@ -229,12 +248,6 @@
 [304: The wiki explains people, voices and areas](Update-0304)<br>
 [303: The README shows live whether everything works](Update-0303)<br>
 [302: When you stop it, it stays stopped until you have said how it goes on](Update-0302)<br>
-
-</details>
-
-<details>
-<summary><b>Updates 301 to 301</b></summary>
-
 [301: A new library begins with its page in the wiki](Update-0301)<br>
 
 </details>
