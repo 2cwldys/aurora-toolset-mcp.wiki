@@ -141,6 +141,6 @@ These are the same checks as on GitHub. What is red says why, and what helps. Th
 
 <div align="center">
 
-🏠 [Home](Home)  ·  [Contribute with a local agent](Contribute-with-a-local-agent) ➡️
+🏠 [Home](Home)  ·  [Contribute with Claude](Contribute-with-Claude) ➡️
 
 </div>

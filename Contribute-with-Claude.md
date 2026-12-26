@@ -86,6 +86,6 @@ Everything else is the same for people and agents: [what is looked for](A-pull-r
 
 <div align="center">
 
-⬅️ [Contribute with a local agent](Contribute-with-a-local-agent)  ·  🏠 [Home](Home)  ·  [Make it your own](Make-it-your-own) ➡️
+⬅️ [A pull request that gets in](A-pull-request-that-gets-in)  ·  🏠 [Home](Home)  ·  [Contribute with a local agent](Contribute-with-a-local-agent) ➡️
 
 </div>

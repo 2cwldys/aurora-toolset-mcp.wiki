@@ -35,6 +35,6 @@ You can look behind the bar: what happens after you say something, why your modu
 
 <div align="center">
 
-⬅️ [Update 305](Update-0305)  ·  🏠 [Home](Home)
+⬅️ [Update 305](Update-0305)  ·  🏠 [Home](Home)  ·  [Update 307](Update-0307) ➡️
 
 </div>

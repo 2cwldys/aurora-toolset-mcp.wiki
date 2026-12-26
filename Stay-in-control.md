@@ -172,6 +172,6 @@ update_original("oak", user_said="I tested it, put it into my module")
 
 <div align="center">
 
-⬅️ [Areas and the land](Areas-and-the-land)  ·  🏠 [Home](Home)  ·  [See it first](See-it-first) ➡️
+⬅️ [See it first](See-it-first)  ·  🏠 [Home](Home)  ·  [The world you are building](The-world-you-are-building) ➡️
 
 </div>

@@ -125,6 +125,6 @@ What an agent reads before each such job: [Areas](Guide-areas), [Terrain](Guide-
 
 <div align="center">
 
-🏠 [Home](Home)  ·  [Stay in control](Stay-in-control) ➡️
+⬅️ [The world you are building](The-world-you-are-building)  ·  🏠 [Home](Home)  ·  [Ways and doors](Ways-and-doors) ➡️
 
 </div>

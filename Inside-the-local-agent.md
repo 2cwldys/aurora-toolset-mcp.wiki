@@ -69,6 +69,6 @@ A tool is "proven" when a local model called it, it worked, and all checks of th
 
 <div align="center">
 
-⬅️ [One engine, many libraries](One-engine-many-libraries)  ·  🏠 [Home](Home)  ·  [The line for heavy work](The-line-for-heavy-work) ➡️
+⬅️ [It learns from what goes wrong](It-learns-from-what-goes-wrong)  ·  🏠 [Home](Home)  ·  [The line for heavy work](The-line-for-heavy-work) ➡️
 
 </div>

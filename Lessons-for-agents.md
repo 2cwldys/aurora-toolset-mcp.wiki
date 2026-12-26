@@ -18,6 +18,13 @@ Each lesson has a task, one way to do it with the exact calls, how to check it, 
 **[A village with a secret below](A-village-with-a-secret-below)**<br>A road, a well, four people, and a cellar under the house: a whole small wish, and what the checks say about it
 
 </td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-A-lair-for-level-five.svg" alt="A lair for level five" width="100%">](A-lair-for-level-five)
+
+**[A lair for level five](A-lair-for-level-five)**<br>Land, goblins, a chief, loot and traps in one preview, and a level that has to come out as asked
+
+</td>
 </tr>
 </table>
 

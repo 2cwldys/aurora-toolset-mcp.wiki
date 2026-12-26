@@ -88,6 +88,6 @@ Nobody looks at your own version. These five questions are worth asking all the 
 
 <div align="center">
 
-⬅️ [Contribute with Claude](Contribute-with-Claude)  ·  🏠 [Home](Home)
+⬅️ [Contribute with a local agent](Contribute-with-a-local-agent)  ·  🏠 [Home](Home)
 
 </div>

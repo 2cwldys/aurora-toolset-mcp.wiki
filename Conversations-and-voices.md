@@ -98,6 +98,6 @@ What an agent reads before each such job: [Conversations](Guide-conversations), 
 
 <div align="center">
 
-⬅️ [See it first](See-it-first)  ·  🏠 [Home](Home)  ·  [Ways and doors](Ways-and-doors) ➡️
+⬅️ [People with something to do](People-with-something-to-do)  ·  🏠 [Home](Home)  ·  [Armor, coats and cloaks](Armor-coats-and-cloaks) ➡️
 
 </div>

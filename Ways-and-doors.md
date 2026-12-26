@@ -95,6 +95,6 @@ What an agent reads before each such job: [Transitions](Guide-transitions).
 
 <div align="center">
 
-⬅️ [Conversations and voices](Conversations-and-voices)  ·  🏠 [Home](Home)  ·  [People from one sentence](People-from-one-sentence) ➡️
+⬅️ [Areas and the land](Areas-and-the-land)  ·  🏠 [Home](Home)  ·  [Rooms that furnish themselves](Rooms-that-furnish-themselves) ➡️
 
 </div>

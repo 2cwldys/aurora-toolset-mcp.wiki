@@ -13,16 +13,16 @@ There is always a free chair. You don't need to be a programmer: a good descript
 </td>
 <td width="33%" valign="top" align="center">
 
-[<img src="images/card-Contribute-with-a-local-agent.svg" alt="Contribute with a local agent" width="100%">](Contribute-with-a-local-agent)
+[<img src="images/card-Contribute-with-Claude.svg" alt="Contribute with Claude" width="100%">](Contribute-with-Claude)
 
-**[Contribute with a local agent](Contribute-with-a-local-agent)**<br>A model on your own computer can try things again and again for nothing. What that gives to everybody
+**[Contribute with Claude](Contribute-with-Claude)**<br>You bring the idea and the eye for it, Claude writes the code, the tests and the note. How that goes well
 
 </td>
 <td width="33%" valign="top" align="center">
 
-[<img src="images/card-Contribute-with-Claude.svg" alt="Contribute with Claude" width="100%">](Contribute-with-Claude)
+[<img src="images/card-Contribute-with-a-local-agent.svg" alt="Contribute with a local agent" width="100%">](Contribute-with-a-local-agent)
 
-**[Contribute with Claude](Contribute-with-Claude)**<br>You bring the idea and the eye for it, Claude writes the code, the tests and the note. How that goes well
+**[Contribute with a local agent](Contribute-with-a-local-agent)**<br>A model on your own computer can try things again and again for nothing. What that gives to everybody
 
 </td>
 </tr>

@@ -85,11 +85,11 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
+- [Update 308: The wiki explains busy people, textures, a story that stays, helpers and Linux servers](Update-0308)
+- [Update 307: The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases](Update-0307)
 - [Update 306: The wiki explains its backend](Update-0306)
 - [Update 305: The wiki explains rooms, ways and doors, with a lesson for agents](Update-0305)
 - [Update 304: The wiki explains people, voices and areas](Update-0304)
-- [Update 303: The README shows live whether everything works](Update-0303)
-- [Update 302: When you stop it, it stays stopped until you have said how it goes on](Update-0302)
 - 📰 [All patch notes](Patch-notes)
 
 ## Where do you want to go?

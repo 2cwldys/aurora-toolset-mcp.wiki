@@ -112,6 +112,6 @@ What an agent reads before each such job: [Rooms and furniture](Guide-rooms), [C
 
 <div align="center">
 
-⬅️ [People from one sentence](People-from-one-sentence)  ·  🏠 [Home](Home)
+⬅️ [Ways and doors](Ways-and-doors)  ·  🏠 [Home](Home)  ·  [People from one sentence](People-from-one-sentence) ➡️
 
 </div>

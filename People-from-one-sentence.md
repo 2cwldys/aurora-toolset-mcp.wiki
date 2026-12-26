@@ -163,6 +163,6 @@ What an agent reads before each such job: [Portraits](Guide-portraits), [Hair, b
 
 <div align="center">
 
-⬅️ [Ways and doors](Ways-and-doors)  ·  🏠 [Home](Home)  ·  [Rooms that furnish themselves](Rooms-that-furnish-themselves) ➡️
+⬅️ [Rooms that furnish themselves](Rooms-that-furnish-themselves)  ·  🏠 [Home](Home)  ·  [People with something to do](People-with-something-to-do) ➡️
 
 </div>

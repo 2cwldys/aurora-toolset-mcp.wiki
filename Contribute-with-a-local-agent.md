@@ -85,6 +85,6 @@ Claude's limit goes into thinking, and the trying costs you electricity. While y
 
 <div align="center">
 
-⬅️ [A pull request that gets in](A-pull-request-that-gets-in)  ·  🏠 [Home](Home)  ·  [Contribute with Claude](Contribute-with-Claude) ➡️
+⬅️ [Contribute with Claude](Contribute-with-Claude)  ·  🏠 [Home](Home)  ·  [Make it your own](Make-it-your-own) ➡️
 
 </div>

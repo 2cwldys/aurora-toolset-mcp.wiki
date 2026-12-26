@@ -99,6 +99,6 @@ verify_transitions()
 
 <div align="center">
 
-⬅️ [A tavern with people in it](A-tavern-with-people-in-it)  ·  🏠 [Home](Home)
+⬅️ [A tavern with people in it](A-tavern-with-people-in-it)  ·  🏠 [Home](Home)  ·  [A lair for level five](A-lair-for-level-five) ➡️
 
 </div>

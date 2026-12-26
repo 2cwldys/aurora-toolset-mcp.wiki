@@ -141,6 +141,6 @@ Then one question to the user, for all of it, and after the yes `make_it(1, user
 
 <div align="center">
 
-🏠 [Home](Home)
+🏠 [Home](Home)  ·  [A goblin lair for level five](A-goblin-lair-for-level-five) ➡️
 
 </div>

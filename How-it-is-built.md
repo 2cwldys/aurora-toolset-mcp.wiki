@@ -43,6 +43,29 @@ Behind the bar, where the work is done. These pages are for whoever wants to kno
 </td>
 <td width="33%" valign="top" align="center">
 
+[<img src="images/card-The-tables-of-the-game.svg" alt="The tables of the game" width="100%">](The-tables-of-the-game)
+
+**[The tables of the game](The-tables-of-the-game)**<br>Which .2da wins, how to read one, and how to change it without touching the game's files
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-Scripts-written-and-checked.svg" alt="Scripts, written and checked" width="100%">](Scripts-written-and-checked)
+
+**[Scripts, written and checked](Scripts-written-and-checked)**<br>What a door says when the key is missing: written, compiled with the game's own compiler, set on its event and read back
+
+</td>
+<td width="33%" valign="top" align="center">
+
+[<img src="images/card-It-learns-from-what-goes-wrong.svg" alt="It learns from what goes wrong" width="100%">](It-learns-from-what-goes-wrong)
+
+**[It learns from what goes wrong](It-learns-from-what-goes-wrong)**<br>A refused call, a fault box of the toolset, a note you made: each is kept, and every agent hears of it when it comes again
+
+</td>
+<td width="33%" valign="top" align="center">
+
 [<img src="images/card-Inside-the-local-agent.svg" alt="Inside the local agent" width="100%">](Inside-the-local-agent)
 
 **[Inside the local agent](Inside-the-local-agent)**<br>Which tools a small model gets, how its slips are mended, and how the talk stays small

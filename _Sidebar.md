@@ -15,13 +15,29 @@
 <summary><b>🍺 What you can build</b></summary>
 
 ➡️ [Each area by itself](What-you-can-build)<br>
-🗺️ [Areas and the land](Areas-and-the-land)<br>
-🛡️ [Stay in control](Stay-in-control)<br>
 👁️ [See it first](See-it-first)<br>
-🗣️ [Conversations and voices](Conversations-and-voices)<br>
+🛡️ [Stay in control](Stay-in-control)<br>
+🌍 [The world you are building](The-world-you-are-building)<br>
+🗺️ [Areas and the land](Areas-and-the-land)<br>
 🚪 [Ways and doors](Ways-and-doors)<br>
-🧑‍🌾 [People from one sentence](People-from-one-sentence)<br>
 🪑 [Rooms that furnish themselves](Rooms-that-furnish-themselves)<br>
+🧑‍🌾 [People from one sentence](People-from-one-sentence)<br>
+🎭 [People with something to do](People-with-something-to-do)<br>
+🗣️ [Conversations and voices](Conversations-and-voices)<br>
+🛡️ [Armor, coats and cloaks](Armor-coats-and-cloaks)<br>
+🗡️ [Gear with a name and magic](Gear-with-a-name-and-magic)<br>
+🐉 [Tails, wings and horns](Tails-wings-and-horns)<br>
+🐲 [Monsters of your own](Monsters-of-your-own)<br>
+⚖️ [Fights, loot and traps that fit a level](Fights-loot-and-traps-that-fit-a-level)<br>
+🔊 [Sounds from a sentence](Sounds-from-a-sentence)<br>
+🎞️ [Loading screens of your own places](Loading-screens-of-your-own-places)<br>
+👑 [Spells, classes and races of your own](Spells-classes-and-races-of-your-own)<br>
+🧱 [Tilesets, changed and new](Tilesets-changed-and-new)<br>
+🪵 [Textures, found and sharpened](Textures-found-and-sharpened)<br>
+📦 [Haks, your own and others'](Haks-your-own-and-others)<br>
+📖 [The story of your module](The-story-of-your-module)<br>
+🤝 [A helper of your own](A-helper-of-your-own)<br>
+🐧 [A server with NWNX](A-server-with-NWNX)<br>
 
 </details>
 
@@ -34,6 +50,9 @@
 🗃️ [What a module is made of](What-a-module-is-made-of)<br>
 🪟 [Inside the previewer](Inside-the-previewer)<br>
 🏗️ [One engine, many libraries](One-engine-many-libraries)<br>
+📊 [The tables of the game](The-tables-of-the-game)<br>
+📜 [Scripts, written and checked](Scripts-written-and-checked)<br>
+💡 [It learns from what goes wrong](It-learns-from-what-goes-wrong)<br>
 🌙 [Inside the local agent](Inside-the-local-agent)<br>
 🎫 [The line for heavy work](The-line-for-heavy-work)<br>
 🧪 [How it is tested](How-it-is-tested)<br>
@@ -46,6 +65,8 @@
 
 ➡️ [From the first sentence to something finished](Journeys)<br>
 🍻 [The Gilded Oak](The-Gilded-Oak)<br>
+🗝️ [A goblin lair for level five](A-goblin-lair-for-level-five)<br>
+🎁 [Ready for others](Ready-for-others)<br>
 
 </details>
 
@@ -55,6 +76,7 @@
 ➡️ [Tasks with solutions](Lessons-for-agents)<br>
 🍺 [A tavern with people in it](A-tavern-with-people-in-it)<br>
 🕳️ [A village with a secret below](A-village-with-a-secret-below)<br>
+🗝️ [A lair for level five](A-lair-for-level-five)<br>
 
 </details>
 
@@ -82,8 +104,8 @@
 
 ➡️ [How to give something back](Take-part)<br>
 📬 [A pull request that gets in](A-pull-request-that-gets-in)<br>
-🌙 [Contribute with a local agent](Contribute-with-a-local-agent)<br>
 🤝 [Contribute with Claude](Contribute-with-Claude)<br>
+🌙 [Contribute with a local agent](Contribute-with-a-local-agent)<br>
 🔑 [Make it your own](Make-it-your-own)<br>
 
 </details>
@@ -178,6 +200,8 @@
 <details>
 <summary><b>The newest updates</b></summary>
 
+[308: The wiki explains busy people, textures, a story that stays, helpers and Linux servers](Update-0308)<br>
+[307: The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases](Update-0307)<br>
 [306: The wiki explains its backend](Update-0306)<br>
 [305: The wiki explains rooms, ways and doors, with a lesson for agents](Update-0305)<br>
 [304: The wiki explains people, voices and areas](Update-0304)<br>
@@ -196,14 +220,14 @@
 [291: Say what you want, and the game's own thing becomes it](Update-0291)<br>
 [290: Your people speak aloud](Update-0290)<br>
 [289: A crowd, a family or a whole story from a few words](Update-0289)<br>
-[288: Your own swords, towers and monsters can be changed, and keep what they got](Update-0288)<br>
-[287: Two quick saves are told apart](Update-0287)<br>
 
 </details>
 
 <details>
-<summary><b>Updates 201 to 286</b></summary>
+<summary><b>Updates 201 to 288</b></summary>
 
+[288: Your own swords, towers and monsters can be changed, and keep what they got](Update-0288)<br>
+[287: Two quick saves are told apart](Update-0287)<br>
 [286: Minimize the toolset, and the work goes on](Update-0286)<br>
 [285: In fast mode a whole wish goes into the module in one go](Update-0285)<br>
 [284: The guard greets your dwarf, and the baker remembers you](Update-0284)<br>
