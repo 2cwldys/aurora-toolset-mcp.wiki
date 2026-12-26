@@ -1,10 +1,10 @@
 <img src="images/header-Tools.svg" alt="Tools: Every tool the agent has, and what it does" width="100%">
 
-**On this page:** [🔌 Opening, stopping and going on](#-opening-stopping-and-going-on) · [⚡ Whole jobs in one call](#-whole-jobs-in-one-call) · [👀 Seeing](#-seeing) · [🖱️ Clicking and typing](#️-clicking-and-typing) · [🪟 Windows and forms, by name](#-windows-and-forms-by-name) · [🗺️ The area view](#️-the-area-view) · [💾 Saving and checking](#-saving-and-checking) · [⚔️ Gameplay](#️-gameplay) · [📦 Custom content](#-custom-content) · [Looking before anything is made](#looking-before-anything-is-made) · [Nothing new without a look, see rehearsal.py](#nothing-new-without-a-look-see-rehearsalpy) · [📓 Notes and skills](#-notes-and-skills) · [📚 Library](#-library-helper) · [📚 Library](#-library-levels) · [📚 Library](#-library-loading) · [📚 Library](#-library-memory) · [📚 Library](#-library-monsters) · [📚 Library](#-library-nwnx) · [📚 Library](#-library-portraits) · [📚 Library](#-library-rules) · [📚 Library](#-library-sculpting) · [📚 Library](#-library-sounds) · [📚 Library](#-library-textures) · [📚 Library](#-library-tilesets)
+**On this page:** [🔌 Opening, stopping and going on](#-opening-stopping-and-going-on) · [⚡ Whole jobs in one call](#-whole-jobs-in-one-call) · [👀 Seeing](#-seeing) · [🖱️ Clicking and typing](#️-clicking-and-typing) · [🪟 Windows and forms, by name](#-windows-and-forms-by-name) · [🗺️ The area view](#️-the-area-view) · [💾 Saving and checking](#-saving-and-checking) · [⚔️ Gameplay](#️-gameplay) · [📦 Custom content](#-custom-content) · [Looking before anything is made](#looking-before-anything-is-made) · [Nothing new without a look, see rehearsal.py](#nothing-new-without-a-look-see-rehearsalpy) · [📓 Notes and skills](#-notes-and-skills) · [📚 Library](#-library-helper) · [📚 Library](#-library-levels) · [📚 Library](#-library-loading) · [📚 Library](#-library-memory) · [📚 Library](#-library-monsters) · [📚 Library](#-library-nwnx) · [📚 Library](#-library-portraits) · [📚 Library](#-library-rules) · [📚 Library](#-library-sculpting) · [📚 Library](#-library-sounds) · [📚 Library](#-library-speech) · [📚 Library](#-library-textures) · [📚 Library](#-library-tilesets)
 
 ---
 
-All 124 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
+All 125 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
 
 Click a name for the details.
 
@@ -92,7 +92,7 @@ Click a name for the details.
 | [`calibrate_view`](#calibrate_view) | Tell the server where the area's four grid corners are in the picture, so click_world can hit exact positions |
 | [`click_world`](#click_world) | Click spots in the area with what is chosen in the palette |
 | [`list_tilesets`](#list_tilesets) | Every tileset of the game and of the open module's haks, in a line each |
-| [`describe_tileset`](#describe_tileset) | What a tileset can do and how it is meant |
+| [`describe_tileset`](#describe_tileset) | What a tileset can do |
 | [`describe_tiles`](#describe_tiles) | What the single tiles of a tileset SHOW |
 | [`original_areas`](#original_areas) | How the game's own makers used a tileset |
 | [`area_map`](#area_map) | The ground of a SAVED area as text maps, north at the top |
@@ -226,7 +226,7 @@ Click a name for the details.
 
 | Tool | What it does |
 |---|---|
-| [`sculpt`](#sculpt) | Model a thing of your own in Blender |
+| [`sculpt`](#sculpt) | Model a thing in Blender |
 
 **📚 Library: sounds**
 
@@ -234,6 +234,12 @@ Click a name for the details.
 |---|---|
 | [`find_sounds`](#find_sounds) | Sounds by what one hears, such as "old door creaks", of the game and made here |
 | [`make_sound`](#make_sound) | A sound in an area, from a sentence |
+
+**📚 Library: speech**
+
+| Tool | What it does |
+|---|---|
+| [`give_voice`](#give_voice) | Conversations spoken aloud |
 
 **📚 Library: textures**
 
@@ -444,10 +450,10 @@ itself: give only what shall be different.
 write_conversation(name: str, lines: list[dict[str, Any] | str], speaker: str = '')
 ```
 
-QUICKEST way to a whole conversation, saved and given to its speaker, by name or tag. lines are what they may say first: the first one whose condition is true,
-so the one without a condition comes last. Each line is {"text": .., "replies": [..]}: after a line of the NPC the player's choices, after a player's line what
-the NPC says next. Optional: "if", "do": scripts that make_script made, never names you think of, "if_values", "do_values": their parameters {"name": "value"}, "animation": "Greeting", "quest",
-"quest_entry".
+QUICKEST way to a whole conversation, saved and given to its speaker, by name or tag. lines: what they may say first, the first whose condition is true,
+so one without comes last. Each line is {"text": .., "replies": [..]}: after an NPC's line the player's choices, after a player's line what
+the NPC says next. Optional: "if", "do": scripts that make_script made, no invented names, "if_values", "do_values": their parameters {"name": "value"}, "animation": "Greeting", "quest",
+"quest_entry", "sound": "a_wav".
 Example: [{"text": "Welcome! A bed?", "replies": [{"text": "Yes.", "replies": [{"text": "Sleep well."}]}, {"text": "No."}]}]
 
 ### link_areas
@@ -803,9 +809,9 @@ Needs the whole grid in view (num5 looks straight down). The area must have been
 click_world(spots: list[dict[str, float]], mode: Literal['corner', 'tile', 'meters'], keep_active: bool = False, outline: bool = False, turns: Literal[0, 1, 2, 3] = 0, button: Literal['left', 'right'] = 'left')
 ```
 
-Click spots in the area with what is chosen in the palette. Each is {"x":..,"y":..} from the southwest, on raised ground also "z", its height in
+Click spots in the area with what is chosen in the palette. Each is {"x":..,"y":..} from the southwest, on raised ground also "z" in
 meters. mode: 'corner' = grid corners for terrain, 'tile' = center of a tile for buildings, 'meters' = exact place of objects. keep_active: place it again and
-again. outline=true draws a trigger or encounter, the spots are its corners. turns: quarter turns of a building. button "right" lowers the ground with the
+again. outline=true: the corners of a trigger or encounter. turns: quarter turns of a building. button "right" lowers the ground with the
 Raise/Lower brush.
 
 ### list_tilesets
@@ -823,7 +829,7 @@ ground, number of buildings. contains: only those with this word in that line, s
 describe_tileset(tileset: str, what: str = '', pictures: bool = False)
 ```
 
-What a tileset can do and how it is meant: which kinds of ground can lie side by side, hills, where roads, streams, walls and corridors can run, and every building with its size, doors and the ground it needs. tileset: its code such as 'ttr01', or its name.
+What a tileset can do: which kinds of ground can lie side by side, hills, where roads, streams, walls and corridors can run, and every building with its size, doors and the ground it needs. tileset: its code such as 'ttr01', or its name.
 what: only buildings with this word or in this folder, such as "Barn". pictures shows them from above, to choose by look.
 
 ### describe_tiles
@@ -1076,7 +1082,7 @@ change_2da(table: str, changes: list[Row], hak: str)
 ```
 
 Change rows of a .2da table or add new ones, and put the whole table into a hak of your own; read guide('haks') first. It starts from the version
-the module uses now, so nothing of its haks is lost. A hak of others is never changed: give a new name, then add_haks.
+the module uses now. A hak of others is never changed: give a new name, then add_haks.
 Example: change_2da("appearance", [{"row": "new", "copy_of": 6, "set": {"LABEL": "Frost_Giant_King", "WALKDIST": 1.8}}], "my_rules").
 
 ### make_hak
@@ -1229,7 +1235,7 @@ placeable, item, door, model, area, tileset, building of tileset, or what the li
 area with steps as in shape_terrain and things as in place: a plan. A new area: tileset and size [wide, high] in tiles as well. number: go on with that plan, or alone: shows that preview again.
 tool with values: what that tool would make. wait: at most so many seconds for the user's answer.
 
-It takes no toolset, module or hak, so a wrong idea costs seconds. tool is one of new_area, furnish, make_placeable, make_item, make_armor, make_monster, change_armor, edit_blueprint,
+tool is one of new_area, furnish, make_placeable, make_item, make_armor, make_monster, change_armor, edit_blueprint,
 change_tileset or build_into. All other tools that make something show it by themselves, unless the user wants no previews or fast mode is on. What only looks (area_map, review_area, find_blueprints,
 the verify tools) sees the module as it will be.
 
@@ -1496,13 +1502,12 @@ Then people can have it: make_person("a frost dwarf storm knight, level 8, who k
 sculpt(name: str = '', steps: list[str] | str = '', begin: str = '', look_at: str = '')
 ```
 
-Model a thing of your own in Blender. QUICKEST: name it with its material and say only what is special: name="Black Iron Chest", steps=["add an x lattice on top of the lid, rusty iron"]. It begins by itself with
-the nearest thing of the game, so size and pieces are right, and what the wish wants otherwise is a step. The answer shows it with its pieces, sizes and faults. The same name again goes on with it. When it is right:
-make_thing("sculpted NAME", next_to=...).
-What the game has nothing like is built, from the largest piece on: steps=["add a cylinder called body, 0.5 m across, 1.2 m high, green glass", "add a ring around the top of the body, bronze", ...], one sentence each.
+Model a thing in Blender. name: ALL of the user's words for it, as they were said, and NO steps: name="a wooden signpost with a skull on top and rusty fittings". The steps are made of these words, on the nearest thing of the game. The answer
+shows it, and names what was LEFT OUT because the game has no such thing or no place for it: tell the user, and add no ideas of your own. Then make_thing("sculpted NAME", next_to=...).
 
-More steps, NAME is the name of a piece: "add an x lattice on top of the lid, rusty iron, 4 cm high", "add four legs under the corners of the body, 0.1 x 0.1 x 0.2 m, oak",
-"add 8 spikes in a circle around the body, steel", "add three swords on the front of the NAME", "add a spear in the right hand", "round the edges of the lid by 2 cm", "bend the NAME 40 degrees to the left", "bend the top of the NAME forward", "add a crystal hanging from the tip of the NAME, glowing yellow light", "twist the NAME 90 degrees", "taper the top of the NAME to 60%",
+steps: only for a change of it that the user asks for (name: as the answer calls it), or to build what the game has nothing like, the largest piece first. One sentence each, NAME is a piece:
+"add a cylinder called body, 0.5 m across, 1.2 m high, green glass", "add a ring around the top of the NAME, bronze", "add four legs under the corners of the NAME, 0.1 x 0.1 x 0.2 m, oak", "add 8 spikes in a circle around the NAME, steel",
+"add a spear in the right hand", "round the edges of the NAME by 2 cm", "bend the top of the NAME forward", "bend the NAME 40 degrees to the left", "twist the NAME 90 degrees", "taper the top of the NAME to 60%",
 "hollow out the NAME, walls 4 cm, open on top", "cut off the top 0.1 m of the NAME", "make the NAME 0.8 m wide", "make the NAME round", "add two cracks to the NAME", "move the NAME 0.1 m up", "tilt the NAME 20 degrees to the back",
 "repeat the NAME 3 times to the right, 0.5 m apart", "mirror the NAME from left to right", "paint the NAME dark red leather", "paint the bands brass", "the lid opens at the back", "the wheel turns", "undo".
 begin: only to choose it yourself: a blueprint or name of the game ("plc_chest2"), a .glb file, or a sentence for make_thing; "?" shows the three nearest things of the game; "from scratch" only if the user wants no original.
@@ -1535,6 +1540,21 @@ scripts. When: by day, at night, at dawn, in the evening, from 20 to 5 o'clock. 
 Several sounds play in turn, by chance. One that ends is made into a loop for "on and on". Several sentences: one in each line, without sounds.
 For scripts: PlaySound("code") by a creature or a thing, or SoundObjectPlay(GetObjectByTag("TAG")) and SoundObjectStop for one that is placed.
 What creatures and placeables sound like: edit_blueprint with {"Sounds": "attack: 14, growl; death: 15"} or {"Sounds": "open: 14; close: creak"}.
+
+## 📚 Library: speech
+
+### give_voice
+
+```python
+give_voice(who: str, area: str = '', hak: str = 'my_things')
+```
+
+Conversations spoken aloud: "the king and his servants", "Marta: older".
+
+Each person gets a voice that fits them. One sentence in each line, also "everybody", "voice 2 for Marta". Whom you name must have a conversation; all that they say in it is spoken, brackets and *gestures* aren't: [whispers], [shouts], [laughs], [sad], [tired] tell how it is said. "the guard whispers 'Halt!'" is for one line.
+What can be said of a voice: old, young, child, deep, high, gruff, gentle, slow, quick, a dwarf, a giant, a ghost, a man, a woman, and older, younger, deeper, higher, rougher, slower, faster than now.
+The voice stays with the person. Call it again after their conversation has changed: only new lines are spoken. "Marta: silent" takes it away, and "say Xvim as Zvim" teaches a name for good.
+A line that has a sound of the user's own keeps it, unless you add "instead of their own". area: only those who stand there.
 
 ## 📚 Library: textures
 

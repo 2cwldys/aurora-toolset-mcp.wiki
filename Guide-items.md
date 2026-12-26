@@ -145,6 +145,6 @@ Sources:
 
 <div align="center">
 
-⬅️ [People with something to do](Guide-life)  ·  🏠 [Home](Home)  ·  [Loot](Guide-loot) ➡️
+⬅️ [Voices](Guide-speech)  ·  🏠 [Home](Home)  ·  [Loot](Guide-loot) ➡️
 
 </div>

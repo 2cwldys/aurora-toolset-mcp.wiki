@@ -97,6 +97,6 @@ The toolset moves nobody. Ask the user to look in the game: do they sit well on 
 
 <div align="center">
 
-⬅️ [Encounters](Guide-encounters)  ·  🏠 [Home](Home)  ·  [Items and shops](Guide-items) ➡️
+⬅️ [Encounters](Guide-encounters)  ·  🏠 [Home](Home)  ·  [Voices](Guide-speech) ➡️
 
 </div>

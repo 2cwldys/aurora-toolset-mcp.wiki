@@ -11,6 +11,9 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 291 | 2026-12-26 | [Say what you want, and the game's own thing becomes it](Update-0291) |
+| 290 | 2026-12-26 | [Your people speak aloud](Update-0290) |
+| 289 | 2026-12-26 | [A crowd, a family or a whole story from a few words](Update-0289) |
 | 288 | 2026-12-25 | [Your own swords, towers and monsters can be changed, and keep what they got](Update-0288) |
 | 287 | 2026-12-25 | [Two quick saves are told apart](Update-0287) |
 | 286 | 2026-12-25 | [Minimize the toolset, and the work goes on](Update-0286) |

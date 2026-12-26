@@ -59,6 +59,7 @@ You build only through the toolset's own interface. The file tools read the SAVE
    - web: Pages about building modules, by topic
    - sculpting: Models made in Blender by plain steps, for what no ready shape is there
    - sounds: Found by words, chosen by listening, placed with a sentence
+   - speech: Conversations that are spoken aloud, each person with a voice that fits them
    - things: Say what it looks like, and it stands in your area
    - tilesets: From nothing, based on an existing one, or changed
 3. If a saved script or skill below already does it, `run_skill` it.

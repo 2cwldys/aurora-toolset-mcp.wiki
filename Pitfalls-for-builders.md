@@ -115,6 +115,10 @@ What an agent can step into while it builds a module is in the guide [pitfalls](
   `test_a_hak_that_is_added_between_them_costs_no_trip`.
 
 ## On paper, kept results and tests
+- **A result that changed after two branches came together was nearly accepted as "the new clothes"** (`kept.py`): four of five were, and in the fifth the wrong servants bowed. Read each line of each
+  one, above all right after a join.
+- **A kept result said nothing about the clothes of a crowd** (`digests.py`): each of eight villagers wore the coat of the first one in colors and pieces of their own, and a copy was compared by the
+  name of the item alone. What differs is told as "wears coat as: ..." now.
 - **A test is green on this computer and red on GitHub, for it needs the game and doesn't say so** (`workflow_harness/as_github.py`): it asked for the picture of a metal, for the hit dice of the
   classes or for an ogre in the palette, and the message was about the picture, not about the game. `runtime\python.exe workflow_harness\as_github.py . windows FILE` runs one test file without the
   game: do that with each new test, and make up what it needs (`mock.patch.object`).
@@ -275,10 +279,68 @@ What an agent can step into while it builds a module is in the guide [pitfalls](
 - **All checks of a trial are green, and the owner would not put the thing into the module** (`sculpting/library.py`): they looked for words in the steps. They look at the finished mesh now: no fault left, several materials, really twisted, really round (`test_the_trials_see_what_the_words_hide`).
 - **A hole through the front of a chest of the game "doesn't reach body"** (`sculpting/chisel.py`, `closed`): the rim on top of the body has a notch for the lock, so Blender didn't close it, and out of what is open nothing is cut. Such a rim gets a fan around its middle (`test_what_is_flat_is_not_filled_a_second_time`).
 - **The inside of a crack has the color of the marble** (`sculpting/chisel.py`, `cut_by`): Blender gives the walls of a cut the first material of the piece by number. It takes the one of the tool now (`test_cracks_are_dark_grooves_and_add_no_piece`).
+- **A small model builds four pillars and a stone roof around an altar that was only to carry a crystal** (`sculpting/wish.py`): it copied the examples of the tool's text and built anew what the original has. It hands over the user's own words as the name now, and the code makes the steps on the original, which stays whole (`test_a_wish_becomes_steps_and_what_has_no_place_is_named`).
+- **"A red and white tent" is a red light on a stick, fifteen times as large** (`sculpting/wish.py`, `two_colors`): the name was cut off at "and", and only the color was left to look for. Two colors before a noun belong to it and become stripes now (`test_a_wish_is_told_from_a_name`).
+- **A bookshelf without books** (`sculpting/dress.py`): the picture of the books was taken for the most of the shelf, and dark walnut was painted over it. Books keep their picture now, and the cloth of a bed is cloth and no stone (`test_books_and_blankets_are_told_from_the_wood`).
+- **All points for something that nobody would take** (`sculpting/wish.py`, `unfit`): a ring on the head of a statue and a lattice behind a shelf were counted as work done. What has no word in the wish, and a word that nobody made or named, fail the trial now. The first ten of a small model are the cases (`test_the_first_ten_of_a_small_model_fail_the_strict_check`).
+- **The same call thirteen times after NOT DONE** (`sculpting/studio.py`, `FAILED`): each time the same answer came back. The second time it says that it fails again and what to do instead, and a wish that is made already is not made again (`test_the_same_call_is_not_done_twice`).
+- **A cart loses its wheel, and pieces of its iron ring hang in the air** (`sculpting/chisel.py`, `lose`): the iron is a surface of its own a little farther out. All of that place goes, and the cart leans on what is left (`test_a_wheel_is_lost_with_its_iron_and_the_cart_leans`).
+- **"Hangs 3.38 m above the ground: move it down", of a chandelier** (`sculpting/studio.py`, `faults`): the original hangs there. Only what is lower or higher than the original is told now, and a size only if a step changed it (`test_what_the_original_has_is_no_fault`).
+- **A dragon on a fountain is a shield called Bulwark of the Great Dragon** (`sculpting/wish.py`, `known`): any thing with that word in its name was taken. The word has to be what the thing is, and for an animal its statue is taken (`test_a_wish_becomes_steps_and_what_has_no_place_is_named`).
+- **A gold star is left out because it is "inside" of the banner** (`sculpting/chisel.py`, `work`): whether something is inside was asked of a flat cloth, too, which has no inside. What is thinner than 6 cm is not asked any more.
+- **Six candles in a circle on a table are one candle at its edge** (`sculpting/chisel.py`, `repeat`): the circle was as wide as the table, below each was nothing, and all went to the highest spot. On top of something the circle is as much smaller as they are wide (`test_a_roof_stands_over_a_well_and_candles_are_counted`).
+- **"The game has nothing that is called like chapel", and an altar was wanted** (`sculpting/wish.py`, `thing_of`): a small model hands over the place with the thing, and then builds a chapel of boxes by itself. The place is taken off now and named in the answer (`test_the_place_is_no_part_of_the_thing`).
+- **A small model says "from scratch" by itself, and a throne is a block of marble** (`sculpting/studio.py`, `done`): it copied the words of the tool's text in five of thirty wishes. The first call with a wish begins with the game's own thing all the same and says so; only the same call once more builds from nothing (`test_the_same_call_is_not_done_twice`).
+- **"The rowboat is in the area now", and nothing is there** (`sculpting/studio.py`): the next call stood in the middle of a long answer. The answer ends with "IT IS NOT IN THE MODULE YET" and that call now.
+- **The top of a silver pedestal is half brass** (`sculpting/dress.py`, `regions`): the two triangles of one flat side lay on two materials of the game's picture. The larger decides for both (`test_one_flat_side_is_of_one_material`).
+- **"The game has no cup"** (`sculpting/wish.py`, `known`): it is called a goblet there, and the table for that was not asked. Gold bands go around a pillar and fittings to the corners of a bench, too, if the original has none of its own (`test_a_wish_becomes_steps_and_what_has_no_place_is_named`).
 - **The shafts of a wagon go through the ground when they are laid down** (`chisel.py`): each piece turned about its middle. What stands upright now tilts on its foot,
   `test_what_stands_upright_tilts_on_its_foot`.
 
 ## The user's words
+- **The innkeeper's daughter was gone as soon as his wife stood "beside him"** (`whereto.py`): "him" counted as one more person, so "and their daughter" seemed to go on about that one. A word such as
+  him or them brings nobody new, and "a crown on him" is no person.
+- **"A jester juggles before them", and he juggled in the middle of the room** (`libraries/people/groups.py`): each line is read alone, and there nobody knows who "them" is. `Told.whom` puts "the
+  guests" there. If two lines in a row say "him", both mean the same one: "a jester dances before him, two guards stand behind him".
+- **Two guards were one guard called Two** (`libraries/people/people.py`): "Marta sits at the table" gives a name, and so did "Two guards stand there", for "guards" is also what Marta does. A number,
+  "the", "every" or "loyal" is no name, and "guards stand" is two words for people: `are_guards`.
+- **"Not used: 'loyal'", as if the king's servants lacked something** (`libraries/people/people.py`): nobody can see what somebody is like. Such words stand in `CHARACTER`, and the answer says that
+  they can show only in what somebody says.
+- **"Two guards stand beside the thrones" were two of the four servants before them** (`libraries/people/groups.py`): guard and cook are also what somebody does, so "two guards" read like "two guard".
+  Several do it without an s and one does it with one: "two guard the door", "one guards the door".
+- **"Two guards, a cook and a merchant with her daughter" had women at the door and a man with a daughter** (`libraries/people/people.py`): "her" went to the first of the list. `hers` looks at whoever
+  stands right before it.
+- **The king's wife was gone as soon as two of his servants did something else** (`libraries/people/groups.py`): "the king, his wife and his four servants" became "the king, his wife", and a comma
+  alone joins what one person is. A list that loses its last one needs its "and" back: `Told.ended`.
+- **Several sentences in one line made one person** (`libraries/people/groups.py`): "The king sits on his throne. Two guards stand at the door." was a king with the rest left over. `Told.sentences`
+  reads them as a story: a sentence goes on about somebody who was told of, about a part of them ("two of them", "the others"), or begins somebody new. With `name=` all of it stays about that one.
+- **"The king" was not found when he is King Aldric** (`whereto.py`): the rule for looks compared whole names, and the one for deeds was better. There is one rule for both now, `meant_by`, and
+  `those_said` for a whole line. If "the guard" may be one of two, one more is made, and the answer says why.
+- **Two guards in a second area had nothing to do** (`aurora_mcp.py`): their blueprint was there already, so this was taken for a change of looks, and they stood in the middle of the hall. What counts
+  is whether any of them stand in that area.
+- **What several do was understood of one alone** (`libraries/life/doing.py`): the patterns knew "pours" and "plays", and not "servants pour" and "two bards play". So they stood there, and the answer
+  said "Not used". The other form counts only behind several people: "guests with bread and drink" carry it.
+- **The merchant with a daughter became a man** (`libraries/people/people.py`): "her" was all that said so, and it went with the daughter into a line of its own. `hers` puts "female" before the trade
+  first.
+- **"King Aldric, an old king and Queen Mira" was one person** (`libraries/people/people.py`): behind a name and who that is, only "a" and a number began somebody else. Another name and "her husband"
+  do, too.
+- **"An old man at the table" was called Old Table** (`libraries/people/people.py`): where no table stands, the place stays in the sentence, and a word that nobody knew became the name. Only words
+  before the place can be a name now. "Table" is told as not used.
+- **"Servants pour wine for the king" was a king** (`libraries/people/people.py`): the last trade in a sentence counted, wherever it stood, so "a cook for the king" was one, too, and "a farmer feeds a
+  wolf" was a wolf. `who_ends` finds where the words end that say who somebody is: before what they do, and before where they are. "A smith" behind "who works as" still counts.
+- **A group in one word was one person called Couple or Mob** (`libraries/people/groups.py`): couple, family, crowd, gang, crew and court stand in tables there, with who they are. One more word is one
+  more entry.
+- **A list that ends in "with" fell together** (`whereto.py`): in "a nobleman, a noblewoman and two children with their servants" the last joint was "with", so the comma counted as in "an old man, a
+  farmer", which is one person. Any "and" behind the comma makes it a list.
+- **"The guards in red cloaks" added a guard beside the two who stood there** (`aurora_mcp.py`): "the" was read as "a". Whoever stands in that area under this name is meant, and gets the cloak. In
+  another area it is somebody else, or a second inn would dress the innkeeper of the first.
+- **"His loyal servants" were one servant** (`libraries/people/people.py`): only numbers made several. A plural without a number is three now, and the answer says how to get more.
+- **Somebody with a verb was nobody** (`libraries/people/people.py`): "an old woman sells bread" was refused as a thing, for the bread was all that the sentence seemed to be about. A being with what
+  it does behind it is somebody. "The guard towers" and "a knight statue" are still things.
+- **Whoever came after "the king sits on his throne" was lost** (`libraries/people/people.py`): "on his" was taken for a picture on clothes, as in "a dragon on his robe", so the king was nobody, and a
+  line is split only behind somebody. Now it depends on what stands behind "on his": something that is worn, or not.
+- **"The king and the queen" was a king alone** (`whereto.py`): a line was split only before a number or "a", so "the queen", "his squire" and "loyal servants" fell away, some of them without a word.
+  `whereto.People` splits before "the", "his" and a plural, too. It leaves a line whole that is about others already: "the guard follows the king and the queen".
 - **"The first is a kitchen, the last a treasury" hardly ever comes out in a plan with ten rooms** (`rooms.py`): which one is the last is known only when all passages are there, and one plan in ninety
   has both by chance. Rooms on the same ground trade their places (`Draft.trade`), and stairs count when the plans are compared. If no plan has it, that is told.
 - **An altar in the last chamber makes a temple of the whole keep** (`interiors.py`): what the rooms without a name are was read from all of the words. Now only what is said about the whole place
@@ -364,6 +426,65 @@ What an agent can step into while it builds a module is in the guide [pitfalls](
   runes.
 
 ## People and their things
+- **"Two sweep the floor and two bow" left two servants idle** (`groups.py`): only "the others" were the rest of a group. A second number is one more part of it now.
+- **"The guards salute whoever comes in" saluted nobody** (`reacting.py`): the script waited for somebody by the name of Come.
+- **"When somebody comes near, and two children play beside her" lost the children** (`reacting.py`): what isn't understood behind a "when" went to the end of the sentence. It ends before the next
+  person now.
+- **"A guard follows the king and the queen" made one more queen** (`reacting.py`): only the first one was taken as whom, and "and the queen" was left over as somebody new. The same with "bows to the
+  king and queen".
+- **"The guards salute the king. A cook works in the kitchen." had the cook salute** (`reacting.py`): the words of a reaction became signs at the end of the text, before anybody told its people apart.
+  Each half was tested alone, and both were right. A sign stays where its words stood now, behind a verb for whoever looks for one, and a test reads who has it.
+- **Two methods with one name in a class** (`libraries/people/groups.py`): the second replaced the first without a word, and "is it a woman?" could no longer be answered with "nobody said". One that
+  has three answers has a name of its own.
+- **"There and back" is one way** (`libraries/life/doing.py`): behind "walks from the quay to the inn" the words "and back" were told as not used, though every patrol comes back.
+- **No seat isn't always a mistake** (`libraries/life/living.py`): a beggar in the street stood up because no chair was there. Who begs, plays or is a prisoner sits on the ground, and outside
+  everybody does who is no lord. At a table nobody does.
+- **A crowd that isn't called by a trade stands in rows** (`libraries/life/doing.py`): "twelve people live there" stood in three straight lines, because nobody knew what "people" do. Words for anybody
+  at all (people, folk, onlookers, neighbors) count as guests and mingle.
+- **"Two nobles talk beside the throne" sat on a bench at the other wall** (`libraries/life/living.py`): nobles sit as a rule, and a throne is a seat, so the nearest free seat was looked for. Beside,
+  before and behind a throne people stand.
+- **"Two guards stand behind the king" stood at the door** (`libraries/life/company.py`): the king of the same text wasn't placed yet when their turn came. Who stands before, behind or beside somebody
+  waits for that one now, also over several steps.
+- **A merchant stood in the kitchen, because a cook was in the same sentence** (`libraries/life/living.py`): the room for all who have no place of their own is the one that suits most of them, and the
+  cook's stove counted, too, though the kitchen was said for the cook alone. Only those without a room count now.
+- **"Two servants bow to the king" stood there, and "bow" was not used** (`libraries/life/doing.py`): the script has had the movement for long, but only for a line such as "*bows*". `GESTURES` turns
+  the words into that line: bow, curtsy, salute, wave, greet, yawn, cough, whistle.
+- **The king's guards stood before his table with their backs to the guests** (`libraries/life/company.py`): chairs took the places at both sides of the throne, and the next free spot was in front.
+  They stand behind the chairs now. Two thrones count as one thing, or one guard stands between king and queen.
+- **"Not used: noble's", and nobody had said that** (`libraries/people/people.py`): it was a word of the outfit that the library had chosen itself, in a game whose palette has no such tunic. Only
+  words of the user belong there.
+- **An item called "in Dark Red Cloak"** (`libraries/people/people.py`): the words that join clothes to somebody were only looked for behind a space, and a line about somebody who is there begins with
+  them: "king: in a dark red cloak".
+- **A woman in a vest over a shirt wore a dress, and a cook had no apron** (`libraries/people/people.py`): all her clothes in words became a dress. Only a tunic does now, and a vest, a shirt, a coat,
+  an apron or trousers stay what they are.
+- **The eighth villager changed clothes between the picture and the yes** (`shelf.py`): `face_given` took the first number whose looks fit, and "a woman" fits many. Of several that fit it takes the
+  one that says most.
+- **"NOT as said: no seat is free for the queen", though nobody said that she sits** (`libraries/life/company.py`): what somebody does by habit was told like a wish. A small model then tries to mend
+  what is fine. `note(..., said=False)` for all that nobody asked for.
+- **A merchant's daughter stood in another room, all alone** (`libraries/people/groups.py`, `whereto.py`): each of a line got the best free place for itself. Who belongs to somebody stays beside them
+  now, if no place and no deed was said: family, animals, a squire. Servants and guards keep places of their own.
+- **All of a crowd have one portrait** (`portraits/sitting.py`): each wears the item of the first one in colors of their own, and only its name was compared.
+  `test_the_same_clothes_in_other_colors_are_another_look`.
+- **All dwarf women have a beard, and an old dwarf has none** (`people.py`): `a | b - c` takes `c` only from `b`, so her wish kept the beard of her husband. And a wish that no head fulfils was dropped
+  as a whole, now only the part that none has. `test_dwarves_keep_their_beards_and_their_women_have_none`.
+- **An old woman gets a young head as soon as all get dark red coats** (`people.py`): "dark" is a kind of face, too, and "long" one of hair. `looks_said` takes only words that speak of heads:
+  `test_only_words_about_heads_choose_a_head`.
+- **"A woman in a brown coat over a white shirt" wears a robe, with "coat" and "over" left over** (`people.py`): the last word is what the thing is, so it was a shirt, and the shirt of a woman became
+  a dress. All of the phrase counts now.
+- **"A long green coat" has bare legs under it, and hundreds of new models lie in the hak** (`armor/armory.py`): the library for armor of an own shape took it, though the game has a coat. What is
+  there goes before what has to be made: `test_a_coat_of_the_game_goes_first`.
+- **"A beggar in rags" ends in "A miscsmall can't be worn there"** (`jobs.py`): the "Rags" of the palette are something to carry. What can't be worn there isn't meant if a library makes such clothes:
+  `test_the_rags_of_the_palette_are_nothing_to_wear`.
+- **A man stands there in the robe of a woman** (`jobs.py`): "Gray Rags" were there already, made for her. An item of the same name only counts if it was made for somebody like the wearer, see
+  `Cut.fitted`: `test_what_was_made_for_a_woman_is_not_for_a_man`.
+- **"KeyError: 'Half-Elf'" for "a half-elf woman in a green coat"** (`people.py`): one of several tables had no row for that race. Tables with the same keys need a test that compares them:
+  `test_every_race_can_be_somebody`.
+- **Twelve villagers are twelve times the same man with bare legs** (`people/crowds.py`, `clothes/plainwear.py`): a copy wore what its blueprint wears, and the palette has hardly any clothes for plain
+  people that cover the legs. They are put together from pieces of the game now, and each of a crowd has other ones. Look at the picture before you take an outfit from the palette.
+  `test_what_a_man_wears_becomes_hers`.
+- **A whole crowd has one face, and its women stand there without a head** (`shelf.py`): a head stands in a file twice, and the game goes by `xAppearance_Head` where it is there. The copies got only
+  the first number. `shelf.another` says of the second one what a library says of the first, for all libraries. `test_a_crowd_is_men_and_women_young_and_old`, and a crowd from before is mended when it
+  changes.
 - **"Cook Marta" and "Old Marta: an innkeeper" are men, "Captain Elsbeth" is an Elsbeth Captain, and a captain without a name a Stranger** (`people.py`, `first_name`, `titled`): a name such as Marta
   was only looked at when it stood at the very beginning, and Elsbeth not at all, for only the last letter counted. The first word of a name that is no trade, no rank and no age counts now, and a list
   has the usual names that end otherwise. What the sentence says of somebody always comes first. Tests: `test_a_first_name_tells_a_woman_wherever_it_stands`, `test_a_name_after_a_title`.
@@ -427,6 +548,8 @@ What an agent can step into while it builds a module is in the guide [pitfalls](
   said to whoever wears the thing, and what isn't said is taken from the item: `test_a_color_is_enough_for_a_thing_with_a_name`.
 
 ## A place, and who and what is in it
+- **A word means one thing inside and another outside** (`libraries/life/company.py`): "near the inn" was the table of the smith, for in a tavern "the inn" is its bar and its tables. In a street it is
+  the building, and if none stands there, the answer says so.
 - **"Servants" was asked for, and none is in the hall** (`company.py`, `wanted.py`): "serves food at the table" was heard as "at the table" only, and somebody with a name had no trade any more. Tests:
   `test_who_serves_the_table_is_at_the_table`, `test_the_program_fills_the_hall_itself`.
 - **A new module can't be saved after a hak came into it** (`jobs.py`): the toolset refuses every module without an area, and a thing from a hak was imported before the first area was in. While there is none, it is
@@ -487,6 +610,8 @@ What an agent can step into while it builds a module is in the guide [pitfalls](
   to Blender where nobody answered yet, or found the entry of an ended one with the same number. It is tried three times, and entries of our own are taken away; `test_a_start_that_fails_once_is_tried_again_and_its_entry_is_gone_at_the_end`.
 - **A black window flashes up** (`outside.py`, `browser.py`): each program that is started needs `creationflags=NO_WINDOW`.
 - **The unseen browser never takes its picture**: the preview page keeps a line open to its server, so for `--screenshot` it is never finished. Ask through the debugging port, or take the picture that the page itself sends.
+- **A child or a halfling woman speaks, and nobody understands a word** (`libraries/speech/casting.py`): a voice sounds smaller when it is played faster, and a woman's voice from Windows bears that only
+  down to 0.95. Below it the speech recognition of Windows found 0 of 12 words instead of 9. `casting.SMALL` is the end of it, the pitch does the rest, and `speaker.unclear` listens to each new voice.
 
 ## The toolset's windows
 - **"No toolset window takes input. It is busy", for ever, in the middle of a job** (`forms.py`): somebody minimized the toolset, and then all its windows are hidden. They are shown again behind all

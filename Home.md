@@ -152,6 +152,7 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | 🐺 | [Monsters](Guide-monsters) | Finding the right creature for a party's level |
 | ⚔️ | [Encounters](Guide-encounters) | Ambushes, balance and experience |
 | 🎭 | [People with something to do](Guide-life) | Kings on thrones, guards at doors, a jester who dances, and doors that lead nowhere |
+| 🗣️ | [Voices](Guide-speech) | Conversations that are spoken aloud, each person with a voice that fits them |
 | | **Things to find** | |
 | 💎 | [Items and shops](Guide-items) | Magic items, armor and merchants |
 | 🗝️ | [Loot](Guide-loot) | Chests, locks and random treasure |
@@ -184,9 +185,9 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 
 ## What is new
 
-- [Update 288: Your own swords, towers and monsters can be changed, and keep what they got](Update-0288)
-- [Update 287: Two quick saves are told apart](Update-0287)
-- [Update 286: Minimize the toolset, and the work goes on](Update-0286)
+- [Update 291: Say what you want, and the game's own thing becomes it](Update-0291)
+- [Update 290: Your people speak aloud](Update-0290)
+- [Update 289: A crowd, a family or a whole story from a few words](Update-0289)
 - 📰 [All patch notes](Patch-notes)
 
 ## For the curious

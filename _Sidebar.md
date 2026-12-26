@@ -40,6 +40,7 @@
 🐺 [Monsters](Guide-monsters)<br>
 ⚔️ [Encounters](Guide-encounters)<br>
 🎭 [People with something to do](Guide-life)<br>
+🗣️ [Voices](Guide-speech)<br>
 
 </details>
 
@@ -104,6 +105,9 @@
 <details>
 <summary><b>Each update</b></summary>
 
+[291: Say what you want, and the game's own thing becomes it](Update-0291)<br>
+[290: Your people speak aloud](Update-0290)<br>
+[289: A crowd, a family or a whole story from a few words](Update-0289)<br>
 [288: Your own swords, towers and monsters can be changed, and keep what they got](Update-0288)<br>
 [287: Two quick saves are told apart](Update-0287)<br>
 [286: Minimize the toolset, and the work goes on](Update-0286)<br>

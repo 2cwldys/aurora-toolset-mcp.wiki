@@ -44,6 +44,6 @@ Try a shape, give it magic, sell it, and change the shape as often as you like. 
 
 <div align="center">
 
-⬅️ [Update 287](Update-0287)  ·  🏠 [Home](Home)
+⬅️ [Update 287](Update-0287)  ·  🏠 [Home](Home)  ·  [Update 289](Update-0289) ➡️
 
 </div>
