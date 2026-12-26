@@ -1,0 +1,87 @@
+<img src="images/header-Guide-armor.svg" alt="Armor of your own: Own shapes, whole sets, in every color of the toolset" width="100%">
+
+> [!NOTE]
+> The agent reads this page by itself before such a job, so you don't have to.
+> It shows what you can ask for, and how to do the same by hand.
+
+**On this page:** [What a sentence can say](#what-a-sentence-can-say) · [Colors](#colors-the-six-fields-of-the-toolset) · [Robes and long coats](#robes-and-long-coats) · [A cloak of its own cut](#a-cloak-of-its-own-cut) · [A set](#a-set) · [On somebody](#on-somebody)
+
+---
+
+<!-- wiki: 🛡️ | Armor of your own | Own shapes, whole sets, in every color of the toolset | Things to find -->
+# Armor of your own, and whole sets
+`make_thing("spiked black plate with a red skull on the chest")`. Each piece is a new model around the body, for men and women of all races, with an armor class, an icon and dyes. `preview` shows it first.
+A game armor in other colors ("black full plate with gold trim") needs no new shape: `make_thing` or `wears` do that alone.
+
+## What a sentence can say
+| | |
+|---|---|
+| Kind (armor class) | plate 8, half plate 7, banded 6, breastplate 5, chain 5, scale 4, hide 3, studded 3, leather 2, padded 1, cloth or a robe 0 |
+| Shoulders | round, layered, spiked, leaf, winged, fur, a lion's or other head |
+| Sign, "on the chest", "on the left shoulder", "on the belt" | skull, lion, wolf, dragon, eagle, sun, moon, star, cross, tree, leaf, flame, snowflake, crown, sword, hammer, eye, rose, spider |
+| More | spikes, studs, engraved, runes ("glowing green runes"), fur, chains, straps, pouches, ridges, "sleeveless" |
+| Cloth over it | tabard, surcoat, loincloth, skirt, sash. They go along with the legs |
+| Single pieces | "red breeches", "black boots", "brown bracers", "blue sleeves", "gold shoulders" |
+| Helmet, always closed | "a great helm with horns", knight, mask; with plume, crest, horns, wings |
+
+- **Only some pieces:** "only new shoulders: layered bronze, a lion's head on the left". The rest is a plain armor of the game.
+- **Words not used** are named in the answer: say them another way.
+
+## Colors: the six fields of the toolset
+Nothing is painted in. Every part takes one of the six fields of the toolset's own color window, as the game's armor does: the same field and number look the same on both, and pieces of both mix.
+| Field | On what | In a sentence |
+|---|---|---|
+| Metal 1, Metal 2 | plates, chain, scales; edges, signs, rivets | "black plate", "gold trim" |
+| Cloth 1, Cloth 2 | tabard, breeches, robes; hems, borders, sash, painted signs | "red cloth", "cloth 2 dark red" |
+| Leather 1, Leather 2 | belt, straps, leather armor; gloves, boots, bracers | "brown straps", "black boots" |
+
+- "black plate with gold trim, red cloth, brown straps" sets four fields, the others fit by themselves. The answer names all that show, and says so if two colors want the same field ("silver trim (Metal 2 is gold already)").
+- A sign takes Metal 2 or Cloth 2. If those are taken, it shares the field of a color that is near (silver on steel, painted lighter), or takes a free one, so that trim and cloth stay as you said.
+- **Another color later is only a number:** `make_thing("swap the trim to silver", name="Spiked Black Plate")`, or `set_properties` with `"Metal 2"`, or the user in the toolset. No model is made again.
+- What the user chose in the toolset stays when you change something else.
+- Only the light of glowing runes has a color of its own. Tails, wings and heads with horns are different: see their guide.
+
+## Robes and long coats
+`make_thing("a long red coat, open in front, with gold trim")`, `"a ragged black robe with wide sleeves and silver runes"`, `"robe-like half plate, dark blue cloth"`. From the belt down it is one cloth that goes along
+with the legs in walking, running and fighting, on all bodies. The upper part is made of the pieces above, so shoulders, signs and trims go with it.
+| | |
+|---|---|
+| Cut | robe, gown or wide robe, long coat open in front, coat tails, knee-length |
+| Hem and sleeves | ragged, pointed; wide sleeves |
+
+- **Colors:** of cloth Cloth 1, of leather Leather 1, over metal armor always Cloth 1. Border and lining Cloth 2, the fine lines in it Metal 2. Trousers under a cloth coat are Leather 1 unless you name them.
+- "a blue robe" alone is one of the game's. No tabard fits over a robe. **Later:** `make_thing("no coat", name="...")`.
+- In a wide stride a shin may show beside the cloth, as with the game's robes.
+
+## A cloak of its own cut
+`make_thing("a ragged black cloak with a silver skull on the back and a fur collar")`. It hangs on the bones of the game's cloaks, so it swings in walking, running and fighting, on all bodies.
+| | |
+|---|---|
+| Cut | long, short, knee-length, wide, split in two, a half cape over the left or right shoulder |
+| Hem | straight, ragged, pointed, round, tapered |
+| More | fur collar, high collar, mantle of feathers, hood laid back, border, runes, clasps, lining, any sign "on the back" |
+
+- **Colors:** the cloth is Cloth 1, lining, collar and border Cloth 2, feathers and painted signs Leather 1, fur Leather 2, clasps Metal 1, chain, runes and metal signs Metal 2.
+- "a red cloak with gold trim" or "a red hooded cloak" is one of the game's in other colors, which is quicker. "An own green cloak" makes a new one.
+- **The toolset draws no cloaks on people,** the game does, and so does `preview`, in motion, too. A cloak hides wings. A tail stays, under the cloth.
+- **Later:** `make_thing("no fur, a red lining", name="Ragged Black Cloak")`. On somebody: `make_person("a knight in plate, with a ragged red cloak with a gold dragon on the back")`.
+
+## A set
+`make_thing("the Frostguard set: heavy ice blue plate with runes, for a paladin")` makes suit, helmet, boots, gauntlets, belt and ring, and weapon, shield and cloak that fit the trade. All have an icon and
+"Frostguard" in their names. They share colors and ornaments.
+- **To wear it:** `make_person("a knight in the full Frostguard set")`. "with a flaming axe" behind it replaces only the weapon. Or `wears=[...]` with their codes.
+- **One piece later:** `make_thing("a red plume", name="Frostguard Helmet")`. The others stay.
+- **All together:** `name="Frostguard"` changes suit, helmet and the small pieces. Weapon, shield and cloak are changed by their own names.
+- Boots, gauntlets, belt and ring are only seen as icons in this game, and it has no color fields for them: their picture is painted in the colors of the set.
+
+## On somebody
+`make_person("a dwarf in spiked black plate with a red skull on the chest and a longsword")`, or for somebody who is there `wears=["armor: spiked black plate"]`. Making it needs a few seconds.
+For a shape that no word above has: `make_armor` with a model of your own, see guide models.
+
+<br>
+
+<div align="center">
+
+⬅️ [Loot](Guide-loot)  ·  🏠 [Home](Home)  ·  [Hair, beards and faces](Guide-faces) ➡️
+
+</div>

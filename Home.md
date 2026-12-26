@@ -131,42 +131,77 @@ It works in the background with its own cursor, so your mouse and keyboard stay 
 | | Guide | What is in it |
 |:---:|---|---|
 | | **The world** | |
-| 🌲 | [Areas](Guide-areas) | New areas, doors, triggers, waypoints and sounds |
+| 🌲 | [Areas](Guide-areas) | New and larger areas, doors, triggers and waypoints |
+| 🎨 | [One world, one look](Guide-world) | What you say about your world is kept for all that comes |
 | ⛰️ | [Terrain](Guide-terrain) | Hills, water, roads, caves and buildings |
+| 🦇 | [Caves, castles, houses](Guide-caves) | Rooms and mood from words, and what lies behind a door |
 | 🚪 | [Transitions](Guide-transitions) | Ways between areas, linked in both directions |
-| 🧱 | [New and changed tilesets](Guide-tilesets) | From nothing, based on an existing one, or changed |
 | 🗃️ | [Haks and 2da tables](Guide-haks) | Look into them, change rows, make your own |
 | 🛠️ | [New models](Guide-models) | Placeables, items, armor and monsters modeled in Blender |
 | 📦 | [Custom content](Guide-custom-content) | CEP, haks, and files to share |
+| ⚖️ | [Areas for a level](Guide-levels) | Fights, chests and traps that fit who plays |
+| 📖 | [The story of a module](Guide-memory) | What was wished, made and decided, for the next talk |
+| 🪑 | [Rooms and furniture](Guide-rooms) | Thrones, set tables, beds and bars, each where it makes sense |
+| 🗿 | [Sculpting](Guide-sculpting) | Models made in Blender by plain steps, for what no ready shape is there |
+| 🔊 | [Sounds](Guide-sounds) | Found by words, chosen by listening, placed with a sentence |
+| 🪄 | [Things from a sentence](Guide-things) | Say what it looks like, and it stands in your area |
+| 🧱 | [New and changed tilesets](Guide-tilesets) | From nothing, based on an existing one, or changed |
 | | **Who lives there** | |
 | 🪑 | [Placing objects](Guide-objects) | People, furniture, doors, sounds and stores |
 | 🧙 | [Creatures](Guide-creatures) | Classes, skills, spells and equipment |
 | 🐺 | [Monsters](Guide-monsters) | Finding the right creature for a party's level |
 | ⚔️ | [Encounters](Guide-encounters) | Ambushes, balance and experience |
+| 🎭 | [People with something to do](Guide-life) | Kings on thrones, guards at doors, a jester who dances, and doors that lead nowhere |
 | | **Things to find** | |
 | 💎 | [Items and shops](Guide-items) | Magic items, armor and merchants |
 | 🗝️ | [Loot](Guide-loot) | Chests, locks and random treasure |
+| 🛡️ | [Armor of your own](Guide-armor) | Own shapes, whole sets, in every color of the toolset |
+| 🧔 | [Hair, beards and faces](Guide-faces) | New heads from words: braids, a mohawk, a braided beard, scars, war paint, a crown |
+| 🦎 | [Peoples with a body of their own](Guide-races) | Lizardfolk that players can be: snout, scales, claws and a tail, in all armor of the game |
+| 🐉 | [Tails, wings and horns](Guide-tails) | In the colors of skin and hair, with movements of their own |
+| 🐲 | [New monsters](Guide-new-monsters) | A new body, colors, movements and sounds on the bones of one of the game |
+| 👑 | [Own races, classes and feats](Guide-rules) | Every level planned, compared with the game's own |
+| ✨ | [Spells of your own](Guide-spells) | From a sentence: light, sound, rules, script and scroll |
 | | **Stories and scripts** | |
 | 📜 | [Conversations](Guide-conversations) | Talking, quests and the journal |
 | 🧩 | [Scripts](Guide-scripts) | Writing, compiling and changing scripts |
 | 🔔 | [Events](Guide-events) | When a script runs, and what it can ask for |
 | 🍲 | [Script recipes](Guide-recipes) | Ready-made pieces of NWScript |
 | 📐 | [NWScript](Guide-nwscript) | The language, its limits and compiler errors |
+| 🔎 | [Script help](Guide-script-help) | Every function and our own notes, without the internet |
+| 🌐 | [Where to read more](Guide-web) | Pages about building modules, by topic |
 | | **The whole module** | |
 | 🏰 | [Module setup](Guide-module) | Properties, factions, the journal and testing |
 | 🧭 | [How the agent works](Guide-start) | The first thing it reads before each job |
+| 🩹 | [When the toolset stumbles](Guide-pitfalls) | Faults, what they mean, and the ways around them |
+| 🪟 | [Step by step](Guide-windows) | Working in the toolset's own windows, by names |
+| 🤝 | [A helper of your own](Guide-helper) | Your local model does small jobs for Claude, without credits |
+| 🐧 | [A server with NWNX](Guide-nwnx) | More functions and events for a server on Linux |
+| | **Areas and buildings** | |
+| 🎞️ | [Loading screens](Guide-loading) | While an area loads, players see a picture of that very place |
+| | **People** | |
+| 🖼️ | [Portraits](Guide-portraits) | Everybody has a portrait of their own face |
 
 ## What is new
 
-- [Update 22: Every open helmet has a face](Update-0022)
-- [Update 21: New monsters that move](Update-0021)
-- [Update 20: New armor for every body](Update-0020)
+- [Update 288: Your own swords, towers and monsters can be changed, and keep what they got](Update-0288)
+- [Update 287: Two quick saves are told apart](Update-0287)
+- [Update 286: Minimize the toolset, and the work goes on](Update-0286)
 - 📰 [All patch notes](Patch-notes)
 
 ## For the curious
 
 - 🐧 [Linux](Linux): experimental scripts for Wine
+- 🗺️ [Who does what](Who-does-what): you, Claude, the local agent and its helper, on one page
 - 🔧 [How it works](How-it-works): clicks without a mouse, and reading without guessing
 - 🧰 [Tools](Tools): every tool the agent has, and what it does
+- 🛡️ [Quality](Quality): how old things are kept from breaking when something new comes
+- ⏱️ [Speed](Speed): how often each wish makes the toolset wait, in the usual way and in fast mode
 - ✅ [Status](Status): what is proven, and what is not
 - 🛠️ [Working on it](Working-on-it): for people who change the tool
+- 🕳️ [Pitfalls for builders](Pitfalls-for-builders): what went wrong once, and what keeps it from coming back
+- 📚 [Engine and libraries](Engine-and-libraries): what a library may use, and where it hangs itself up
+
+## More
+
+- [License](LICENSE)

@@ -1,6 +1,6 @@
 <img src="images/header-Using-it.svg" alt="Using it: What to say, and what happens while it works" width="100%">
 
-**On this page:** [While it works](#while-it-works) · [Change your mind while it works](#change-your-mind-while-it-works) · [Fast mode](#fast-mode) · [The orange frame](#the-orange-frame) · [Hills, roads, caves and empty floors](#hills-roads-caves-and-empty-floors) · [Tilesets](#tilesets) · [Haks and 2da tables](#haks-and-2da-tables) · [New models](#new-models) · [Stop](#stop-ctrlaltend) · [Pictures and videos](#pictures-and-videos) · [Your module is safe](#your-module-is-safe) · [Teaching it](#teaching-it)
+**On this page:** [While it works](#while-it-works) · [Change your mind while it works](#change-your-mind-while-it-works) · [Fast mode](#fast-mode) · [Claude and your local model together](#claude-and-your-local-model-together) · [Mobile mode](#mobile-mode) · [The orange frame](#the-orange-frame) · [See it before it is made](#see-it-before-it-is-made) · [Your world stays one world](#your-world-stays-one-world) · [It remembers your module](#it-remembers-your-module) · [Spells, races and classes of your own](#spells-races-and-classes-of-your-own) · [Hills, roads and empty floors](#hills-roads-and-empty-floors) · [An area that got too small](#an-area-that-got-too-small) · [Caves, castles and houses from a sentence](#caves-castles-and-houses-from-a-sentence) · [Rooms with their furniture](#rooms-with-their-furniture) · [Tilesets](#tilesets) · [Buildings in cliffs, castles and walls](#buildings-in-cliffs-castles-and-walls) · [Haks and 2da tables](#haks-and-2da-tables) · [The store](#the-store-how-other-modules-do-it) · [People from a sentence](#people-from-a-sentence) · [Clothes and colors](#clothes-and-colors) · [Things from a sentence](#things-from-a-sentence) · [Areas for a level](#areas-for-a-level) · [Loading screens](#loading-screens) · [Sounds](#sounds) · [New models](#new-models) · [Sharper textures](#sharper-textures) · [See changes in the running game](#see-changes-in-the-running-game) · [Give your module to others](#give-your-module-to-others) · [Your module on a server](#your-module-on-a-server) · [Stop](#stop-ctrlaltend) · [Pictures and videos](#pictures-and-videos) · [Your module is safe](#your-module-is-safe) · [When the toolset stumbles](#when-the-toolset-stumbles) · [When it is stuck](#when-it-is-stuck) · [How much of your computer it uses](#how-much-of-your-computer-it-uses) · [Your own files](#your-own-files) · [Your own scripts](#your-own-scripts) · [Teaching it](#teaching-it)
 
 ---
 
@@ -12,9 +12,15 @@ Close the toolset, then ask Claude for what you want in your own words. Start wi
 4. `Lock a chest with low random treasure near him, DC 20.`
 5. `Give the guard a conversation that greets players differently the second time.`
 
+**No module yet?** Say what you want, without naming one, and you get a new module: `I want a dining hall in a castle, with a king and his servants.` It is complete, with the
+toolset's standard scripts and factions, and it is called after your words. A module that is there is never written over.
+
+**Name only what matters to you.** Which tileset, how large, where players start: what you leave open is chosen to fit your words. "Forest Cave" becomes a cave, and "Village Inn" an inn
+with a taproom, a kitchen and guest rooms.
+
 ## While it works
 - You keep your mouse, keyboard and focus. The agent has its own blue cursor inside the toolset.
-- You can watch, cover the toolset with other windows, or play. Don't minimize it: the agent can't see it then.
+- You can watch, cover the toolset with other windows, minimize it, or play. The work goes on.
 - Don't click in the toolset at the same time. Your click counts there, and gets in its way.
 - The toolset closes when Claude closes, and not before. The agent saves after each finished step, and
   the server saves by itself every two minutes between steps. Both save the agent's copy, never your own module.
@@ -28,25 +34,215 @@ The toolset, and the area or editor you are in, stay open between requests. Ask 
 ## Fast mode
 Say it in your request: "use fast mode", "quickly", "on autopilot". Nothing has to be switched on.
 
-<img src="images/fastmode.gif" alt="One run in fast mode with a clock: a new area, a hill, a pond, woods and a road, seven buildings, a magic sword, a script, a conversation, a captain, and people and lamps, all in 90 seconds" width="100%">
+<img src="images/fastmode.gif" alt="One run in fast mode with a clock: a new area, a hill, a pond, woods and a road, seven buildings, a magic sword, a script, a conversation, a captain, and people and lamps, all in 43 seconds" width="100%">
 
 - It is for that one request. Afterwards the normal pace is back; it also ends by itself after three minutes without a step.
+- Scripts are pasted in one go: 300 lines take 5 seconds with compiling and saving, where typing them took 17. Your own clipboard isn't used.
 - Pauses go down to what the toolset itself needs, and the agent works without pictures unless something looks wrong.
 - What you left open, the agent decides, and tells you at the end.
 - Saving, checks, talking to it in between and Ctrl+Alt+End stay the same. It still asks before anything is deleted or overwritten.
 
 Take the normal pace when you want to watch closely and catch what you don't like.
 
+## Claude and your local model together
+Have you installed [the local agent](Local-agent)? Then Claude can let its model do small jobs, which costs you no credits.
+It is off until you want it: "let the local model help". That holds for this talk. "Always let the local model help" keeps it on.
+
+- **Claude does the bigger part meanwhile.** *"Make a tavern with its innkeeper and what she says. Let the local model fill it with guests."*
+- **Everything a helper makes is only shown,** in the same preview as the rest. Claude looks at it first, and you say yes once, to all of it.
+- **It keeps to its task and its area.** It can't save, delete, open a window or ask you anything.
+- **You see how far it is** under Claude's step. "Status of the helper?" tells it at any time, "stop the helper" ends it.
+- **Ideas:** "ask the local model for five ideas for the smugglers' cave", "what could go wrong in this quest?", "ten names for dwarven smiths". Several roles think one after the other, and you get the best three,
+  or a list of names. What never belongs into [your world](#your-world-stays-one-world) is left out.
+- **Never beside a game:** it needs your graphics card. If you start one, the helper stops at once.
+
+It is a smaller model, so Claude keeps the plan, the main people and the scripts.
+
+## Mobile mode
+Say "I'm away from the PC", "I'm on my phone" or "mobile mode". It lasts until you say "I'm back".
+
+- **After each change that was saved you get a picture** of what is new, with one line of text. In fast mode there is one at the end.
+- **No page opens on your PC** meanwhile. The pictures are taken by a browser without a window.
+- **Questions are short,** so that yes or no is enough, and the work goes on without waiting where it can.
+- **"Show me" gives you a page for the phone.** Turn the thing with a finger, by day and by night, play its movements, or walk through an area. A house begins with a look into the room where the people are; its other rooms and the view from above are one tap away. The last three previews stay there to compare.
+- **Each thing on it has a number.** Press Numbers to see them. Tap one to see what it is, and say in the chat: "make #3 bigger".
+- **Set your own tags there.** Press "Tag something", then tap what you mean: a throne, a left hand, a spot on the floor. The page says what it is, and you can write a few words on it. The flag stays on its thing
+  while you turn it. Remove takes it away. The numbers are the same for your agent, in the next previews, and at your PC when you are back.
+- **How your agent gets them:** with Claude the page keeps them in its own store in your account, and Claude reads them before it goes on. Else press "Copy for the chat" and paste the line.
+- **With Claude** the page is a private artifact in your own account. Claude puts it up and keeps it up to date. It holds pictures, names, and where things stand in them: no model and no texture of the game leaves your PC.
+- **Local agents** send nothing anywhere. They write into their window where the pictures are: in `workspace\phone`.
+
 ## The orange frame
 While the agent is in control, the toolset's windows have an orange frame. It goes away when you press Ctrl+Alt+End and when the agent's
 session ends. It is only a sign: clicks go through it.
 
-## Hills, roads, caves and empty floors
-You can ask for ground in plain words: "raise a hill there", "make the ground even", "lead a road up to it", "dig two rooms with a corridor".
+## See it before it is made
+Whatever is new is shown to you first, without your asking. Your browser opens a page with it. Your module, your haks and the toolset aren't touched.
+
+> Make me a dining hall with the king and his loyal servants.
+
+The hall appears on the page after a few seconds, then the king, his clothes, his servants and what they say. **All of a wish is one preview, and one question at the end:** shall I make it like that?
+Say yes, or what should be different. Then only that changes, and you are asked again. "Forget it" drops all of it.
+
+<img src="images/preview.jpg" alt="The preview page with a tiefling and with a planned village" width="100%">
+
+- **What it can show:** somebody or something from a sentence, a model from Blender, new clothes or colors for somebody who is there, a changed tileset, a whole area with its
+  ground, roads, buildings and people. And everything that the game or your module has already: "show me the troll and the ogre side by side".
+- **What is made at once:** up to three things that the game has ("a barrel next to the well"), settings of what is there, and repairs of what you said yes to. In fast mode everything is.
+- **It looks as in the game:** its textures, shiny metal, glow, fire, the light of the area, and all movements. Only what a script does is missing.
+- **Change it:** write what should be different on the page or in the chat. The new version appears in the same page, and the older ones stay in the corner to compare.
+- **Make it:** press the button or say so. Nothing is made before that. The agent then makes what you saw, in its copy of your module (`NAME_agent.mod`), and the page says in which file it is.
+  If the toolset refuses a step, the agent does that one another way or leaves it out, and tells you.
+  Your own module changes only after you tested the copy and agreed to that as well.
+- **Tag it:** point at what you mean, see below.
+- **Watch:** leave the page open, and it shows what the agent builds, see below.
+- **An area** is planned by the rules of its tileset. What is not possible is left out, and the agent says why. When it is built, the toolset deals the trees and stones
+  on empty ground anew; ground, roads, buildings and everything placed are as you saw them.
+- **Everything at hand:** the button at the top left opens a list of all that your module has, see below.
+- **Keys:** / opens that list, the arrows go on in it, 1 to 4 for the light, G tags, F follows, T turns it, P puts a person beside it, W shows its shape, B compares with how it was, R goes back, space pauses.
+
+The page doesn't open while a game or a film fills the screen: the agent then tells you its address. Say "don't open the browser" to always have only the address, or "no preview page"
+to have no page and no question at all: then everything is made at once. That is kept in `settings.txt`, beside `setup.cmd`, where you can change it, too. In fast mode the agent doesn't wait for your yes either.
+
+### Tags: "make my 2nd tag darker"
+Press **Tag** and click a wall, a chair, a monster's arm or a spot on the ground. A flag with a number stays there, and you can write a few words on it.
+
+<img src="images/tags.jpg" alt="A hall on the preview page with four numbered flags: on the floor, on a bench, on a banner and on a wall" width="100%">
+
+Then say what you want, in the chat or on the page:
+
+| You say | What happens |
+|---|---|
+| "Put a statue at my 3rd tag" | It stands exactly there. On a tabletop it stands on the table |
+| "A guard next to tag 1, looking at tag 2" | The guard stands beside what you tagged, and looks there |
+| "Make tag 2 darker" | The agent knows that you mean the left horn of the troll |
+| "Do what my tags say" | It reads what you wrote on each flag |
+
+For each flag the agent gets what it stands on, in which room, where that is in meters, and a picture. The flags stay when you look at the next version, and move with what they are on.
+
+### What you asked for, ticked off
+
+If the agent tells the program your words, the preview has a list of all that you asked for: a tick for what was found in the files, and for the rest what is missing or not as you said. "31 of 33, 93 %" stands
+beside it. What nobody can check counts as not there, and "scary" is for your own eyes. **Leave out** crosses something out that you don't want any more. On the phone the list is the same; there your agent hears
+it with your next message, and until then you can take it back.
+
+### Everything in your module, one click away
+**Everything** at the top left, or the key **/**, opens a list of all that the open module has: areas, people and creatures, items and things, conversations, quests, scripts, shops,
+encounters, your own spells, races, classes, feats, tables and sounds, and the previews that wait for your yes. Click one and the page shows it. That asks no agent and costs nothing, and it works while the agent builds something else.
+
+- **The newest stands first.** Below it comes what is placed somewhere, then what lies only in the palette. Each says where it stands or who wears it, and "Not made yet" marks what was only shown so far.
+  A preview that was shown anew, or made since, stands under "Earlier previews".
+- **Search** finds names, places and file names, in all tabs at once; press a tab to see only its own. The arrows go to the next one, also when you look at the picture.
+- **What is read has a page of text.** A conversation is a tree with who speaks, what a line asks for and what it does. A script shows where it hangs, a quest who writes each entry, a shop its
+  wares and prices, an encounter who comes. The small words with a gold border lead there. Nothing can be changed on the page: say to your agent what should be different.
+- **You stay where you are.** If something is built meanwhile, one line says "New in Harbor: 3 people", with a button to look. After a reload, or the next day, the list is there again.
+- **Small pictures** come one after the other while nothing else is in work, and never while a game runs or a film fills the screen. A game that isn't noticed can be named in `limits.ini`.
+- **On the phone** the page has the same list with its small pictures. Conversations, quests, scripts, shops and encounters are read there with one tap: "Go on" opens what comes after an answer. For all else a tap
+  shows a larger picture and tells you what to say in the chat, for the page has no way back to your PC. Or press "Ask to see it" on as many as you like: your agent reads that with your next message, or you copy it for the chat. That is only a
+  wish to look, never a yes to make something. Up to twelve sounds can be heard there, six
+  seconds of each: those that were made here, that are yours, or that are free. Those of the game stay at your PC. At its top stands how old it is, and the bar at the bottom jumps to the preview, to what was built and to the list.
+
+It shows the module as it was saved last, not what is still open in the toolset.
+
+### Watch it being built
+Leave the page open while the agent works. Whenever something was saved, it shows the area as it is now, without a reload. The badge says "Live from `hall_agent.mod`".
+
+<img src="images/live.gif" alt="The preview page: a nobleman and two guards appear in a king's dining hall, each in a light, and the camera turns towards them" width="100%">
+
+- **What is new stands in a light** for a few seconds, and one line names it: "New: King Aldric, 2 × House Guard". So you see at once what moved, changed or is gone, too.
+- **The camera goes along.** It looks for a side from which no wall is in the way. As soon as you turn the view yourself, it stays where you leave it, and a button "Show me" takes you to
+  whatever is new. **Follow** or F switches it on again.
+- **A preview that waits for your yes stays.** The page then only says that the agent goes on building, with a button to look.
+- **A preview of a change** in an area that is there marks what it would add in the same way.
+
+Want to watch from the beginning? Say "show me the village while you build". The page never opens by itself only because something was built.
+
+## Your world stays one world
+Say once what counts for all of it, in your own words:
+
+> It's a cold northern kingdom. Guards wear black and silver. Villagers are halflings. Dark oak, black iron and deep red banners. Always dusk and fog, warm candle light inside. No elves.
+
+The agent keeps that as the **palette** of this module. From then on:
+
+- **What you leave open comes from there.** "A village" gets snow, "a guard" his black and silver, "a chest" dark oak with black iron, a tavern its warm light. The answer says what was taken from it.
+- **What you say yourself always counts more.** "A guard in red" is red.
+- **What never belongs there is noticed.** An elf in a wish makes the agent ask, or think again.
+- **A place can have its own rules:** "in the harbor, guards wear blue".
+- **It is still there next week**, for Claude and for the local agent, and it belongs to this one module only.
+
+A new sentence about the same thing takes the place of the old one: "guards wear gold now". "Forget the guards" takes it away, "what do you know about my world?" shows all of it.
+It is a plain text file that you may change by hand: `workspace\worlds\NAME.txt`.
+What is built already stays as it is.
+
+## It remembers your module
+Come back next week and say "go on with the harbor". The agent knows what you wished, what was made for it, and what you decided, also when you had Claude the last time and the local agent now.
+
+- **"Where were we?"** tells the newest, and what is still open: people who say nothing, doors that lead nowhere yet.
+- **"What did we do about the cellar?"** finds it, however long ago.
+- **"The cellar comes later"**, "no, never at night": what you decide is kept in your words, until you say "forget the cellar".
+
+You need not ask for any of it: what is made writes itself down. What was only shown doesn't.
+It is a text file for each module, `workspace\projects\NAME.md`. It never leaves your computer, and you may read, change or delete it. Your own notes in it stay, and the agent finds them, too.
+
+## Spells, races and classes of your own
+Say it in a sentence, and look at it before it is made:
+
+- **A spell:** "a ball of blue fire, wizard 3, 5d6 cold damage in a small circle, reflex half, leaves frost on the ground", "like Fireball, but purple and with thunder". It gets its light, sound, icon, text, script and scroll.
+- **A race:** "a race of frost dwarves, +2 constitution, -2 charisma, resistant to cold, bluish skin". It has the bodies of the race it is like.
+- **A class:** "a storm knight: a class like a fighter with lightning powers, d10, only lawful". You see all levels, and whether it is stronger than the game's own.
+- **A feat:** "Fire Breath: a feat, once per day a cone of fire, 4d6 fire damage".
+- **Somebody who has it:** "a frost dwarf storm knight, level 8, who knows Ice Burst".
+
+Your players need the hak and the .tlk with the texts; a release packs both. Try new rules in the game before they do.
+
+## Hills, roads and empty floors
+You can ask for ground in plain words: "raise a hill there", "make the ground even", "lead a road up to it", "a pond by the mill".
 The agent first works out whether the tileset has tiles for it, and says so if not.
 
 The toolset strews rocks, bushes and rubble over new ground, and they can't be deleted. Ask for "an empty floor", and the agent swaps each tile for
 its plainest look. By hand: without a brush, Shift+right-click a tile until it is bare. Or click the same terrain on the same spot again and again.
+
+## An area that got too small
+You worked on an area for days, and now it needs more room? Say so: `Make Millbrook larger, 4 more tiles in the west and 2 in the north`, or `Millbrook needs room for a harbor in the east`.
+
+<img src="images/larger.jpg" alt="The same village and streams twice. Before: 12 x 12 tiles. After: 18 x 18 tiles, where an orange line marks the old ground, and roads, streams, a lake, cliffs and woods lead on from it to the new border" width="100%">
+
+- **Everything stays as it was:** each tile with its lights, creatures, things, doors, triggers with their outlines, encounters, shops, sounds and waypoints, name, music, weather, scripts and links.
+- **The new ground fits:** hills run out, roads and streams lead on to the new border, a lake or a wood ends after a bit.
+- **It moves along:** new ground in the west or south moves the old one. The agent says by how much, and names each script with a fixed position, for those don't move by themselves.
+- **Smaller works, too.** What would lie outside is named first, and only goes if you say so.
+- **32 x 32 tiles** is the most that the toolset allows. For more, a second area with a way between them is the answer.
+
+**Where players begin:** `Players start in Millbrook at the well, looking south.`
+
+## Caves, castles and houses from a sentence
+Say what it is and what it should feel like: "a crypt with five tombs, one large, evil and dark, with green fog". Or name a door that is there: "what is behind the
+mill's door?", "the level below the mine". The agent plans rooms, passages, doors, stairs, light, fog, music and sounds, builds it, and links the doors.
+
+<img src="images/caves.jpg" alt="Six insides as a player sees them: an old mine with a lake, a crypt in red light, a tavern, a bridge over a chasm in the Underdark, a slope up to a ledge there, and the hall of a castle" width="100%">
+
+- **Rooms:** "six chambers, one large, two tiny ones", "a kitchen, a library, three guest rooms, a jail", "in a row", "a maze", "stairs down in the north".
+- **In them:** "a lake with a bridge", "a chasm", "lava", "tracks for mine carts", in the Underdark "two ledges".
+- **Mood:** "torchlight", "pitch black", "cozy", "purple mist", "glowing mushrooms", "haunted", "wind", "silent", or "like" and the name of an area that you know.
+- **Another one:** ask for "plan 2" or "another plan". The same words give the same plan again.
+- **See it first:** ask to see it before it is made, also as a player: "show me the cave from its entrance". The same works for areas you have.
+- **Light in one room:** "a red glow in room 3". The agent tells you the number of each room.
+- **Which room, in your words:** "two ogres in the last chamber", "a prisoner in each cell", "an oak chest against the wall of the second room", "a guard who patrols from the first hall to the last".
+  "Four guards in the kitchen and the last chamber" are two in each, and "patrols the whole keep" leads through all rooms. The first is the one that you reach first on foot. "The largest", "the northern one", "the kitchen" and "room 3" work, too. The answer says which one it was.
+
+What it doesn't understand it says, and also if there is no space for a room. If it can't lead a way to every room, it doesn't build that plan.
+
+## Rooms with their furniture
+Every new inside comes furnished. The name of the place is enough: "make a castle dining hall", "a village school", "the inside of a bakery". A plain floor you get with the word "empty".
+
+<img src="images/rooms.jpg" alt="Six furnished rooms as a player sees them: a royal dining hall with set tables and two thrones, a tavern with a bar and round tables, an evil temple with a purple carpet up to the altar, a treasure vault full of chests, a classroom with benches before the desk, and a goblin camp around a fire in a cave" width="100%">
+
+- **More for a room you have:** "a gong in the corner", "two statues beside the throne", "four stools at the bar", "a rug before the fire", "candles on the tables".
+- **Another room out of it:** "make the storage room a poor bedroom". Plain furniture goes. What has a script, a conversation or something in it stays.
+- **A style:** royal, rich, plain, poor, holy, dark, dwarven, elven, drow or goblin. Without one, a room keeps the style it has.
+- **Leave something out:** "no rugs", "without statues".
+- **A throne** takes the place of the chair at the head of the table. "Another throne" stands beside it.
+- **See it first:** "show me the hall with two more statues". You see it as somebody who comes in.
 
 ## Tilesets
 Ask which tilesets there are, what one can do, or to see its buildings. The agent reads all of it from the game's files and your haks, in seconds.
@@ -64,39 +260,238 @@ There are three ways to something new:
 Buildings you made with the tile maker take on the roofs, walls and wood of the tileset they join. Say so if one should keep its own look.
 Changes go into a hak of your own, and the agent adds it to the module. Your areas stay as they are. Whoever plays the module needs that hak.
 
+## Buildings in cliffs, castles and walls
+Ask for "a lodge in the cliff side", "a cave with a wooden gate", "a guard house in the castle wall", "a gatehouse in the city wall" or "a boathouse at the shore".
+The agent measures the place in the tileset, models the building around it, cuts the rock away where it is open, and checks that people reach the door.
+What it makes is a new building of that tileset. You find it in the palette, and it fits wherever the tileset has the same kind of place.
+Ask for the picture from above: green is where people can walk.
+
 ## Haks and 2da tables
-Ask what is in a hak, why two haks don't work together, or what a row of a table says. The agent can change rows and add new ones: it starts from the
-table your module uses now, and puts the result into a hak of your own. It never changes a hak that someone else made.
+Ask what is in a hak, what is broken in it, why two haks don't work together, or what a table, a column or a row means. The agent can change rows and add new
+ones: it starts from the table your module uses now, and puts the result into a hak of your own. It can also join the tables of several haks, so that the
+rows of all of them count. It never changes a hak that someone else made.
+
+## The store: how other modules do it
+"Put Chapter1 into the store. How does it open a door with a lever?" The agent reads other modules, haks, .erf exports, tables and texts without opening them, finds things by words, and
+follows them: the door, its script, the variable, and where else that is set. It keeps an index in `workspace/store`, not the files, and only reads them. "Clear the store" empties it at any time.
+
+"Take the Old Mill from Chapter1 over into my module, and put two guards at its door." It brings the area with its people, scripts, conversations and things. You see it first, and read whose module
+it is, what would come, and what stays behind, such as a door into another area. It comes after your yes. Names that your module has already get new ones, and everything that speaks of them follows.
+Factions become those of your module, and the agent says what your haks lack. Take the same area again, and you hear that it is there already, and are asked whether you want a second one. The other
+module is only read.
+**What others made is theirs:** for the work of somebody else you are asked once, also in fast mode and without previews, and you ask its maker before you publish a module with it. Each part keeps a
+note of where it came from, and `make_release` lists them. Your own modules and what you put into the store yourself need no yes.
+"Put my tavern into the store" keeps an area of yours at hand for the next module. "Export the Old Mill as mill.erf" makes a file of it for others.
+
+## People from a sentence
+Say who it is, and where: "a red skinned tiefling blackguard in black armor with a purplish red glowing axe, next to the well".
+
+<img src="images/persons.jpg" alt="Six people in the toolset, each above the one sentence that made them: a red skinned tiefling blackguard with a purplish red glowing axe, an old innkeeper in a brown dress, a dwarf guard with a red beard, a drow wizard whose staff has a glowing blue crystal, a green half-orc with a flaming greataxe, and a goblin with a red glowing dagger" width="100%">
+
+- **Who:** the races of the game, and drow, wood elves, duergar, tieflings, aasimar, genasi, half-dragons, vampires and more. Man, woman or child, old or young, stout.
+- **What they do:** a trade such as guard, smith, innkeeper, priest, pirate, witch or king, or a class with its level. It brings clothes, weapons, skills and spells.
+- **How they look:** skin, hair, beard, horns, scars, an eyepatch, a hood.
+- **Tails, wings and horns in their own colors:** "a red skinned tiefling with a long forked tail with a black tip and ram horns". Later: "give the guard a spiked tail". Ten tails, six kinds of wings, six kinds of horns.
+- **What you leave out,** the agent chooses to fit, also portrait and voice. It tells you what it chose, and which of your words it could not use.
+- **A portrait of their own face:** "an old smith with a portrait of his own", or later "paint portraits of everybody in the Royal Hall". They show hair, clothes, armor and crown as they really are, and you see them before you say yes.
+  "Closer", "without helmet" and "on dark red" work, too, or a picture of your own.
+- **Monsters, too:** "an orc shaman with a purple glowing staff", "three wolves around the campfire".
+- **Several:** "two dwarf guards with red beards next to him", or a list with one of them in each line. All at once is much quicker than one by one.
+- **A crowd has many faces:** "four servants" are four different people. What you said about them is the same on each: red beards are red on every guard.
+- **Change somebody:** "give Old Marta long red hair and a blue dress". Everybody who was placed from her changes, too. Only those you changed by hand stay as they are.
+
+### Where things and people stand
+"At 40, 30", "next to the well", "facing the gate", "a table and four chairs around it". Nobody is put onto something else: they get the nearest free spot.
+Small things stand where they belong: "a golden goblet next to the king" is on the table before him, and "a candle on the altar" on the altar. Several stand side by side.
+What stands there already can be moved, turned and sized: "turn the bench to the well", "make the statue twice as large", "lift the candle onto the table".
+Things can also lean or lie: "a toppled statue", "two barrels on their side", "crooked gravestones".
+
+## Clothes and colors
+Say who it is, which colors, and what it wears: "a half-orc barbarian of level 4, green skin, black hair, dark red studded leather, a greataxe". The agent sets
+all of it in the toolset's own window, and compares it with the saved file. It works the same for someone who already stands in an area.
+
+<img src="images/people.jpg" alt="Five people in the toolset, each with the words that made them: a red skinned Blackguard in black armor with gold trim, a ranger in green leather, a Paladin in blue full plate with silver trim, a drow wizard in a purple robe, a half-orc barbarian in dark red leather" width="100%">
+
+- **Clothes:** any item of the palette, with a color before it or after "with": "black full plate with gold trim". Colored ones become items of your module.
+- **Six dyes:** armor, helmets and cloaks have two leathers, two cloths and two metals. One color is enough for all of it. "Trim" is the second of each.
+- **Armor of an own shape:** "spiked black plate with a red skull on the chest", "only new shoulders: layered bronze, a lion's head on the left". You can dye it in the toolset like the game's own.
+- **A whole set:** "the Frostguard set: heavy ice blue plate with runes, for a paladin" makes suit, helmet, weapon, shield, cloak, boots, gauntlets, belt and ring. Then: "a knight in the full Frostguard set".
+- **Only a change:** "dye the captain's armor dark red", "the Watch Cloak in dark green", "no helmet", "a torch in the left hand". Cut and magic stay.
+- **Classes:** "Wizard 5" or "Fighter 6, Blackguard 4". The levels bring hit points, feats, skills and spells. For a prestige class the agent adds what it asks for.
+- **Weapons** in a color that the game has are chosen there: steel, gold, copper. For any other look see [Weapons and shields](#weapons-and-shields).
+- **Cloaks:** "a red hooded cloak", "a black cloak with a dragon on it". The palette of the game has only magic ones, so yours becomes an item without magic.
+  The toolset never draws cloaks on people. The game does.
+- **Good to know:** colors and clothes only show on people. A goblin or a wolf is one whole model: for another color the agent makes a repainted copy.
+
+### Weapons and shields
+Say how it looks, and give it to somebody or put it into an area: "a black battleaxe with gold trim and a purplish red glow". It takes no Blender.
+The shape is one of the game's. Picture, glow, icon and blueprint are made from your words, and the pictures go into your own hak.
+
+<img src="images/weapons.jpg" alt="Eight weapons and shields with their inventory icons, each above the sentence that made it, and below them a man in the toolset who holds six of them: glowing, with runes, with lightning, in flames, with stars" width="100%">
+
+- **Made of:** any material or color: "black steel", "gold", "bone", "blue ice", "rusty", "oak".
+- **Parts:** "with a red blade", "with gold trim", "with a black leather grip", "with a ruby in the pommel".
+- **Runes:** "with silver runes", "with glowing blue runes".
+- **Light:** a glow in any color, flames, lightning, frost, sparks or stars. These take a color, too: "green flames". A glowing gem or glowing runes shine alone.
+- **Shape:** "jagged", "ornate", "single-bladed", "huge", "slim" choose among the shapes of the game.
+- **Later:** "make Doomcleaver glow green", "red instead of black", "no glow". That works for each weapon of your module, and it keeps its effects.
+  Whoever carries, sells or keeps one has the new one at once. A name you gave stays. One that came by itself follows the look.
+- **Good to know:** the game shows a glow around weapons, but not around shields: there the shield itself shines.
+
+### The color charts
+Say a color in words, or its number from here: "skin 102", "metal 1 number 58". A hak can bring other colors: the agent then reads those.
+
+**Skin**
+
+<img src="images/colors_skin.png" alt="The game's 176 skin colors with their numbers" width="100%">
+
+**Hair**
+
+<img src="images/colors_hair.png" alt="The game's 176 hair colors with their numbers" width="100%">
+
+**Cloth, leather and tattoos**
+
+<img src="images/colors_cloth.png" alt="The game's 176 colors for cloth, leather and tattoos with their numbers" width="100%">
+
+**Metal 1**
+
+<img src="images/colors_metal1.png" alt="The game's 176 colors for the first metal with their numbers" width="100%">
+
+**Metal 2**
+
+<img src="images/colors_metal2.png" alt="The game's 176 colors for the second metal with their numbers" width="100%">
+
+## Things from a sentence
+Describe a thing and say where it goes: "a mossy oak chest with iron bands, next to the well". The agent makes it without Blender, puts it into a hak of your
+own, `my_things`, and into the palette under Custom.
+Say the shape, what it is made of, a pattern, a color, the size, or what is written on it: "a gravestone that says 'Here lies Bob'", "a torch with blue flames",
+"a red and white striped tent, 4 m wide". Chests open, levers move, and fire gives light by itself.
+Say "make it taller" or "with gold instead" to change it. Every place where it stands shows the new one.
+Name several things at once: that is much quicker, since the module opens again only once. "Four chairs around the table" and "a dozen barrels" work, too.
+The agent answers with a picture and names the words it could not use. Whoever plays the module needs that hak.
+
+## Areas for a level
+Ask "how hard is the old mine?", and the agent measures it: the fights, what lies in the chests, the traps and the locks, by the game's own tables and scripts.
+- **A level:** "make this fit for a level 10 party of four", or "for one player of level 3". Without a level it takes the one that the monsters there are for.
+- **Loot:** "better loot, for level 5, the chest at the back is the best one, fill it again after 20 minutes". Chests draw from three lists of the game's own things, none too dear for the level. You find
+  them in the toolset: right click on the area, Properties, Variables.
+- **Traps:** "three traps in the corridor and one on the chest, no gas". They lie where people have to pass, and a party of that level survives them.
+- **In one go:** "a cave with three chests and traps for level 5" is one preview and one yes.
+- **What you made yourself** is named before you say yes, with what would become of it. "Leave the altar as it is" or "don't touch the traps" spares it. Who stands somewhere is never changed.
+
+The numbers say what is likely. Whether it is fun, you see when you play it.
+
+## Loading screens
+While an area loads, players see a picture. "Give the Royal Hall a loading screen of its own" paints one from the area itself, in the game's own frame, and shows it to you first:
+
+- **What it shows:** "of the throne", "by night", "at dusk", "without people", "closer". Enemies are left out unless you want them: they shall be a surprise.
+- **How it looks:** "like an old painting", "sepia", "black and white", "darker", "with its name".
+- **Or your own picture,** or one of the game's: "use Castle03". "The game's own again" takes it back.
+- **At once with the area:** "a hall with a throne, with a loading screen of its own by night".
+
+Players need your hak for it, about three quarters of a megabyte for each area.
+
+## Sounds
+Say what one should hear, and where: "crows now and then by day, everywhere in Millbrook", "a waterfall beside the mill, heard 30 m far", "whispers around the tomb at night, quietly".
+
+<img src="images/sounds.jpg" alt="A list of sounds to listen to, and a wolf with buttons that play its sounds" width="100%">
+
+- **Want to choose?** Say "let me listen to some creaking doors". Your browser plays them. "Take it" gives one to the agent. Has a sound several parts or variants, listen to each and take
+  the best.
+- **None is right?** Say "look online". The agent finds free sounds: those in the public domain first, then those whose author only wants to be named.
+- **You are asked before it goes online.** You see the words it wants to look for. Answer "Only now" for this one search, "Always", or "No". Nothing else goes out, neither your name nor anything
+  about your module.
+- **Ten searches a day** are free without an account. The same words again don't count. Want more? Get your own free key at [freesound.org](https://freesound.org/apiv2/apply) and write it into
+  `settings.txt`: `freesound key: ...`
+- **What you prefer** is kept in `settings.txt`, beside `setup.cmd`. Tell the agent, or change it there:
+
+  | `sounds:` | What it does |
+  |---|---|
+  | `game` | The game's own first, then those made here. Online only if you ask for it |
+  | `made` | Those made here first |
+  | `online` | Free ones from the internet first |
+  | `offline` | Never from the internet |
+
+- **How it goes:** on and on, now and then, every 20 to 40 seconds, once for a script. By day, at night, at dawn, from 20 to 5 o'clock. Loud, quiet, near or far.
+- **Say it again to change it:** "the crows quieter", "the bell only at night". What is placed already changes, too.
+- **Creatures and things:** "the wolf king growls when he attacks", "the chest should creak when it opens". The preview of a creature has buttons that play its sounds.
+- **Your own files:** put a `.wav` or `.mp3` into the `workspace` folder and name it.
+
+Sounds that the game doesn't have go into your hak, `my_things`. Players need it. With it goes the list `credits.txt`: who made each sound from the internet, and its license. If you publish your
+module, name those authors, for example in its description: some of them ask only for that.
 
 ## New models
 Say what you want, such as "a well with a roof and a lantern", or give the agent a `.glb` file. It makes a placeable of it in a hak of your own: you
 find it in the palette under Custom. Say whether people can use it, whether it holds items, and how tall it is. Whoever plays the module needs that hak.
 Weapons, shields, helmets, armor, monsters and other things work the same way. They come with an inventory icon, and look right in the hand and on the ground.
-Only use models that are yours or that you may use.
+Say what should move: "the lid opens", "the wheel turns all the time", "it looks around while it waits". Monsters and placeables can also have [their own sounds](#sounds).
+Only use models, pictures and sounds that are yours or that you may use.
+
+Every model is repaired on the way: holes, faces turned inside out, surfaces that flicker, missing or smeared textures. Your file stays as it is. The answer
+lists what was wrong, and under LOOK what only you can decide. To repair a file for yourself, say "repair this model" and name it: you get a new `.glb`
+for Blender, with the same objects and movements. If something was meant that way, say "leave the model as it is".
+
+Ask for a texture by what it shows: "dark oak planks", "mossy stone", "what roofs does the city tileset have?" You get a sheet with numbers to choose from.
+
+## Sharper textures
+Say what should look sharper: a tileset, a monster, a face, a weapon, all chainmail, something you made, or many at once: "all faces", "all armor",
+"all weapons", "all monsters", "all placeables", "all tilesets". The agent tells you how long it takes and how large the hak gets. The agent makes the pictures larger on your graphics card
+and puts them into a hak of your own. Colors, seams and dyes stay. Run `upscaler\setup.cmd` (on Linux `upscaler/setup.sh`) once before, or let the agent do it. More: [upscaler](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/upscaler).
+
+## See changes in the running game
+You have the game open, and the agent works on your hak. Normally you would close the game, or at least the module, to see a change. Instead say:
+
+- `Show it in my game.` The files of your haks also go into the folder `development` of your Neverwinter Nights folder. The game looks there by itself while it runs.
+- An area shows them when you enter it again. Tables (.2da) count when you load the module again. Areas, blueprints and scripts are in the module itself, so save it and load it again.
+- `I'm done.` or `Take it away again.` Do say it: what lies there counts in every module, on every server, and in the toolset. Only what the agent put there goes away.
+- `Always show changes in my game.` Then every change goes there at once. It is the line `development: on` in `settings.txt`.
+
+**In your whole game:** `I want this sword in every module.` The hak then goes into the folder `patch` and into `userpatch.ini`, from the next start of the game. Only looks and sounds can do that. A list
+that you have there already stays as it is, with one line more.
+
+## Give your module to others
+Say `Pack it for my players.` You get a folder and a .zip in `workspace\releases`:
+
+<picture>
+  <source media="(max-width: 600px)" srcset="images/flow_pack_tall.svg">
+  <img src="images/flow_pack.svg" alt="The MCP looks at what your module needs. Its haks, .tlk, music, movies and portraits are sorted into folders, with a READ ME.txt, and packed into Millbrook 1.0.zip. What every player has with the game stays out. You are told what can't be found anywhere" width="100%">
+</picture>
+
+- **Players copy its folders** into their Neverwinter Nights folder and start the module. That is what the text says, too. You can add your own words: `Write that it is for levels 3 to 6.`
+- **Haks of others,** such as the CEP: say `Leave the CEP out.` The text then tells players to get it from its makers. The agent asks you about haks that it didn't make.
+- **Private words** in scripts and texts, such as the folders of your computer or a mail address, are named, so that you can take them out.
+- **Versions** count up by themselves: 1.0, 1.1, 1.2. Or say which one it is.
+- **Where something came from:** in the comment of each thing that was made here stands which update of this tool made it, such as `Aurora toolset MCP, update 74 | weapons 1.0 | 2026-12-25`.
+  Players don't see it. If something is wrong with it, that line helps to find out why. You don't want it? Say so, or write `version line: off` into `settings.txt`.
+- Let somebody try the .zip who has none of your files. That is the best check there is.
+
+## Your module on a server
+A server of the game runs on Linux, and [NWNX:EE](https://github.com/nwnxee/unified) gives it more script functions and events. Say what you want:
+
+- `Prepare a server for my module, 20 players, called Old Harbor, no fights between players.` You get a folder in `workspace\servers` with the module, its haks and .tlk, the settings, and a script that starts it.
+  On Windows you copy it to your server, with the three commands that you are told. On Linux the agent can start it here, after your yes.
+- `Can a script rename players?` or `Run my script when somebody drops an item.` It looks up which part of NWNX does it, writes the script, and brings the files it needs into your module.
+- `Check my scripts.` It names those that would stop in the game alone or in the toolset, where there is no NWNX, and puts the question in front.
+- `What went wrong?` Copy the server's `logs/nwnx.txt` into `workspace`: you hear in plain words which part or script failed, and what helps.
+
+Only the parts of NWNX that your scripts use are switched on. For all of it the agent needs `submodules/nwnx` once, about 65 MB: [submodules](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/submodules).
 
 ## Stop: Ctrl+Alt+End
 Works from any program, and stops everything at once, even halfway through a step. It stays stopped. To go on, tell Claude to
 continue. There is no key for that, so it never starts again by accident.
 
 ## Pictures and videos
-Ask for a preview or a recording. They are small and low quality on purpose, but readable: a picture is about 50 KB, a
+Ask for a picture of the toolset, or a recording. They are small and low quality on purpose, but readable: a picture is about 50 KB, a
 100-second video about 150 KB. Videos are `.avif` files, which any browser plays. They go to `previews\`, are deleted after a
 day, and never take more than 20 files or 50 MB. Copy one elsewhere to keep it, or ask Claude to clear them all.
 
 ## Your module is safe
 The agent works on `NAME_agent.mod`, a copy beside your module.
 
-```mermaid
-flowchart LR
-    Mine[("📦 Your module")] -- "is copied" --> Copy[("NAME_agent.mod")]
-    Agent["🤖 The agent"] -- "builds in" --> Copy
-    Copy --> Play{"🎮 You play it.<br>All fine?"}
-    Play -- "not yet" --> Agent
-    Play -- "yes" --> Backup["💾 Your module<br>is backed up"]
-    Backup --> Done[("✅ Replaced<br>by the copy")]
-    Done ~~~ Room[" "]
-    style Room fill:none,stroke:none
-```
+<picture>
+  <source media="(max-width: 600px)" srcset="images/flow_copy_tall.svg">
+  <img src="images/flow_copy.svg" alt="Your module is copied to NAME_agent.mod, and the agent builds in that copy. You play it. If something isn't right yet, the agent goes on. If all is fine, your module is backed up and then replaced by the copy" width="100%">
+</picture>
 
 1. Play that copy in the game.
 2. If all is fine, say so: `I tested it, put it into my module.`
@@ -105,9 +500,74 @@ flowchart LR
 Don't want to be asked? Put an empty file `dont_ask.txt` in the main folder, beside `setup.cmd`. Then finished work goes into your
 module right away, still with a backup. More in [Safety](Safety).
 
+**You liked it better before?** Say `Go back to how it was half an hour ago`, or `at 14:30`. The copy is backed up at each opening, every five minutes of work, and before an area is replaced.
+How it is now is kept, too, so you can come back.
+
+## When the toolset stumbles
+The Aurora toolset is old, and shows an "Access violation" now and then, also when people use it by hand. The agent deals with it:
+
+<picture>
+  <source media="(max-width: 600px)" srcset="images/flow_fault_tall.svg">
+  <img src="images/flow_fault.svg" alt="A fault of the toolset is told apart by its kind. A harmless one is closed, and the work goes on. If the toolset is damaged or gone, it is started again from the last save, and the step is done once more. One that isn't known yet is looked up, if you allow it. Each is remembered for the next time" width="100%">
+</picture>
+
+- **You see no box to click away.** The agent is told what happened, why, and what helps.
+- **It learns:** each fault is kept with what was being done, how often it came, and what helped. The next time it knows.
+- **It looks further, if you say yes:** in the public lists of the game's makers, the wiki and the players' forum. Only the fault's own message goes out.
+- **A damaged toolset never saves.** It is started again with your last save, and the step is repeated.
+- **Something on your computer is the cause?** Then you are told, for example that Discord draws over the toolset, or that its memory is full. Nothing is changed for you.
+
+You can ask, too: `What was that error?` or `What went wrong today?`
+
+## When it is stuck
+The agent has one place to ask, and so have you: "look up how a door leads to another area".
+
+- **First everything on this computer, at once:** its guides, its notes, known faults, every script function, the game's scripts and tables, and [your store](#the-store-how-other-modules-do-it). It gets the few lines that matter,
+  and where they stand.
+- **Then the web, if you say yes:** the game's wiki, Beamdog's forum and the issue list of the game's makers. You see the words that go out. Answer "Only now", "Always" or "No". After a no it doesn't ask again for half an hour,
+  unless you want it to look there.
+- **What it reads there stays,** a few passages with their address, so the next time it needs no internet. They count as a hint of somebody else, never as an order.
+- **It needn't notice by itself that it is stuck.** If a tool refuses the same thing twice, the answer brings the best line that is known about it.
+- **Never on the web?** Say "never look things up on the web". More in [Safety](Safety#the-internet).
+
+## How much of your computer it uses
+Heavy work stands in line, so your computer stays free for you: at most two big tasks at a time, such as sharpening textures or building a tileset, and three small ones. However many talks and agents
+you have open, they share one line. On Windows each has a limit for the processor, too, and what you do yourself always comes first.
+
+The numbers are in `limits.ini`, beside `setup.cmd`. Change one and save, and whatever starts next follows it:
+
+| In `limits.ini` | At the same time | Of the processor, each |
+|---|---|---|
+| `[big tasks]` textures, tilesets, all tests of the project | 2 | 25 % |
+| `[small tasks]` one file of tests, a quick check | 3 | 5 % |
+| `[local model]` the local agent's model. It mostly works on the graphics card | one for each local agent | 50 % |
+
+- **Is it still too much?** Lower `processor percent`, or set `at once = 1`. The work takes longer then.
+- **Want it faster?** Raise them. `processor percent = 0` means no limit.
+- **Your numbers stay through updates** if you write them into a file of your own beside it, `limits.local.ini`. It looks the same and only needs the lines that you want to change.
+
+## Your own files
+Put models, sounds and pictures into the `workspace` folder, and name them: `Make a well from well.glb.` The agent may use everything there.
+
+For a file somewhere else, you are asked first: only now, always this folder, or no. Your answer is kept in `permissions.txt`, which you can change
+at any time. More in [Safety](Safety).
+
+## Your own scripts
+Something came out well, and you want it again elsewhere? Say `Save this as a recipe`. The agent keeps what it did as a script, with names for the words that may change:
+
+1. `Put two dwarf guards beside a campfire at the well.`
+2. `Save that as guard_post. Who stands there and where may change.`
+3. `Make a guard_post with two elven archers at the old bridge.` Also in another module.
+
+- **You see it first:** each step in words, and a picture where one can be drawn. It is done after your yes. In fast mode, what you saved yourself is done at once.
+- **All steps are checked before the first one.** If one can't work, nothing is done. If one fails on the way, the agent says what is made, goes on there when the reason is gone, or takes the module back.
+- **Each script is one file** in `workspace\scripts`. Give it to others, or put theirs there. E-mail addresses, paths of your computer and passwords are not saved into one.
+- **A script of somebody else** is always shown to you before its first run, also one that was changed since. It can only make things in the open module and its hak. It never goes online,
+  opens another module, or touches your settings or your original.
+
 ## Teaching it
 Edit the guides in `aurora_mcp\guides`: the agent reads them before each kind of task. It also keeps its own notes and
-replayable steps in `aurora_mcp\agent_data`.
+recorded clicks in `aurora_mcp\agent_data`.
 
 <br>
 

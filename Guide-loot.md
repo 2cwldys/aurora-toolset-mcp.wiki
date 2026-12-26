@@ -33,6 +33,6 @@ Trap: turn on Trapped, choose the type, set detect and disarm DC. Match them to 
 
 <div align="center">
 
-⬅️ [Items and shops](Guide-items)  ·  🏠 [Home](Home)  ·  [Conversations](Guide-conversations) ➡️
+⬅️ [Items and shops](Guide-items)  ·  🏠 [Home](Home)  ·  [Armor of your own](Guide-armor) ➡️
 
 </div>

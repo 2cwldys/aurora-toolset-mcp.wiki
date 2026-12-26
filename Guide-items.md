@@ -10,7 +10,7 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-**On this page:** [Item blueprints](#item-blueprints) · [Item properties](#item-properties) · [Changing an existing item](#changing-an-existing-item) · [Armor](#armor) · [Cost and level restriction](#cost-and-level-restriction) · [Custom weapons and armor for monsters](#custom-weapons-and-armor-for-monsters) · [Merchants and stores](#merchants-and-stores)
+**On this page:** [Item blueprints](#item-blueprints) · [Colors in words](#colors-in-words) · [Weapons and shields with a look of their own](#weapons-and-shields-with-a-look-of-their-own) · [Armor is made of pieces](#armor-is-made-of-pieces) · [Item properties](#item-properties) · [Changing an existing item](#changing-an-existing-item) · [Armor](#armor) · [Cost and level restriction](#cost-and-level-restriction) · [Custom weapons and armor for monsters](#custom-weapons-and-armor-for-monsters) · [Merchants and stores](#merchants-and-stores)
 
 ---
 
@@ -33,6 +33,44 @@ Blueprint = <resref>.uti. Loose items in an area are `"List"` in the .git.
 - Plot items can't be sold. Undroppable (Cursed) items can't be removed, sold or stolen.
 - Unidentified items (Identified 0) need Lore or an identify service before use.
 - Stack Size only matters for stackable types (ammunition, thrown weapons, potions, gold, etc).
+
+## Colors in words
+`edit_blueprint("night_plate", copy_of="Full Plate", values={"Item Name": "Night Plate", "Color": "black", "Metal 2": "gold", "Cloth": "dark red"})`
+- **Armor, helmets, cloaks** have two metals, two cloths and two leathers: Metal, Cloth, Leather for both of a kind, "Metal 1" for one, Color for all. A word, "#304050", or a
+  number from `color_chart` (0 to 175). From a single color the second of each pair gets a darker shade. Cloth and leather armor keeps its buckles and studs.
+- **Weapons** come ready-made in few colors, mostly steel, gold, copper and greenish: {"Color": "gold"}, or Top, Middle, Bottom (blade, guard, grip). If this shape
+  doesn't have it, the answer names those that do. For any other look see the next section.
+- Everything else only has ready-made pictures: read_choices on the Appearance tab.
+- On a creature it goes with wears, in one step: guide creatures.
+
+## Weapons and shields with a look of their own
+`make_thing("Doomcleaver: a black battleaxe with gold trim and a purplish red glow")`, or the same words in the `wears` of a creature: `["a flaming black greatsword"]`.
+No Blender. The shape is the game's, everything else comes from the words, with an icon that fits. It goes into the hak `my_things`, its blueprint into the module.
+- **Which:** all weapons, staffs, wands, shields and ammunition of the game, by their names or as people say it: axe, sword, bow, shield, wizard's staff.
+- **Made of:** any material or color of the guide `things`: "black steel", "gold", "bone", "rusty", "blue ice", "oak". A color alone is that color on its metal or wood.
+- **Its parts:** "with a red blade", "with gold trim", "with a black leather grip", "with a ruby in the pommel".
+- **Runes:** "with runes", "with silver runes", "with glowing blue runes".
+- **Light:** glow in any color, flames, lightning, frost or mist, sparks, stars, each also in a color: "green flames", "a purplish red glow". Or holy, evil, acid. "With a glowing
+  emerald" only the stone shines, with "glowing runes" only the runes.
+- **Its shape:** jagged, ornate, plain, single-bladed, double-bladed, huge, slim chooses among the game's shapes.
+- **To change it:** `make_thing("with a green glow", name="Doomcleaver")`, "red instead of black", "no glow", or `edit_blueprint("Doomcleaver", values={"Glow": "green"})`. That works
+  for every weapon of the module, also one made by hand: it keeps what it can do. Whoever carries, sells or keeps one has the new look at once. A name somebody gave stays;
+  one that came by itself follows the look: "red instead of black" makes a Red Battleaxe of the Black Battleaxe.
+- **Several:** "two red longswords and a blue dagger", or one in each line.
+- **What it can do** is another matter: `edit_blueprint` with effects.
+- A new shape needs a model: guide models.
+
+## Armor is made of pieces
+Neck, torso, belt, pelvis, right and left shoulder, bicep, forearm and hand, thighs, shins, feet, and a robe over it: each is a model of its own with a
+number, and each can be changed alone.
+1. `armor_pieces("shoulder")` shows every look with its number, also those of the module's haks. Choose by looking: the style must fit the other pieces.
+2. `change_armor("guard_plate", {"shoulders": 14, "torso": 57, "left hand": 5}, copy_of="nw_aarcl004")`. What you don't name stays.
+- The torso decides the armor class (0 cloth to 8 full plate), and with it weight and penalties. The others only change the look.
+- Left and right may differ: one large shoulder pad looks like a gladiator.
+- 1 is bare skin for most pieces. Robe 0 is none; a robe hides much of the rest.
+- Colors go for the whole armor, not for a piece.
+- A helmet is an item of its own, always closed. An open face is only possible as a choice of head of the creature.
+- New pieces: `make_armor` with only those, such as shol and shor, and `over` for the rest. See the guide models.
 
 ## Item properties
 Each PropertiesList entry: PropertyName (row of itempropdef.2da), Subtype, CostTable, CostValue, Param1, Param1Value.
@@ -107,6 +145,6 @@ Sources:
 
 <div align="center">
 
-⬅️ [Encounters](Guide-encounters)  ·  🏠 [Home](Home)  ·  [Loot](Guide-loot) ➡️
+⬅️ [People with something to do](Guide-life)  ·  🏠 [Home](Home)  ·  [Loot](Guide-loot) ➡️
 
 </div>

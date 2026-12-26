@@ -11,6 +11,7 @@
 > It shows what you can ask for, and how to do the same by hand.
 
 A transition is a door or a trigger that names the TAG of a door or waypoint somewhere in the module.
+**The area behind a door doesn't exist yet?** `new_area(NAME, inside_of="AREA > House")` makes it with fitting rooms, hangs both doors and links them. For two areas that are there: `link_areas`.
 
 1. Plan it first as a list: from area, door or trigger tag, to area, target tag. Show the user if there are several.
 2. Build and save both areas before linking them. Give every target a unique tag, such as `D_TOWN_INN` and `D_INN_TOWN`.
@@ -33,6 +34,6 @@ It can't tell whether a doorway is blocked. Walk the route in the game, or say i
 
 <div align="center">
 
-⬅️ [Terrain](Guide-terrain)  ·  🏠 [Home](Home)  ·  [New and changed tilesets](Guide-tilesets) ➡️
+⬅️ [Caves, castles, houses](Guide-caves)  ·  🏠 [Home](Home)  ·  [Haks and 2da tables](Guide-haks) ➡️
 
 </div>

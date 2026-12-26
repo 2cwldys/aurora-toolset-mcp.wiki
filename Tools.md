@@ -1,10 +1,10 @@
 <img src="images/header-Tools.svg" alt="Tools: Every tool the agent has, and what it does" width="100%">
 
-**On this page:** [🔌 Opening, stopping and going on](#-opening-stopping-and-going-on) · [⚡ Whole jobs in one call](#-whole-jobs-in-one-call) · [👀 Seeing](#-seeing) · [🖱️ Clicking and typing](#️-clicking-and-typing) · [🪟 Windows and forms, by name](#-windows-and-forms-by-name) · [🗺️ The area view](#️-the-area-view) · [💾 Saving and checking](#-saving-and-checking) · [⚔️ Gameplay](#️-gameplay) · [📦 Custom content](#-custom-content) · [📓 Notes and skills](#-notes-and-skills)
+**On this page:** [🔌 Opening, stopping and going on](#-opening-stopping-and-going-on) · [⚡ Whole jobs in one call](#-whole-jobs-in-one-call) · [👀 Seeing](#-seeing) · [🖱️ Clicking and typing](#️-clicking-and-typing) · [🪟 Windows and forms, by name](#-windows-and-forms-by-name) · [🗺️ The area view](#️-the-area-view) · [💾 Saving and checking](#-saving-and-checking) · [⚔️ Gameplay](#️-gameplay) · [📦 Custom content](#-custom-content) · [Looking before anything is made](#looking-before-anything-is-made) · [Nothing new without a look, see rehearsal.py](#nothing-new-without-a-look-see-rehearsalpy) · [📓 Notes and skills](#-notes-and-skills) · [📚 Library](#-library-helper) · [📚 Library](#-library-levels) · [📚 Library](#-library-loading) · [📚 Library](#-library-memory) · [📚 Library](#-library-monsters) · [📚 Library](#-library-nwnx) · [📚 Library](#-library-portraits) · [📚 Library](#-library-rules) · [📚 Library](#-library-sculpting) · [📚 Library](#-library-sounds) · [📚 Library](#-library-textures) · [📚 Library](#-library-tilesets)
 
 ---
 
-All 89 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
+All 124 tools the server gives an agent. You never call them yourself: say what you want, and the agent picks them.
 
 Click a name for the details.
 
@@ -15,6 +15,7 @@ Click a name for the details.
 | [`guide`](#guide) | How to do one kind of task |
 | [`open_module`](#open_module) | Start the toolset |
 | [`fast_mode`](#fast_mode) | Only when the user asks for speed ("quickly", "fast mode", "just get it done") |
+| [`mobile_mode`](#mobile_mode) | When the user says they are away from the PC or on their phone |
 | [`resume`](#resume) | Continue after the user stopped you |
 | [`close_toolset`](#close_toolset) | Close the toolset and answer all its questions about unsaved scripts, areas and the module |
 
@@ -23,20 +24,22 @@ Click a name for the details.
 | Tool | What it does |
 |---|---|
 | [`place`](#place) | Put things into an area |
+| [`furnish`](#furnish) | Furnishes a room that is there already, each piece where it makes sense |
 | [`shape_terrain`](#shape_terrain) | Shape the ground |
 | [`where_fits`](#where_fits) | Every tile and turn where a feature or building of the tileset fits the saved ground |
 | [`find_blueprints`](#find_blueprints) | Names in the palette that contain a word, at once |
 | [`set_properties`](#set_properties) | Change settings |
-| [`edit_blueprint`](#edit_blueprint) | Change a blueprint of the module, or make a new one |
-| [`new_area`](#new_area) | Make a new area with the size the user wants, in tiles of 10 m (2 to 32), and save it |
-| [`write_conversation`](#write_conversation) | Write a new conversation |
+| [`edit_blueprint`](#edit_blueprint) | Change a blueprint of the module, with its copies in the areas, or make one |
+| [`color_chart`](#color_chart) | The toolset's chart of 176 colors with their numbers, as they look on what wears them |
+| [`new_area`](#new_area) | Make a new area and save it |
+| [`write_conversation`](#write_conversation) | A whole conversation, saved and given to its speaker, by name or tag |
 | [`link_areas`](#link_areas) | Link two doors or transition triggers both ways, by their tags, save, and check all links of the module |
 
 **👀 Seeing**
 
 | Tool | What it does |
 |---|---|
-| [`look`](#look) | Picture of the toolset |
+| [`look`](#look) | Picture of the whole toolset |
 | [`list_controls`](#list_controls) | Windows, buttons, boxes and lists that Windows can name, with positions as [left, top, right, bottom] |
 
 **🖱️ Clicking and typing**
@@ -49,10 +52,10 @@ Click a name for the details.
 | [`type_text`](#type_text) | Type into the focused box |
 | [`press_key`](#press_key) | Press a key or combination |
 | [`wait`](#wait) | Wait, then return a picture |
-| [`do_steps`](#do_steps) | Several actions at once, with one picture at the end |
+| [`do_steps`](#do_steps) | Several steps at once |
 | [`write_script`](#write_script) | Replace ALL text in the script tab that is in front |
 | [`read_script`](#read_script) | Read any script with line numbers |
-| [`search_scripts`](#search_scripts) | Find how the original game does something |
+| [`look_up`](#look_up) | Stuck or unsure? Looks through all guides, notes, faults, functions, tables and the store at once, and answers with the few lines that matter |
 | [`change_script`](#change_script) | Change parts of a script and leave the rest exactly as it is |
 | [`make_script`](#make_script) | Write a script |
 | [`compile_script`](#compile_script) | Save and compile the script tab that is in front, under this name, and read the compiler's answer |
@@ -65,7 +68,7 @@ Click a name for the details.
 | [`choose_popup`](#choose_popup) | Pick a command by name from the right-click menu that is open now, such as 'Edit Copy' or 'Properties' |
 | [`save_preview`](#save_preview) | Save a small, low-quality picture of the toolset for the user, when they ask for one |
 | [`clear_previews`](#clear_previews) | Delete all pictures and videos that save_preview and stop_recording made, when the user asks |
-| [`start_recording`](#start_recording) | Start a small, low-quality video of the toolset while you go on working, when the user asks for one |
+| [`start_recording`](#start_recording) | Film the toolset, small, while you go on working, when the user asks for it |
 | [`stop_recording`](#stop_recording) | End the video and save it as an animated AVIF, which any browser plays |
 | [`read_lists`](#read_lists) | Rows of the trees and lists on screen, such as palettes and the module contents |
 | [`choose_item`](#choose_item) | Click a row in a tree or list by its full path from the top, such as ["Terrain", "Water"] |
@@ -87,13 +90,13 @@ Click a name for the details.
 | Tool | What it does |
 |---|---|
 | [`calibrate_view`](#calibrate_view) | Tell the server where the area's four grid corners are in the picture, so click_world can hit exact positions |
-| [`click_world`](#click_world) | Click positions in the area with the brush or object already chosen in the palette |
+| [`click_world`](#click_world) | Click spots in the area with what is chosen in the palette |
 | [`list_tilesets`](#list_tilesets) | Every tileset of the game and of the open module's haks, in a line each |
-| [`describe_tileset`](#describe_tileset) | What an existing tileset can do and how it is meant to be used |
+| [`describe_tileset`](#describe_tileset) | What a tileset can do and how it is meant |
 | [`describe_tiles`](#describe_tiles) | What the single tiles of a tileset SHOW |
 | [`original_areas`](#original_areas) | How the game's own makers used a tileset |
 | [`area_map`](#area_map) | The ground of a SAVED area as text maps, north at the top |
-| [`review_area`](#review_area) | Look at a SAVED area as a person would, after building it and before you call it finished |
+| [`review_area`](#review_area) | Look at a SAVED area as a person would, before you call it finished |
 | [`list_door_slots`](#list_door_slots) | Where doors can stand in a SAVED area |
 | [`verify_terrain`](#verify_terrain) | Check saved terrain |
 
@@ -123,19 +126,40 @@ Click a name for the details.
 | Tool | What it does |
 |---|---|
 | [`list_custom_content`](#list_custom_content) | Installed haks, tlks and erfs, and which ones the saved module uses, in priority order |
-| [`install_custom_content`](#install_custom_content) | Copy .hak, .tlk, .erf and .bmu files from a folder, .zip or file the user named into the game's folders |
+| [`install_custom_content`](#install_custom_content) | Copy .hak, .tlk, .erf and .bmu from a folder, .zip or file the user named into the game's folders |
 | [`look_in_hak`](#look_in_hak) | What an installed hak holds |
 | [`read_2da`](#read_2da) | Read a .2da table as the game would use it |
+| [`store`](#store) | How OTHER modules, haks, .erf, .2da, .tlk do it |
+| [`study_2da`](#study_2da) | Understand a .2da table before you change it |
+| [`check_haks`](#check_haks) | Find what is wrong in haks |
+| [`merge_2da`](#merge_2da) | Make one table out of the versions of several haks, so that the rows of all of them count, and put it into a hak of your own |
 | [`change_2da`](#change_2da) | Change rows of a .2da table or add new ones, and put the whole table into a hak of your own |
-| [`make_hak`](#make_hak) | Make a hak of your own, or add and remove files in one you made |
-| [`make_placeable`](#make_placeable) | Make a new placeable from a 3D model (.glb, made in Blender |
-| [`make_item`](#make_item) | Make a new look for an item from a 3D model (.glb |
-| [`make_armor`](#make_armor) | Make armor or clothes from a 3D model (.glb |
-| [`make_monster`](#make_monster) | Make a new monster, animal or person from a 3D model (.glb |
+| [`make_hak`](#make_hak) | Make a hak of your own, or change one you made |
+| [`show_in_game`](#show_in_game) | Haks for the user's own game |
+| [`make_release`](#make_release) | Make a module ready for others |
+| [`make_person`](#make_person) | A person or monster, from a plain sentence |
+| [`make_thing`](#make_thing) | A new placeable, weapon, shield, armor or clothing with a look of its own, from a plain sentence |
+| [`make_placeable`](#make_placeable) | Make a new placeable from a 3D model of your own (.glb, made in Blender), in a hak of your own, with walk map, table row and blueprint |
+| [`make_item`](#make_item) | Make a new shape for an item from a 3D model (.glb), in a hak of your own |
+| [`make_armor`](#make_armor) | Make armor or clothes of a new shape from a 3D model (.glb), in a hak of your own, fitted to both sexes of all six races, slim and heavy, with icons and a blueprint |
+| [`armor_pieces`](#armor_pieces) | See every look of one piece of armor with its number, also those of the module's haks |
+| [`change_armor`](#change_armor) | Change single pieces of an armor |
+
+**Looking before anything is made**
+
+| Tool | What it does |
+|---|---|
+| [`preview`](#preview) | Show in the user's browser how it will look in the game, and you one small picture |
+
+**Nothing new without a look, see rehearsal.py**
+
+| Tool | What it does |
+|---|---|
+| [`make_it`](#make_it) | Make exactly what preview showed, without sending it again, in the open module and its palette |
+| [`look_at_tags`](#look_at_tags) | What the user tagged on the preview page ("look at my 3rd tag") |
+| [`repair_model`](#repair_model) | Look for faults in a 3D model (.glb or .gltf) and repair them in a copy |
+| [`study_movements`](#study_movements) | Understand how something moves before you change it |
 | [`model_for_blender`](#model_for_blender) | Write a model of the game as a .glb to open in Blender, for size, style and fit |
-| [`change_tileset`](#change_tileset) | Make a new tileset based on an existing one, or change an existing one, and put it into a hak of your own |
-| [`make_tileset`](#make_tileset) | Make a new tileset from nothing with the tile maker, check it, and show it |
-| [`use_tileset`](#use_tileset) | Put a finished tileset into the open module |
 | [`add_haks`](#add_haks) | Add installed haks to the open module by name, the highest first, save, and check |
 | [`verify_custom_content`](#verify_custom_content) | Check that the saved module uses exactly these haks in this order (first wins), and that every file exists |
 
@@ -143,9 +167,90 @@ Click a name for the details.
 
 | Tool | What it does |
 |---|---|
-| [`save_skill`](#save_skill) | Save a range of numbered actions to replay later |
-| [`run_skill`](#run_skill) | Replay a saved skill |
+| [`save_skill`](#save_skill) | Keep what was just made as a script to repeat |
+| [`run_skill`](#run_skill) | Repeat a saved script or skill |
+| [`world`](#world) | The palette of the user's world |
+| [`prefer`](#prefer) | Remember for all later talks what the user likes, when they say so |
 | [`save_note`](#save_note) | Remember one short, lasting fact about the toolset's interface |
+
+**📚 Library: helper**
+
+| Tool | What it does |
+|---|---|
+| [`helper`](#helper) | Give a small, clear job to the local model of this computer while you do the bigger part |
+| [`think_tank`](#think_tank) | Ideas from the local model, without credits |
+
+**📚 Library: levels**
+
+| Tool | What it does |
+|---|---|
+| [`grade`](#grade) | Make an area or some of its rooms fit a level, or tell how hard it is |
+
+**📚 Library: loading**
+
+| Tool | What it does |
+|---|---|
+| [`loading_screen`](#loading_screen) | What players see while an area loads |
+
+**📚 Library: memory**
+
+| Tool | What it does |
+|---|---|
+| [`story`](#story) | What was wished, made and decided in the open module, also in earlier talks, and what is still open |
+
+**📚 Library: monsters**
+
+| Tool | What it does |
+|---|---|
+| [`make_monster`](#make_monster) | Make a new monster, animal or person with a body, movements or sounds of its own, in a hak of your own |
+
+**📚 Library: nwnx**
+
+| Tool | What it does |
+|---|---|
+| [`nwnx_server`](#nwnx_server) | Run a module on a Linux server with NWNX:EE, which adds script functions and events |
+
+**📚 Library: portraits**
+
+| Tool | What it does |
+|---|---|
+| [`portrait`](#portrait) | Paints somebody's portrait as they really look, with their own face, clothes and armor, and gives it to them |
+
+**📚 Library: rules**
+
+| Tool | What it does |
+|---|---|
+| [`make_rule`](#make_rule) | A spell, feat, class or race of your own, from the user's words, complete with scripts |
+
+**📚 Library: sculpting**
+
+| Tool | What it does |
+|---|---|
+| [`sculpt`](#sculpt) | Model a thing of your own in Blender |
+
+**📚 Library: sounds**
+
+| Tool | What it does |
+|---|---|
+| [`find_sounds`](#find_sounds) | Sounds by what one hears, such as "old door creaks", of the game and made here |
+| [`make_sound`](#make_sound) | A sound in an area, from a sentence |
+
+**📚 Library: textures**
+
+| Tool | What it does |
+|---|---|
+| [`find_textures`](#find_textures) | Find pictures of the game for your models by what they show |
+| [`sharpen_textures`](#sharpen_textures) | Make textures 2 or 4 times as large with an AI model, on the user's graphics card, only sharper |
+
+**📚 Library: tilesets**
+
+| Tool | What it does |
+|---|---|
+| [`change_tileset`](#change_tileset) | Make a new tileset based on an existing one, or change an existing one, in a hak of your own |
+| [`study_places`](#study_places) | The difficult places of a tileset, to set a building into with build_into |
+| [`build_into`](#build_into) | Set a building into a difficult place of a tileset (cliff, castle wall, water) as a new building of it in your hak |
+| [`make_tileset`](#make_tileset) | Make a new tileset from nothing with the tile maker, check it, and show it |
+| [`use_tileset`](#use_tileset) | Put a finished tileset into the open module |
 
 <br>
 
@@ -154,22 +259,22 @@ Click a name for the details.
 ### guide
 
 ```python
-guide(topic: Topic)
+guide(topic: Topic | str)
 ```
 
-How to do one kind of task. Read 'start' first; it also lists saved skills and notes.
+How to do one kind of task. Read 'start' first; it also lists saved skills and notes. A tool's name gives all about that tool.
 
 ### open_module
 
 ```python
-open_module(module: str, create: bool = False, attach: bool = False, use_real_mouse: bool = False)
+open_module(module: str, create: bool = False, attach: bool = False, use_real_mouse: bool = False, back_to: str = '')
 ```
 
 Start the toolset. module is a path, or a name in the modules folder. Works on a copy called NAME_agent.mod.
-create=true opens the toolset empty, for making a new module with that name through its wizard.
+back_to="20 minutes" (or "14:30", "last"): puts that copy back to how a backup of then has it.
+create=true makes a new, empty module of that name and opens it, when the user wants a new one or named none. Then new_area.
 attach=true reconnects to a toolset that already has the copy open.
-The toolset normally gets its own pointer and the user keeps theirs. use_real_mouse=true takes over the user's mouse
-and keyboard instead: only when they agreed to it.
+use_real_mouse=true takes over the user's mouse and keyboard: only when they agreed to it. Normally they keep theirs.
 
 ### fast_mode
 
@@ -179,7 +284,17 @@ fast_mode(on: bool)
 
 Only when the user asks for speed ("quickly", "fast mode", "just get it done"): for that one request. Pauses become very short and
 answers come without pictures; look still gives one. Saving, checks and questions stay. Turn it off when the request is done.
+
 It also ends by itself after three minutes without a step.
+
+### mobile_mode
+
+```python
+mobile_mode(on: bool)
+```
+
+When the user says they are away from the PC or on their phone: true; when they are back: false. For this session. Each change that was saved then comes with a small picture to
+send them, preview also makes a page for the phone, and nothing opens on the PC.
 
 ### resume
 
@@ -207,11 +322,25 @@ closed or wants another module: otherwise save_module and leave it open for thei
 place(area: str, things: list[Thing])
 ```
 
-QUICKEST way to put things into an area: opens the area, takes each thing from the palette, places it, saves and checks.
-kind "building" (the default) is any feature or group of the tileset: x and y are TILES from the southwest, and turns
-rotates it by quarters counterclockwise. All other kinds: x and y are METERS (a tile is 10 m), and tag gives
-it its own tag. next_to, instead of x and y, puts an object beside a building or object that is already there, by its name or
-tag, such as {"kind": "placeable", "what": "Barrel", "next_to": "Well"}. A door goes to the nearest free doorway of a building that is already placed.
+QUICKEST way to put things into an area: opens it, places each thing from the palette, saves and checks. kind "building" (the default) is any
+feature or group of the tileset: x and y are TILES from the southwest, turns rotates it by quarters counterclockwise. All other kinds: x and y are METERS (a tile
+is 10 m). next_to, instead of x and y, puts an object beside something there, by name or tag: {"kind": "placeable", "what": "Barrel", "next_to":
+"Well"}. A door goes to the nearest free doorway of a placed building.
+
+### furnish
+
+```python
+furnish(area: str, what: str, where: str = '', anew: bool = False)
+```
+
+Furnishes a room that is there already, each piece where it makes sense: at the wall, chairs at their table, doorways and ways free. what: a whole room ("a poor
+kitchen"), or pieces and their places ("a long table, two statues beside the throne, a chest in the corner, four stools at the bar"). where: "bedroom", "the last chamber", "each cell", a room's number, a thing in it, or "x, y" in meters. What is there stays; anew=true clears it first.
+
+Styles come from the words, the name of the area and what stands there: royal, rich, plain, poor, holy, dark, dwarven, elven, drow, goblin. "no rugs" leaves something out.
+Kinds of rooms: dining hall, throne room, kitchen, bedroom, guest room, library, study, classroom, theater, barracks, armory, smithy, temple, crypt, prison, treasury, laboratory, tavern, shop,
+storage, council, entrance hall, music room, living room, workshop, stable, camp, lair. area_map lists the rooms with their numbers. Outside, where is needed: a spot or a thing.
+New rooms of new_area are furnished already.
+A name of the palette works for what, too.
 
 ### shape_terrain
 
@@ -219,14 +348,23 @@ tag, such as {"kind": "placeable", "what": "Barrel", "next_to": "Well"}. A door 
 shape_terrain(area: str, steps: list[Ground], plan_only: bool = False)
 ```
 
-QUICKEST way to shape the ground: water, trees and other terrain, hills and cliffs, flat building ground, roads, streams, walls,
-corridors. Everything is checked against the tileset's own tiles first: if something is impossible nothing is changed, and the answer
-says where and why. Then it paints, saves and compares. plan_only shows the result as a map without changing anything.
-Heights are levels from 0, each a steep step; next to a raised corner the ground follows. A path finds its own way and climbs
-slopes by itself where the tileset has a ramp for it, so a road from low to high ground makes a hill walkable.
-The toolset strews rocks, bushes and trees at random. clear gives tiles their plainest look, to empty the floor for building. look chooses on purpose
-what the tiles show, without changing the terrain. plan_only also draws what it would look like: look at it before you build something larger.
+QUICKEST way to shape the ground: water, trees and other terrain, hills and cliffs, flat building ground, roads, streams, walls, whole caves and houses. What is impossible changes nothing, and the answer says why. plan_only only shows it. rooms plans chambers, doors and stairs from words, mood and light the light, as in new_area. size makes a finished area larger or smaller.
 Example: [{"do": "raise", "box": [6, 4, 9, 7]}, {"do": "path", "what": "Road", "tiles": [<span></span>[0, 2], [7, 5]]}]
+
+A road from low to high ground makes a hill walkable. The toolset strews rocks, bushes and trees at random: clear gives tiles their plainest look, look chooses
+what they show. size stands alone or is the first step, and all that is in the area stays.
+size: {"do": "size", "what": "20 x 16"} (the old ground stays in the southwest), "20 x 16, the old ground in the middle", "4 more in the west, 2 in the north". The steps
+after it count in tiles of the new size, so one call makes room for a harbor and paints it. Smaller: "8 x 8", and "8 x 8, drop what lies outside" if the user said so.
+rooms: {"do": "rooms", "what": "a cave with five chambers, one large, a small pool, stairs down in the north", "box": [0, 0, 16, 16]}. Without a box it is the whole
+area. It names each room with its number, its middle in meters and the rooms next to it. Words: number and size of rooms, bedroom, kitchen, library, jail, taproom;
+lake, chasm, pit, lava, a bridge, tracks, ledges (Underdark); maze, in a row, loops; entrance in the south, stairs up; "over a chasm" for islands with bridges; "plan 2" for another one.
+mood: {"do": "mood", "what": "stormy night"}, or "like Old Cave" (an area of this module or of the game's own). light: {"do": "light", "what": "red glow", "room": 3}, a
+color, dim or bright, torchlight, lava, mushrooms, moonlight, none; for a box, tiles, or everywhere.
+look: what is "ramp" gives a slope the look that can be walked up, if it has one.
+clear, look and light without a place are for the whole area.
+It is checked against the tileset's own tiles first.
+Heights are levels from 0, each a steep step. A path finds its own way, and climbs where the tileset has a ramp.
+Look at a plan before you build something larger.
 
 ### where_fits
 
@@ -249,46 +387,68 @@ their strength). For place: what = the name, or the blueprint name if several ha
 ### set_properties
 
 ```python
-set_properties(what: str, values: dict[str, str | int | float | bool])
+set_properties(what: str, values: dict[str, str | int | float | bool] | None = None, wears: list[str] | None = None)
 ```
 
-QUICKEST way to change settings: opens the properties, finds each setting on its tab, fills it in, saves. what is
-"module", an area such as "millbrook", or a placed object as "millbrook > ITS_TAG". values by the labels in the window,
-such as {"No Rest": true, "Name": "Old Mill", "Tag": "MILL"}. An unknown label changes nothing and lists all labels.
+QUICKEST way to change settings: finds each one on its tab, fills it in, saves. what is "module", an area such as "millbrook", or a placed object as "millbrook
+> ITS_TAG" ("... > CHAIR at 30, 41" is one of several). values by the labels in the window: {"No Rest": true, "Name": "Old Mill", "Tag": "MILL"}. An unknown
+label changes nothing and lists all labels. Placed objects are also moved, turned and sized: {"X": 12.5, "Y": 30}, {"Next To": "Well"}, {"Facing": "south"} (or
+90, or a name it shall look at), {"Scale": 1.5}. Colors, classes and wears as in edit_blueprint: {"Skin": "red"}, ["armor: black"]. An area is made larger with
+{"Size": "20 x 16"}; where players begin: "module", {"Start": "Millbrook at the Well"}.
+
+{"Z": 0.9} lifts a placed object to that height in meters.
+An area: {"Size": "4 more in the west"}, with all that is in it, see shape_terrain; {"Mood": "stormy night"}: light, fog, weather, music and sounds from words.
+Start: "Millbrook at the Well, facing south", "Old Mill > DOOR_TAG", "Millbrook at 45, 30", or only "Millbrook".
 
 ### edit_blueprint
 
 ```python
-edit_blueprint(kind: Literal['creature', 'door', 'item', 'merchant', 'placeable', 'sound', 'waypoint'], name: str, values: dict[str, str | int | float | bool] | None = None, copy_of: str | None = None, effects: list[Effect] | None = None, remove_effects: list[str] | None = None)
+edit_blueprint(name: str, kind: Literal['', 'creature', 'door', 'item', 'merchant', 'placeable', 'sound', 'waypoint'] = '', values: dict[str, str | int | float | bool] | None = None, copy_of: str | None = None, effects: list[Effect] | None = None, remove_effects: list[str] | None = None, wears: list[str] | None = None)
 ```
 
-QUICKEST way to change a blueprint of the module, or to make a new one: opens it, fills everything in, saves. name is its file name
-(at most 16 characters). For a new one give copy_of: the name in the palette or file name of any blueprint to start from, also a
-standard one. values by the labels in its window, as in set_properties, such as {"Item Name": "Frostbite", "Tag": "FROSTBITE",
-"Additional Cost": 200}. Items: effects adds effects, such as [{"effect": "Damage Bonus > Cold", "value": "1d6 Damage"}], and
-remove_effects takes some away. Objects that are placed or carried already are copies and stay as they are.
+QUICKEST way to change a blueprint of the module, with its copies in the areas, or to make one:
+copy_of any blueprint, also a standard one. name: its file name or the one people see. values by the labels in its window: {"Item Name": "Frostbite", "Additional Cost": 200}. Items:
+effects adds, [{"effect": "Damage Bonus > Cold", "value": "1d6 Damage"}], remove_effects takes away.
+COLORS by words, not by repainting: creatures {"Skin": "red", "Hair": "black", "Tattoo": "blue"}; armor, helmets, cloaks {"Color": "black", "Metal 2":
+"gold"}; weapons also Glow, Runes, Gem.
+Creatures: {"Classes": "Fighter 6, Blackguard 4"} brings hit points, feats, skills and spells. wears dresses them: ["black full plate with gold trim", "left
+hand: Torch", "armor: dark red" (dyes what it wears), "no helmet"].
+
+Creatures: skills and feats by name, {"Hide": 8, "Cleave": true}. Creatures and placeables: {"Sounds": "attack: 14, growl; death: 15"}, {"Sounds": "open: 14;
+close: creak"}, see find_sounds. More colors: {"Cloth": "dark red"}, {"Blade": "black steel"}.
+Weapons: {"Color": "gold", "Glow": "green", "Runes": "glowing blue", "Gem": "ruby"}.
+
+### color_chart
+
+```python
+color_chart(what: Literal['skin', 'hair', 'cloth', 'leather', 'tattoo', 'metal1', 'metal2'])
+```
+
+The toolset's chart of 176 colors with their numbers, as they look on what wears them. Words such as "dark red" mostly do without it.
 
 ### new_area
 
 ```python
-new_area(name: str, tileset: str, width: int, height: int)
+new_area(name: str, tileset: str = '', width: int = 0, height: int = 0, rooms: str = '', mood: str = '', inside_of: str = '')
 ```
 
-Make a new area with the size the user wants, in tiles of 10 m (2 to 32), and save it. tileset as in the wizard, such as
-"Rural", "Forest", "City Exterior", "City Interior", "Crypt", "Mines and Caverns". A wrong one lists them all.
+Make a new area and save it. A clear name is enough: "Castle Dining Hall", "Village School", "Forest Cave". tileset ("Rural", "Castle Interior"; a wrong one lists
+them all), width and height in tiles of 10 m (2 to 32): leave out what the user didn't name. rooms plans an inside, with its furniture: "a royal dining hall with two thrones, a
+kitchen", "a cave with five chambers, a lake with a bridge, the last one is a prison, a chest in each". mood gives light, fog, weather, music and sounds: "dark, blue mist, dripping water".
+inside_of makes what lies behind a door, a cave mouth or stairs, linked both ways: "millbrook > Cave at 3, 4", "old_mine > Stairs Down". The rest then comes by
+itself: give only what shall be different.
 
 ### write_conversation
 
 ```python
-write_conversation(name: str, lines: list[dict[str, Any]])
+write_conversation(name: str, lines: list[dict[str, Any] | str], speaker: str = '')
 ```
 
-QUICKEST way to write a new conversation: all lines at once, then it saves and compares. lines are what the NPC may say first; the first
-one whose condition is true is said, so put the one without a condition last. Each line is {"text": .., "replies": [..]}: replies to
-an NPC line are the player's choices, replies to a player's line are what the NPC says next, and so on. Optional for each line:
-"if": a compiled condition script, "do": a compiled script to run, "if_values" and "do_values": their parameters {"name": "value"},
-"animation": such as "Greeting", "quest" and "quest_entry": a journal category and entry.
-Example: [{"text": "Welcome! A bed?", "replies": [{"text": "Yes.", "do": "inn_rent", "replies": [{"text": "Sleep well."}]}, {"text": "No."}]}]
+QUICKEST way to a whole conversation, saved and given to its speaker, by name or tag. lines are what they may say first: the first one whose condition is true,
+so the one without a condition comes last. Each line is {"text": .., "replies": [..]}: after a line of the NPC the player's choices, after a player's line what
+the NPC says next. Optional: "if", "do": scripts that make_script made, never names you think of, "if_values", "do_values": their parameters {"name": "value"}, "animation": "Greeting", "quest",
+"quest_entry".
+Example: [{"text": "Welcome! A bed?", "replies": [{"text": "Yes.", "replies": [{"text": "Sleep well."}]}, {"text": "No."}]}]
 
 ### link_areas
 
@@ -307,7 +467,7 @@ arrive beside a trigger, not in it. Both must be placed, saved, and have unique 
 look(region: tuple[int, int, int, int] | None = None)
 ```
 
-Picture of the toolset. Give region [left, top, right, bottom] to enlarge that part; x and y for actions always
+Picture of the whole toolset. Give region [left, top, right, bottom] to enlarge that part; x and y for actions always
 refer to the full picture.
 
 ### list_controls
@@ -374,10 +534,12 @@ Wait, then return a picture.
 do_steps(steps: list[dict[str, Any]])
 ```
 
-Several actions at once, with one picture at the end. Stops at the first failure, or when the user
-says something. Use when you know each result.
-Each step has "action" (click, drag, scroll, type, key, wait, menu, popup, choose, tab, button, cell, field or camera) and that action's fields, for example
-[{"action":"click","x":40,"y":60},{"action":"type","text":"Inn"},{"action":"key","keys":"enter"}].
+Several steps at once. Stops at a failure or a word of the user. Whole tools, in fast mode made in one go: [{"tool":"new_area","name":"Inn"},{"tool":"make_person",...}].
+Or "action" (click, drag, scroll, type, key, wait, menu, popup, choose, tab, button, cell, field, camera) and its fields, with one picture at the end:
+[{"action":"click","x":40,"y":60},{"action":"key","keys":"enter"}].
+
+At the normal pace whole tools are shown first, each as a step of one preview. Not as a step: make_it, open_module, close_toolset, fast_mode, mobile_mode, do_steps and helpers, for what follows depends on
+their answer.
 
 ### write_script
 
@@ -398,15 +560,17 @@ Read any script with line numbers: from the module, else its haks, else the game
 the include 'nw_i0_generic'. contains shows only the lines with that text and a few around them, such as a function's
 name; 'nwscript' holds every engine function. Long scripts come in parts: first_line starts further down.
 
-### search_scripts
+### look_up
 
 ```python
-search_scripts(text: str, where: Literal['game', 'campaigns', 'tables', 'utility'] = 'game')
+look_up(question: str, where: Literal['all', *reference.PLACES] = 'all', web: bool = False)
 ```
 
-Find how the original game does something: every line that contains the text, such as "SurrenderToEnemies" or "nw_it_torch001".
-game: its standard scripts. campaigns: the scripts of all official modules. tables: rows of the .2da tables, or a whole one by its name,
-such as "armor.2da". utility: Finaldeath's helper functions (MIT license). read_script then shows a script it names.
+Stuck or unsure? Looks through all guides, notes, faults, functions, tables and the store at once, and answers with the few lines that matter.
+If nothing fits, the user is asked for the web; web=true asks at once.
+where: only there, each line with that text, such as "nw_it_torch001", or functions by plain words.
+
+game: its standard scripts. campaigns: the scripts of all official modules. tables: rows of the .2da tables, or a whole one by its name, such as "armor.2da". utility: Finaldeath's helper functions (MIT license). nwnx: functions for servers. functions: notes, engine functions and constants by name or plain words ("make a creature sit"). read_script then shows a script.
 
 ### change_script
 
@@ -414,10 +578,8 @@ such as "armor.2da". utility: Finaldeath's helper functions (MIT license). read_
 change_script(name: str, changes: list[dict[str, str]], save_as: str | None = None)
 ```
 
-Change parts of a script and leave the rest exactly as it is. Each change is {"old": text that is in the script
-exactly once, "new": its replacement}, copied without line numbers. Takes the script as read_script finds it, also one of
-the game's own, and puts the result into the script tab that is in front: have the right tab open. save_as gives the result
-another name, for a changed copy. Then compile_script.
+Change parts of a script and leave the rest exactly as it is. Each change is {"old": text that is in the script exactly once, "new": its replacement}, copied
+without line numbers. Also for one of the game's own scripts: save_as gives the changed copy another name. Then compile_script.
 
 ### make_script
 
@@ -481,8 +643,7 @@ deleted after a day, and never more than 20 (50 MB) are kept. To keep one, the u
 start_recording(width: int = 1024, frames_per_second: int = 4)
 ```
 
-Start a small, low-quality video of the toolset while you go on working, when the user asks for one. Up to 5
-minutes. End it with stop_recording.
+Film the toolset, small, while you go on working, when the user asks for it. Up to 5 minutes, until stop_recording.
 
 ### stop_recording
 
@@ -509,12 +670,9 @@ take minutes in the item and creature palettes, so use under there.
 choose_item(path: list[str], count: Literal[1, 2] = 1, right_click_command: str | None = None, drag_onto: list[int] | None = None, number: int | None = None)
 ```
 
-Click a row in a tree or list by its full path from the top, such as ["Terrain", "Water"]. (Less than the full path
-also works, but slowly.) count=2 opens it. right_click_command opens
-its right-click menu instead and picks that command, such as 'Edit Copy', 'Edit' or 'Properties'.
-drag_onto=[x, y] drags the row to that spot of the last picture, such as an item onto an equipment slot.
-A name may end in * to give only its beginning, such as a long line of dialogue.
-number picks one of several rows with the same name, from the top.
+Click a row in a tree or list by its full path from the top, such as ["Terrain", "Water"]. count=2 opens it. right_click_command picks from its
+right-click menu, such as 'Edit Copy' or 'Properties'. drag_onto=[x, y] drags the row to that spot of the picture, such as an item onto a slot. A name may
+end in *. number picks one of several rows with the same name, from the top.
 
 ### read_form
 
@@ -645,12 +803,10 @@ Needs the whole grid in view (num5 looks straight down). The area must have been
 click_world(spots: list[dict[str, float]], mode: Literal['corner', 'tile', 'meters'], keep_active: bool = False, outline: bool = False, turns: Literal[0, 1, 2, 3] = 0, button: Literal['left', 'right'] = 'left')
 ```
 
-Click positions in the area with the brush or object already chosen in the palette. Each spot is {"x":..,"y":..}
-from the southwest. mode: 'corner' = grid corners for base terrain, 'tile' = center of a tile for features and
-buildings, 'meters' = exact ground position for objects. keep_active holds Shift to place an object repeatedly.
-outline=true draws a trigger or encounter: the spots are its corners in order, and the last one finishes the shape.
-turns rotates a feature or building before it is placed, in quarter turns counterclockwise: one spot, mode 'tile'.
-button "right" lowers the ground with the Raise/Lower brush. On raised ground give z, its height in meters, with each spot.
+Click spots in the area with what is chosen in the palette. Each is {"x":..,"y":..} from the southwest, on raised ground also "z", its height in
+meters. mode: 'corner' = grid corners for terrain, 'tile' = center of a tile for buildings, 'meters' = exact place of objects. keep_active: place it again and
+again. outline=true draws a trigger or encounter, the spots are its corners. turns: quarter turns of a building. button "right" lowers the ground with the
+Raise/Lower brush.
 
 ### list_tilesets
 
@@ -659,7 +815,7 @@ list_tilesets(contains: str = '')
 ```
 
 Every tileset of the game and of the open module's haks, in a line each: its code such as ttr01, name, indoors or outdoors, kinds of
-ground, number of buildings. contains: only those with this word in that line, such as "Water", "indoors" or "castle". Use it to choose.
+ground, number of buildings. contains: only those with this word in that line, such as "Water", "indoors" or "castle".
 
 ### describe_tileset
 
@@ -667,8 +823,7 @@ ground, number of buildings. contains: only those with this word in that line, s
 describe_tileset(tileset: str, what: str = '', pictures: bool = False)
 ```
 
-What an existing tileset can do and how it is meant to be used: which kinds of ground can lie side by side, hills, where roads, streams,
-walls and corridors can run, and every building with its size, doors and the ground it needs. tileset: its code such as 'ttr01', or its name.
+What a tileset can do and how it is meant: which kinds of ground can lie side by side, hills, where roads, streams, walls and corridors can run, and every building with its size, doors and the ground it needs. tileset: its code such as 'ttr01', or its name.
 what: only buildings with this word or in this folder, such as "Barn". pictures shows them from above, to choose by look.
 
 ### describe_tiles
@@ -677,10 +832,12 @@ what: only buildings with this word or in this folder, such as "Barn". pictures 
 describe_tiles(tileset: str, what: str = '', pictures: bool = False, note: dict[int, str] | None = None)
 ```
 
-What the single tiles of a tileset SHOW: trees and how tall, rocks, a pond with reeds, a fallen log, graves, crates, mine timber ...
-Without what: everything there is, and on how many tiles. what: the tiles that show it, such as "logs" or "mushrooms"; pictures draws up to 36 of
-them at an angle from the south. The same words work in shape_terrain's "look". note: remember for good what you saw on a tile, in a few words
-about what it is and what it is good for, {131: "hollow log across a path, a hideout"}: later you find it by these words.
+What the single tiles of a tileset SHOW: trees and how tall, rocks, a pond with reeds, a fallen log, graves, crates, mine timber ... Without what:
+everything there is, and on how many tiles. what: the tiles that show it, such as "logs" or "mushrooms"; pictures draws up to 36 of them. The same words
+work in shape_terrain's "look".
+
+note: remember for good what you saw on a tile, in a few words about what it is and what it is good for, {131: "hollow log across a path, a hideout"}: later
+you find it by these words.
 
 ### original_areas
 
@@ -688,9 +845,9 @@ about what it is and what it is good for, {131: "hollow log across a path, a hid
 original_areas(tileset: str, show: str = '', contains: str = '')
 ```
 
-How the game's own makers used a tileset: lists the areas of the original campaigns made with it, by name and size. show = one of
-these names shows it from above, with its ground, roads, buildings and furniture, as an example to learn from. contains: only names with this word, such
-as "inn". Look at one or two before you design an area in a tileset you don't know. Nothing is copied into the module.
+How the game's own makers used a tileset: lists the areas of the original campaigns made with it, by name and size. show = one of these names shows it
+from above, with its ground, roads, buildings and furniture. contains: only names with this word, such as "inn". Look at one or two before you design an
+area in a tileset you don't know. Nothing is copied into the module.
 
 ### area_map
 
@@ -698,20 +855,19 @@ as "inn". Look at one or two before you design an area in a tileset you don't kn
 area_map(area: str, picture_too: bool = False, seen_from: Literal['south', 'west', 'north', 'east'] = 'south')
 ```
 
-The ground of a SAVED area as text maps, north at the top: terrain and height at every corner, and the roads, streams and walls
-tile by tile. Also its features and buildings, with their quarter turns counterclockwise. picture_too draws the whole area at an angle, as seen
-from one side, with dots for doors (yellow), creatures (red) and placeables (white). It takes a second and doesn't need the toolset's view.
+The ground of a SAVED area as text maps, north at the top: terrain and height at every corner, the roads, streams and walls tile by tile, its rooms, and its
+buildings with their quarter turns counterclockwise. picture_too draws the whole area at an angle, with dots for doors (yellow), creatures (red) and
+placeables (white).
 
 ### review_area
 
 ```python
-review_area(area: str)
+review_area(area: str, wish: str = '')
 ```
 
-Look at a SAVED area as a person would, after building it and before you call it finished: places and doors nobody can walk to, roads that
-end in the open, the same tile again and again, empty stretches, and too much or too little of something compared with the original areas made
-with this tileset. With a picture. The remarks are questions: fix what isn't meant so, and judge the picture yourself: is there an entrance, a
-focal point, a reason for each thing, and does it look like the place the user described?
+Look at a SAVED area as a person would, before you call it finished: places and doors nobody can walk to, roads that end in the open, repeated tiles,
+empty stretches, more or less than in the game's own areas. With a picture. Fix what isn't meant so, and judge the
+picture: is there an entrance, a focal point, a reason for each thing? Is it what the user described? wish: their words; what they name and the area lacks is told, too.
 
 ### list_door_slots
 
@@ -747,10 +903,9 @@ changed.
 update_original(module: str, user_said: str | None = None)
 ```
 
-Replace the user's own module with the saved work from its copy NAME_agent.mod. A backup is made first. Call it when a
-piece of work is finished and saved, first without user_said: it changes nothing and gives the question for the user,
-who must have tested the copy. After their yes call it again with user_said = their own words, never yours. If the
-user has turned the question off with a file dont_ask.txt, the first call replaces it at once. Never make that file.
+Replace the user's own module with the saved work from its copy NAME_agent.mod; a backup is made first. Call it when a piece of work is finished and saved,
+first without user_said: it changes nothing and gives the question for the user, who must have tested the copy. After their yes call it again with user_said =
+their own words, never yours. With a file dont_ask.txt of the user the first call replaces it at once. Never make that file.
 
 ### inspect_module
 
@@ -758,8 +913,8 @@ user has turned the question off with a file dont_ask.txt, the first call replac
 inspect_module(name: str | None = None)
 ```
 
-Read the saved module. No name: areas, scripts and what the latest save changed. With a resource such as
-'guard.utc' or 'area001.git': its contents (.git gives placed objects with positions in meters). For scripts use
+Read the saved module. No name: areas, scripts and what the latest save changed. With an area's name: what stands
+there, with positions in meters. With a resource such as 'guard.utc' or 'area001.are': its contents. For scripts use
 read_script.
 
 ### read_fields
@@ -844,11 +999,14 @@ Installed haks, tlks and erfs, and which ones the saved module uses, in priority
 ### install_custom_content
 
 ```python
-install_custom_content(source: str)
+install_custom_content(source: str, into_module: bool = False)
 ```
 
-Copy .hak, .tlk, .erf and .bmu files from a folder, .zip or file the user named into the game's folders. Never
-overwrites. This makes them available; adding them to the module is done in Module Properties.
+Copy .hak, .tlk, .erf and .bmu from a folder, .zip or file the user named into the game's folders. Then add_haks.
+into_module: what an .erf holds comes into the module, too.
+
+A file that is there is never overwritten. Nothing that is in the module is replaced: what has the same name but is something else comes under a free one. With into_module the name of one in the erf folder is enough.
+A .tlk is chosen in Module Properties.
 
 ### look_in_hak
 
@@ -869,6 +1027,48 @@ Read a .2da table as the game would use it: from the open module's haks in their
 which other haks have a version that loses. contains: only rows with this text. rows: [first, last]. columns: only these.
 Example: read_2da("placeables", contains="barrel", columns=["Label", "ModelName"]).
 
+### store
+
+```python
+store(do: Literal['look', 'add', 'clear', 'take', 'give'], what: str = '', keep: bool = False)
+```
+
+How OTHER modules, haks, .erf, .2da, .tlk do it. add: "Chapter1", a file or folder. look: words, then a NUMBER it gave.
+take: "Chapter1 > Old Mill" with all it needs, shown first. give: an area into the store. clear: one or "everything", if asked.
+
+look "Chapter1 > lever door": only in that one; without words: what is in the store. "NUMBER:60" goes on at line 60. keep: a copy, too, for a file that will go away.
+take: areas, people, things or scripts, also several, "Chapter1 > Old Mill, Bob", or a NUMBER. A wish goes on with them. What is there already is only named; keep: once more, as a second one.
+Only an index is kept, in workspace/store: clear never touches the files themselves. What others made stays theirs: name the source to the user.
+
+### study_2da
+
+```python
+study_2da(table: str, row: int | str | None = None)
+```
+
+Understand a .2da table before you change it. Without row: what it is for, what each column means and points to, usual values, which tables use its rows,
+and where there is room for your own. With row (a number or a name such as "Fireball"): every cell in words, what is broken, what a hak changed, what uses it.
+
+### check_haks
+
+```python
+check_haks(hak: str | None = None)
+```
+
+Find what is wrong in haks: missing pictures, models and movements, table rows that point to nothing, blueprints without a row, doors without a walk
+map, unused files, and what several haks fight over. Without hak: all of the open module, in their order. First of all when something looks white, invisible or wrong, and before you give a hak to anybody.
+
+### merge_2da
+
+```python
+merge_2da(tables: list[str], hak: str, haks: list[str] | None = None)
+```
+
+Make one table out of the versions of several haks, so that the rows of all of them count, and put it into a hak of your own. Without haks: those of
+the open module, the highest first, which also wins where two change the same cell. Then add_haks([hak], on_top=True).
+
+It says which rows clash. Example: merge_2da(["appearance", "placeables"], "my_merged").
+
 ### change_2da
 
 ```python
@@ -876,8 +1076,8 @@ change_2da(table: str, changes: list[Row], hak: str)
 ```
 
 Change rows of a .2da table or add new ones, and put the whole table into a hak of your own; read guide('haks') first. It starts from the version
-the module uses now, so nothing of its haks is lost. A hak made by someone else is never changed: give a new name, then add_haks puts it into the
-module. Example: change_2da("appearance", [{"row": "new", "copy_of": 6, "set": {"LABEL": "Frost_Giant_King", "WALKDIST": 1.8}}], "my_rules").
+the module uses now, so nothing of its haks is lost. A hak of others is never changed: give a new name, then add_haks.
+Example: change_2da("appearance", [{"row": "new", "copy_of": 6, "set": {"LABEL": "Frost_Giant_King", "WALKDIST": 1.8}}], "my_rules").
 
 ### make_hak
 
@@ -885,57 +1085,199 @@ module. Example: change_2da("appearance", [{"row": "new", "copy_of": 6, "set": {
 make_hak(hak: str, files: list[str] | None = None, remove: list[str] | None = None)
 ```
 
-Make a hak of your own, or add and remove files in one you made. files: full paths of files or folders, or a file of another installed hak as
-"other_hak > plc_x01.mdl" (ask the user whether its maker allows that). A hak made by someone else is never changed. Then add_haks.
+Make a hak of your own, or change one you made. files: full paths of files or folders, or "other_hak > plc_x01.mdl"
+(ask the user whether its maker allows that). Then add_haks. hak="mill.erf" with names of areas or people: parts for another module.
+
+A hak made by someone else is never changed.
+hak="mill.erf": instead an .erf for other modules, files: names of areas, people, things or scripts of this one; all that belongs to them comes along.
+
+### show_in_game
+
+```python
+show_in_game(how: Literal['', 'now', 'every module', 'off'] = '', haks: list[str] | None = None)
+```
+
+Haks for the user's own game. "now": loose in its folder development, so a running game shows them, and later changes, at once. "every module": always, also on servers (only looks and
+sounds). "off": takes all of it away. "": what is there. Without haks: those of the open module that were made here.
+
+What is on the screen already changes when the area loads anew: go out and come back. Tables (.2da) count when the module is loaded anew. What lies in development wins over every module,
+every server and the toolset, so use "off" when the user is done. prefer("development", "on") does it with every hak from then on.
+
+### make_release
+
+```python
+make_release(version: str = '', about: str = '', leave_out: list[str] | None = None, module: str = '')
+```
+
+Make a module ready for others: a folder and a .zip with the module, haks, .tlk, music and so on where players put them, a text for players, and what is missing, broken or private.
+Save first. about: some lines for players, else the module's description. leave_out: haks they get elsewhere, such as the CEP. Without version: 1.0, then 1.1. Without module: the open
+one.
+
+### make_person
+
+```python
+make_person(who: str, name: str = '', area: str = '', x: float | None = None, y: float | None = None, next_to: str = '', hak: str = 'my_things')
+```
+
+QUICKEST way to a person or monster, from a plain sentence: "a red skinned tiefling blackguard in black armor with a purplish red
+glowing axe", "Old Marta: a fat innkeeper in a brown dress who says 'A bed?'", "two dwarf guards, level 5, in chainmail and red cloaks". Pass on
+the user's own words: race, class, levels, head, colors, voice, clothes and weapons come by themselves, the rest gets something that fits. area
+with x and y in meters, or next_to, also places it; so does "next to the well" in the sentence. Several people: one in each line. The name of somebody who
+is there changes that one, also the placed copies: who="long red hair and a blue dress", name="Marta". Only the name with a place puts another one there.
+What they do and how they react, too: "the king sits on the throne", "the guard greets dwarves with 'Hail!'", see guide life. "everybody has something to say" gives a line to all who are silent. Unused words are named.
+
+### make_thing
+
+```python
+make_thing(what: str, name: str = '', area: str = '', x: float | None = None, y: float | None = None, next_to: str = '', size: list[float] | None = None, material: str = '', pattern: str = '', trim: str = '', use: Literal['', 'static', 'usable', 'container'] = '', solid: bool | None = None, parts: list[dict[str, Any]] | None = None, hak: str = 'my_things')
+```
+
+QUICKEST way to a new placeable, weapon, shield, armor or clothing with a look of its own, from a plain sentence: "a mossy stone altar with glowing blue
+runes, 2 m wide", "a gravestone that says 'Here lies Bob'", "spiked black plate", "the Frostguard set: ice blue plate with runes". It goes into your own hak,
+the open module and its palette. area with x and y in meters, or next_to, also places it. Several things: one sentence in each line; "Old Chest: a mossy oak chest" gives a name. The same name again changes that thing. Words not
+used are named in the answer: say them another way, or use size [wide, deep, high] in meters, material, pattern, trim, use.
+
+trim is the material of bands and frames. use: static, usable or container. A lid or lever moves and sounds, a flame gives light.
+parts: a larger thing of your own from several ones, read guide('things') first.
+For example also "an oak table with two candles and a book on it", "a black battleaxe with gold trim and a purplish red glow".
+Look at the picture: is it what was wanted?
 
 ### make_placeable
 
 ```python
-make_placeable(hak: str, code: str, name: str, model: str, height: float | None = None, use: Literal['static', 'usable', 'container'] = 'static', solid: bool = True, cells: dict[str, str | int | float | None] | None = None)
+make_placeable(hak: str, code: str, name: str, model: str, height: float | None = None, use: Literal['static', 'usable', 'container'] = 'static', solid: bool = True, cells: dict[str, str | int | float | None] | None = None, movements: dict[str, dict[str, Any]] | None = None, sounds: str | dict[str, str] | None = None, repair: bool = True)
 ```
 
-Make a new placeable from a 3D model (.glb, made in Blender; read guide('models') first), in a hak of your own: model, pictures, walk map, its
-row in placeables.2da, and a blueprint. code: its short file name, such as "my_well". height in meters, else as modeled. use: static is scenery,
-usable reacts to clicks, container holds items. solid false: people walk through. cells: other columns of placeables.2da. Look at the picture in
-the answer. Then add_haks([hak], on_top=True), and place(kind placeable, what = name).
+Make a new placeable from a 3D model of your own (.glb, made in Blender), in a hak of your own, with walk map, table row and blueprint; read
+guide('models') and guide('make_placeable') first. Simple things: make_thing makes them from a sentence. code: its short file name, such as "my_well". use:
+static is scenery, usable reacts to clicks, container holds items. height in meters, else as modeled. Then
+add_haks([hak], on_top=True), and place(kind placeable, what = name).
+
+solid false: people walk through. cells: other columns of placeables.2da.
+movements: objects of the file turn, slide, glow or fade: idle (all the time), open (from closed to open), switch (from off to on), on (a loop while on):
+{"open": {"seconds": 0.7, "parts": {"lid": [-105, 0, 0]}}}: degrees around Blender's x, y, z and the object's origin, or rows of [time, x, y, z]. Or
+keyframed in Blender, with those names.
+sounds: "chest_large", or {"open": "a.wav", "use": "growl", "like": "lever"}.
+Faults of the model are repaired, and the answer says which; repair=false leaves them.
+Look at the pictures in the answer.
 
 ### make_item
 
 ```python
-make_item(hak: str, code: str, name: str, model: str, base: str, height: float | None = None, colors: dict[str, int] | None = None, description: str | None = None, icon_view: list[float] | None = None, face: str | None = None)
+make_item(hak: str, code: str, name: str, model: str, base: str, height: float | None = None, colors: dict[str, int | str] | None = None, description: str | None = None, icon_view: list[float] | None = None, repair: bool = True)
 ```
 
-Make a new look for an item from a 3D model (.glb; read guide('models') first), in a hak of your own: the model in the hand, on the body and on
-the ground, the inventory icon in the right size, and a blueprint. base: a base item such as longsword, smallshield, helmet, miscmedium, amulet:
-it decides the damage, the slot and the size of the icon. height in meters, else as modeled. Shields, weapons: the grip is the origin. Materials
-named metal1, metal2, cloth1, cloth2, leather1 or leather2 take the item's colors on a helmet: colors {"metal1": 3}. icon_view: [turn, tilt] in
-degrees, if the icon should show it from another side. The game takes away the head under a
-helmet. So every helmet with an opening gets a face inside, by itself: face chooses "man", "woman" or a head of the game such as "pmd0_head002"; or
-model one, in an object named face. Then add_haks([hak], on_top=True); the item is in the palette. edit_blueprint with copy_of=code gives it magic.
+Make a new shape for an item from a 3D model (.glb), in a hak of your own: in the hand, on the body, on the ground, its icon and a blueprint; read
+guide('models') and guide('make_item') first (only another color or a shape of the game: edit_blueprint; a weapon from a sentence: make_thing). base: a
+base item such as longsword, smallshield, helmet, miscmedium, amulet: it decides damage, slot and size of the icon. Then add_haks([hak], on_top=True);
+edit_blueprint gives it magic.
+
+height in meters, else as modeled. Shields, weapons: the grip is the origin. Materials named metal1, metal2, cloth1, cloth2, leather1 or leather2 take the
+item's colors on a helmet: colors {"metal1": "black"}.
+icon_view: [turn, tilt] in degrees, if the icon should show it from another side.
+A helmet covers the whole head and is closed on all sides, since the game takes the head away under it: open ones are refused. Faults of the model are
+repaired, and the answer says which; repair=false leaves them.
 
 ### make_armor
 
 ```python
-make_armor(hak: str, code: str, name: str, model: str, armor_class: int = 5, colors: dict[str, int] | None = None, model_woman: str | None = None, over: str | None = None, description: str | None = None)
+make_armor(hak: str, code: str, name: str, model: str, armor_class: int = 5, colors: dict[str, int | str] | None = None, model_woman: str | None = None, over: str | None = None, description: str | None = None, repair: bool = True)
 ```
 
-Make armor or clothes from a 3D model (.glb; read guide('models') first), in a hak of your own, fitted to both sexes of all six races, slim and
-heavy: every part of the body, icons, table rows and a blueprint. Model it around the figure from model_for_blender("man"). The name of every
-object begins with its part: chest, neck, belt, pelvis, and with l or r at the end sho, bicep, fore, hand, leg, shin, foot (shol, bicepr, ...).
-armor_class 0 to 8. Parts that you leave out stay as on over, the file name of an armor of the game. Materials named metal1, metal2, cloth1,
-cloth2, leather1, leather2 take the item's colors: colors {"metal1": 3}. model_woman: one of its own for women. Then add_haks([hak], on_top=True).
+Make armor or clothes of a new shape from a 3D model (.glb), in a hak of your own, fitted to both sexes of all six races, slim and heavy, with icons and
+a blueprint; read guide('models') and guide('make_armor') first (only other colors: edit_blueprint; other pieces of the game: change_armor). Model it around
+the figure from model_for_blender("man"). armor_class 0 to 8. Then add_haks([hak], on_top=True).
 
-### make_monster
+The name of every object begins with its part: chest, neck, belt, pelvis, and with l or r at the end sho, bicep, fore, hand, leg, shin, foot (shol, bicepr,
+...). Parts that you leave out stay as on over, the file name of an armor of the game.
+Materials named metal1, metal2, cloth1, cloth2, leather1, leather2 take the item's colors: colors {"metal1": "black"}. model_woman: one of its own for
+women. Faults of the model are repaired, and the answer says which; repair=false leaves them.
+
+### armor_pieces
 
 ```python
-make_monster(hak: str, code: str, name: str, model: str, moves_like: str, size: float = 1.0, description: str | None = None, cells: dict[str, str | int | float | None] | None = None)
+armor_pieces(piece: Literal['neck', 'torso', 'belt', 'pelvis', 'shoulder', 'bicep', 'forearm', 'hand', 'thighs', 'shins', 'feet', 'robe'], woman: bool = False)
 ```
 
-Make a new monster, animal or person from a 3D model (.glb; read guide('models') first), in a hak of your own: it has the bones and all
-animations of a creature of the game, a row in appearance.2da, a portrait, and a blueprint with that creature's abilities. moves_like: "Troll",
-"Wolf", "Golem_Stone": model it around model_for_blender of the same one, in the same pose. No rigging is needed. An object whose name begins with
-the name of a bone moves only with that one; all others bend like the skin of the creature. size 0.5: half as large as modeled. cells: other columns
-of appearance.2da. Then add_haks([hak], on_top=True), and place(kind creature, what = name).
+See every look of one piece of armor with its number, also those of the module's haks. Armor in this game is put together from these pieces,
+and each can be changed alone. For a torso also its armor class. Then change_armor.
+
+### change_armor
+
+```python
+change_armor(name: str, pieces: dict[str, int], copy_of: str | None = None, values: dict[str, str | int | float | bool] | None = None)
+```
+
+QUICKEST way to change single pieces of an armor: shoulder pads, torso, biceps, forearms, hands, belt, pelvis, thighs, shins, feet, neck, robe. pieces
+{"shoulders": 14, "left hand": 5, "torso": 30}: numbers from armor_pieces; without left or right it is both. name: file name of the blueprint; copy_of starts a
+new one from any armor. values as in edit_blueprint. The torso decides the armor class. New pieces of your own: make_armor.
+
+## Looking before anything is made
+
+### preview
+
+```python
+preview(what: str = '', name: str = '', area: str = '', tileset: str = '', size: list[int] | None = None, steps: list[dict[str, Any]] | None = None, things: list[dict[str, Any]] | None = None, number: int = 0, tool: str = '', values: dict[str, Any] | None = None, wait: int = 0, drop: str = '')
+```
+
+Show in the user's browser how it will look in the game, and you one small picture. Nothing is made. The tools show what is new by themselves like this: go on as if it was there, all of
+a wish is one preview, and make_it makes it after the user's yes. This is for the rest:
+drop: takes steps of preview number out again: "3", "2-4" or "all".
+area "NAME > DOOR" or "NAME > x, y, north" (meters): what a player sees there, "NAME > way in", "NAME > heart": the finished scene.
+what: the sentence for make_person or make_thing, with name as there; each line is one of them, side by side. Or the name of anything there is: creature,
+placeable, item, door, model, area, tileset, building of tileset, or what the list on the page has: "conversation Ann (mill.dlg)".
+area with steps as in shape_terrain and things as in place: a plan. A new area: tileset and size [wide, high] in tiles as well. number: go on with that plan, or alone: shows that preview again.
+tool with values: what that tool would make. wait: at most so many seconds for the user's answer.
+
+It takes no toolset, module or hak, so a wrong idea costs seconds. tool is one of new_area, furnish, make_placeable, make_item, make_armor, make_monster, change_armor, edit_blueprint,
+change_tileset or build_into. All other tools that make something show it by themselves, unless the user wants no previews or fast mode is on. What only looks (area_map, review_area, find_blueprints,
+the verify tools) sees the module as it will be.
+
+## Nothing new without a look, see rehearsal.py
+
+### make_it
+
+```python
+make_it(number: int = 0, area: str = '', x: float | None = None, y: float | None = None, next_to: str = '', user_said: str = '')
+```
+
+Make exactly what preview showed, without sending it again, in the open module and its palette; a plan is built. area with x and y in meters, or next_to,
+also places it. number: of an earlier preview, else the last. Only after the user's yes, by the page's button or in the chat.
+user_said: their own words then, never yours.
+
+### look_at_tags
+
+```python
+look_at_tags(number: int = 0, from_phone: str = '')
+```
+
+What the user tagged on the preview page ("look at my 3rd tag"): for each numbered flag what it stands on, where that is in meters, what they wrote on it, and a
+picture. "tag 3" is then also a place for next_to, where, facing and what in the other tools.
+
+from_phone: the user can also set tags on the page for the phone. That page can't reach this computer, so hand over what its store says (db_list(slug, "tags"), all of it) or the line
+"Phone tags ...", "Phone wishes ..." or "Phone leaves out ..." that the user pasted.
+
+### repair_model
+
+```python
+repair_model(model: str, triangles: int | None = None, from_below: bool = False)
+```
+
+Look for faults in a 3D model (.glb or .gltf) and repair them in a copy: faces that look inwards or flicker, gaps, holes, stray bits, too many triangles
+(triangles: so many at most), pictures that are missing, stretched or with a seam. "left for you" in the answer is what only you can decide. The make_ tools and
+build_into do this by themselves; use it to look closer. from_below: also seen from below.
+
+Your file stays as it is. The copy keeps objects, origins, bones and movements. It also finds missing normals, and painted corners, which the game doesn't
+show.
+
+### study_movements
+
+```python
+study_movements(what: str, movements: list[str] | None = None)
+```
+
+Understand how something moves before you change it: every movement of a creature ("Troll"), a placeable or any other model: its length,
+the moment of the blow and of the steps, which parts turn how far, and a film strip. movements: ["attack", "cwalk"]: these in full.
 
 ### model_for_blender
 
@@ -944,44 +1286,8 @@ model_for_blender(what: str)
 ```
 
 Write a model of the game as a .glb to open in Blender, for size, style and fit: "man" or "woman" is the body to model armor and helmets around,
-a creature ("Ogre", "Troll", its label, model or number in appearance.2da) comes with its bones to model a monster around, else the name of a
-model, such as "plc_a02" or "wswls_t_011". Only to compare and measure: the game's models belong to its makers.
-
-### change_tileset
-
-```python
-change_tileset(base: str, hak: str, add: list[Added] | None = None, hide: list[str] | None = None, code: str | None = None, title: str | None = None, pictures: dict[str, str | list[float]] | None = None)
-```
-
-Make a new tileset based on an existing one, or change an existing one, and put it into a hak of your own; read guide('tilesets') first.
-add: buildings from other tilesets, [{"from": "village_green", "what": ["Cottage"], "ground": {"Floor": "Grass"}}]. from is a hak made with
-make_tileset, an installed hak, or a tileset's code; without what it adds all; ground only if the base has no such ground. Buildings from the tile maker get the ground around them and the base's own
-roofs, plaster, brick, stone and wood, so that they look like its houses; "blend": false keeps their own look, and "blend": {"ztf10_m5":
-"ttr01_roof02", "ztf10_m1": null} decides for single pictures (the answer names them). hide: buildings to
-take out of the palette. pictures: a new look for the ground, {"ttr01_grass02": [1.3, 0.8, 0.4]} to tint it red, green, blue, or a picture file.
-With code (3 to 8 letters and digits, such as "myr01") and title it becomes a new tileset beside the old one. Without them the base itself gets
-the change, in this module only: its areas stay as they are and can use the new buildings. Then add_haks([hak], on_top=True).
-
-### make_tileset
-
-```python
-make_tileset(design: dict[str, Any], files: dict[str, str] | None = None)
-```
-
-Make a new tileset from nothing with the tile maker, check it, and show it. Read guide('tilesets') first. design is its tileset.json;
-what you leave out comes from a neutral starter, or from the tileset with the same prefix if you change one. files: models and
-pictures to use, {"art/house.glb": "C:/where/it/is/now.glb"}. Example: {"name": "Red Desert", "description": "Sand and ruins",
-"interior": false, "floorSurface": "Sand", "features": [{"name": "House", "strref": 63344, "size": [1, 1],
-"parts": [{"shape": "model", "file": "art/house.glb"}], "doors": [{"part": 0, "side": "S"}]}]}. Then use_tileset.
-
-### use_tileset
-
-```python
-use_tileset(name: str)
-```
-
-Put a finished tileset into the open module: copies its .hak to the game's hak folder, adds it to the module, saves and checks. The
-toolset then builds the whole module again, which can take minutes. After that new_area can use it.
+a creature such as "Troll" comes with its bones to model a monster around, else the name of a model, such as "plc_a02". Only to compare and measure: the
+game's models belong to its makers.
 
 ### add_haks
 
@@ -990,8 +1296,11 @@ add_haks(haks: list[str], on_top: bool = False)
 ```
 
 Add installed haks to the open module by name, the highest first, save, and check. They go below the ones it already
-uses, or above them with on_top: the higher one wins if both have the same file. A tileset in one of them can then be used with new_area,
-a blueprint with place. After you renewed a hak that the module has, and opened the module again, it brings new blueprints into the palette.
+uses, or above them with on_top: the higher one wins if both have the same file.
+
+What you made before its hak was in the module goes into the module itself with that, where edit_blueprint finds it. After you renewed a hak that the module
+has, and opened the module again, it does the same, and brings new blueprints into the palette.
+A tileset in one of them can then be used with new_area, a blueprint with place.
 
 ### verify_custom_content
 
@@ -1006,19 +1315,42 @@ Check that the saved module uses exactly these haks in this order (first wins), 
 ### save_skill
 
 ```python
-save_skill(name: str, description: str, first_action: int, last_action: int, params: dict[str, str] | None = None)
+save_skill(name: str, description: str, first_action: int = 0, last_action: int = 0, params: dict[str, str] | None = None, calls: list[int] | None = None)
 ```
 
-Save a range of numbered actions to replay later. params maps a parameter name to the exact example value that
-was typed. Start from a state that is easy to return to, and leave out wrong turns.
+Keep what was just made as a script to repeat. Without calls: lists them. params {"where": "the well"}: words to change. first_action to last_action: clicks.
+
+It is one file in workspace/scripts, for any module, and it can be given to others. calls: the numbers of the list, without wrong turns. They are kept as they were said, "two guards in chainmail", so they fit
+the world they are repeated in. What an earlier call made, such as the area, is asked for by name. For clicks, params holds the exact values that were typed: start from a state that is easy to return to.
 
 ### run_skill
 
 ```python
-run_skill(name: str, args: dict[str, str] | None = None)
+run_skill(name: str, args: dict[str, str] | None = None, start: int = 1)
 ```
 
-Replay a saved skill. It stops if the windows don't match what was learned.
+Repeat a saved script or skill. args fills in its names.
+
+guide('start') lists them. A script is checked whole and shown first, then make_it runs it. start: go on at this step after one that failed. A skill is made of recorded clicks: it stops if the windows don't
+match what was learned.
+
+### world
+
+```python
+world(says: str = '', region: str = '')
+```
+
+The palette of the user's world: theme, light, colors, people, level, what never belongs there. Keep what they say of all of it, in their words, a line each: "a cold northern
+kingdom", "guards wear black", "no elves", "forget the elves". Tools take from it what a wish leaves open. Empty tells it. region: only areas called so.
+
+### prefer
+
+```python
+prefer(what: str, choice: str)
+```
+
+Remember for all later talks what the user likes, when they say so. preview: "browser" (the page opens by itself), "address" (you only tell where it is),
+"off" (only small pictures in the chat).
 
 ### save_note
 
@@ -1028,10 +1360,287 @@ save_note(text: str)
 
 Remember one short, lasting fact about the toolset's interface.
 
+## 📚 Library: helper
+
+### helper
+
+```python
+helper(task: str = '', area: str = '', number: int = 0, stop: bool = False, user_said: str = '')
+```
+
+Give a small, clear job to the local model of this computer while you do the bigger part: helper(task="four drunken sailors at the tables", area="The Rusty Anchor"). It costs no credits.
+It answers at once. helper(1) waits for it and tells what it made, helper(1, task="...") tells it more, stop ends it, helper() lists all. Only if the user wants that: guide("helper").
+
+area: the only one that it may change, or several with commas. A new area gets just this name. Without one it may change any: for looking something up.
+task: whole sentences, as you would tell somebody who sees nothing of this talk: who, what, where, how many, and what shall stay as it is.
+All it makes is shown only, in the open preview, together with your own steps. You look at it, and the user says yes to all of it.
+
+### think_tank
+
+```python
+think_tank(about: str, area: str = '', user_said: str = '')
+```
+
+Ideas from the local model, without credits: "five ideas for the smugglers' cave", "what could go wrong in this quest?", "ten names for dwarven smiths", "rumors for the inn".
+
+area: for something that shall happen in this one. It then knows who and what is there.
+Several short rounds with different roles, then the best of it, checked against the user's world. It takes up to a minute. They are suggestions: you decide, and say whose ideas they were.
+
+## 📚 Library: levels
+
+### grade
+
+```python
+grade(area: str, what: str = 'how hard is it?')
+```
+
+Make an area or some of its rooms fit a level, or tell how hard it is: "make this fit for a level 5 party of four, but the last chamber for level 8", "harder from chamber to chamber, level
+3 to 8", "better loot, the chest at the back is the best one", "fill the chests again after 20 minutes", "three traps in the first chamber and one on the chest, no gas", "how hard is it?".
+"leave the altar as it is".
+
+## 📚 Library: loading
+
+### loading_screen
+
+```python
+loading_screen(area: str, how: str = '', picture: str = '', hak: str = 'my_things')
+```
+
+What players see while an area loads: a view of the area itself, in a frame like the game's own. area: a name, several with commas, or "everywhere".
+how: "of the throne", "by night", "without people", "with the monsters", "closer", "darker", "like an old painting", "sepia", "with its name", "without frame"; "the game's own" takes it back.
+picture: a file of the user's instead, or one of the game's, such as "Castle03".
+
+## 📚 Library: memory
+
+### story
+
+```python
+story(ask: str = '', keep: str = '')
+```
+
+What was wished, made and decided in the open module, also in earlier talks, and what is still open. ask: only what is about these words: "cellar". keep: what the user decided, in their words.
+
+keep="the cellar comes later" is told in each talk that opens this module, until keep="forget the cellar". It is for this module and what shall become of it. How all of their world looks and who lives
+there belongs into world(), and what they like everywhere into prefer.
+keep="wish: a dining hall with the king and his loyal servants" puts the user's own words above what was just made, or above what you make next. What is made is written down by itself.
+
+## 📚 Library: monsters
+
+### make_monster
+
+```python
+make_monster(hak: str, code: str, name: str, moves_like: str = '', model: str | None = None, size: float = 1.0, description: str | None = None, textures: dict[str, str] | None = None, movements: dict[str, dict[str, Any]] | None = None, movements_file: str | None = None, sounds: dict[str, str | list[str]] | None = None, cells: dict[str, str | int | float | None] | None = None, repair: bool = True)
+```
+
+Make a new monster, animal or person with a body, movements or sounds of its own, in a hak of your own; read guide('new_monsters') first
+(colors of skin, hair and clothes: edit_blueprint). moves_like: the creature of the game whose bones, movements and abilities it gets, such as "Troll". model: a
+.glb modeled around model_for_blender of that creature; without it it keeps that body, and textures {"all": "#5a9ad0"} repaint it. size 0.5: half as large. It
+comes into the open module by itself; then place(kind creature, what = name).
+
+model: in the same pose as that creature. textures: single ones, too: {"c_troll": "ice.png"}. It gets a row in appearance.2da, a portrait and a blueprint. The model needs no rigging: an object named after a bone moves only with that one, all others
+bend like skin.
+movements: that creature's own, changed: {"idle": {"seconds": 4, "bones": {"torso_g": [<span></span>[0,0,0,0], [2,20,0,0], [4,0,0,0]]}}}: rows of time, degrees of
+nodding forward, leaning right, turning left. Or keyframed in Blender on the empties bone_...: movements_file, or in model.
+sounds: {"attack": ["growl", "roar.wav"], "death": "moan", "like": "Wolf"}: files (.wav, .mp3), voices made here (growl, roar, grunt, screech, hiss, moan,
+squeal, rumble, chitter), or another creature's.
+Without moves_like it is the creature that comes nearest to its name.
+cells: other columns of appearance.2da. It is checked to be compatible with the creature it moves like. Faults of the model are repaired, and the answer
+says which; repair=false leaves them.
+
+## 📚 Library: nwnx
+
+### nwnx_server
+
+```python
+nwnx_server(what: str, module: str = '')
+```
+
+Run a module on a Linux server with NWNX:EE, which adds script functions and events. what, in the user's words: "run my module for 20 players, port 5122, called \"Old Harbor\"", "stop",
+"what went wrong", "get the includes", "check my scripts", "which function renames players?", "when a player drops an item". Read guide('nwnx') before you write such a script.
+Without module: the open one.
+
+## 📚 Library: portraits
+
+### portrait
+
+```python
+portrait(of: str, how: str = '', picture: str = '', hak: str = 'my_things')
+```
+
+Paints somebody's portrait as they really look, with their own face, clothes and armor, and gives it to them: players see it when they talk to them. For people who are in the module;
+for a new one say it in make_person: "an old smith with a portrait of his own".
+
+of: a name, several with commas, "everybody in Royal Hall", or "everybody". Of a crowd each gets the picture of their own face.
+how: "closer", "to the waist", "whole body", "without helmet", "from the front", "looks to the right", "on dark red". picture: a file of the user's to take instead.
+
+## 📚 Library: rules
+
+### make_rule
+
+```python
+make_rule(what: str, name: str = '', hak: str = 'my_things')
+```
+
+QUICKEST way to a spell, feat, class or race of your own, from the user's words, complete with scripts: "Ice Burst: a ball of blue fire,
+wizard 3, 5d6 cold damage, reflex half", "a storm knight: a class like a fighter with lightning powers", "a race of frost dwarves, +2 constitution". Several: one in
+each line. preview shows it first.
+
+name: a spell made here, to change it: "8d6 and green". A feat, class or race is said again as a whole, under the same name.
+Then people can have it: make_person("a frost dwarf storm knight, level 8, who knows Ice Burst").
+
+## 📚 Library: sculpting
+
+### sculpt
+
+```python
+sculpt(name: str = '', steps: list[str] | str = '', begin: str = '', look_at: str = '')
+```
+
+Model a thing of your own in Blender. QUICKEST: name it with its material and say only what is special: name="Black Iron Chest", steps=["add an x lattice on top of the lid, rusty iron"]. It begins by itself with
+the nearest thing of the game, so size and pieces are right, and what the wish wants otherwise is a step. The answer shows it with its pieces, sizes and faults. The same name again goes on with it. When it is right:
+make_thing("sculpted NAME", next_to=...).
+What the game has nothing like is built, from the largest piece on: steps=["add a cylinder called body, 0.5 m across, 1.2 m high, green glass", "add a ring around the top of the body, bronze", ...], one sentence each.
+
+More steps, NAME is the name of a piece: "add an x lattice on top of the lid, rusty iron, 4 cm high", "add four legs under the corners of the body, 0.1 x 0.1 x 0.2 m, oak",
+"add 8 spikes in a circle around the body, steel", "add three swords on the front of the NAME", "add a spear in the right hand", "round the edges of the lid by 2 cm", "bend the NAME 40 degrees to the left", "bend the top of the NAME forward", "add a crystal hanging from the tip of the NAME, glowing yellow light", "twist the NAME 90 degrees", "taper the top of the NAME to 60%",
+"hollow out the NAME, walls 4 cm, open on top", "cut off the top 0.1 m of the NAME", "make the NAME 0.8 m wide", "make the NAME round", "add two cracks to the NAME", "move the NAME 0.1 m up", "tilt the NAME 20 degrees to the back",
+"repeat the NAME 3 times to the right, 0.5 m apart", "mirror the NAME from left to right", "paint the NAME dark red leather", "paint the bands brass", "the lid opens at the back", "the wheel turns", "undo".
+begin: only to choose it yourself: a blueprint or name of the game ("plc_chest2"), a .glb file, or a sentence for make_thing; "?" shows the three nearest things of the game; "from scratch" only if the user wants no original.
+look_at: "back", "top", or a piece by its name, for another picture.
+
+## 📚 Library: sounds
+
+### find_sounds
+
+```python
+find_sounds(words: str, where: Literal['', 'game', 'made', 'online'] = '', wait: int = 0)
+```
+
+Sounds by what one hears, such as "old door creaks", of the game and made here; where="online": free ones from the internet, if the user likes none of these or prefers those.
+The page plays them, and the user takes one there: wait up to so many seconds for it, or go on and hear it later. What a line begins with is what make_sound,
+make_placeable, make_monster and edit_blueprint take. 14.2 is the second part of 14.
+
+### make_sound
+
+```python
+make_sound(what: str, sounds: list[str] | None = None, name: str = '', area: str = '', x: float | None = None, y: float | None = None, next_to: str = '', hak: str = 'my_things')
+```
+
+QUICKEST way to a sound in an area, from a sentence: "a waterfall, heard 30 m far, next to the mill", "crows now and then by day, everywhere", "whispers around the tomb at
+night, quietly, every 20 to 40 seconds", "a deep bell for scripts". What is not said gets what fits. sounds: from find_sounds, such as ["14.2", "as_an_crow1"], or .wav
+and .mp3 files; without them the best there is. area with x and y in meters, or next_to, also places it.
+
+The same name again changes it, also the placed ones, and only what is said: "quieter, heard 8 m far". How it goes: on and on, now and then, every 20 to 40 seconds, once or for
+scripts. When: by day, at night, at dawn, in the evening, from 20 to 5 o'clock. Where: everywhere, heard 30 m far, around something. How loud: loud, quietly, very quietly.
+Several sounds play in turn, by chance. One that ends is made into a loop for "on and on". Several sentences: one in each line, without sounds.
+For scripts: PlaySound("code") by a creature or a thing, or SoundObjectPlay(GetObjectByTag("TAG")) and SoundObjectStop for one that is placed.
+What creatures and placeables sound like: edit_blueprint with {"Sounds": "attack: 14, growl; death: 15"} or {"Sounds": "open: 14; close: creak"}.
+
+## 📚 Library: textures
+
+### find_textures
+
+```python
+find_textures(what: str = '', tileset: str | None = None, write: list[str] | None = None)
+```
+
+Find pictures of the game for your models by what they show: "dark oak planks", "rusty iron", "church window", "ivy"; also by file name, "ttr01_wood*". The
+answer has a numbered sheet of them, best first, their names, and how many meters one covers. In Blender call the material game:NAME, such as game:tcn01_wood05,
+and lay it at that scale: the make_ tools and build_into then use the game's own picture.
+
+tileset: only pictures that it uses, so that something new matches its houses; without what, those it uses most. write: names to get as .png files, to see
+them in Blender, too.
+
+### sharpen_textures
+
+```python
+sharpen_textures(what: list[str], hak: str | None = None, times: Literal[2, 4] = 4, largest: Literal[512, 1024, 2048] = 1024)
+```
+
+Make textures 2 or 4 times as large with an AI model, on the user's graphics card, only sharper. what: a model ("c_troll", "Ogre"), a picture, "wswls_*",
+"tileset:tcn01", "hak:my_things" (all you made there), or "all faces", "all armor", "all weapons" and so on. A long job stops after a minute and says how
+long the rest takes: tell the user, and call it again. Then add_haks([hak], on_top=True).
+
+Colors, pattern, seams and dye colors stay the same.
+what: also "pmh0_head001", "tcn01_roof01", "all monsters", "all placeables", "all tilesets".
+They go into your hak under the same names, so everything that uses them gets sharp, and the originals stay. Without hak: as .png, to paint on or to use in
+Blender. largest: pixels of a side. Look at the picture: old, new, and both from near.
+
+## 📚 Library: tilesets
+
+### change_tileset
+
+```python
+change_tileset(base: str, hak: str, add: list[Added] | None = None, hide: list[str] | None = None, code: str | None = None, title: str | None = None, pictures: dict[str, str | list[float]] | None = None)
+```
+
+Make a new tileset based on an existing one, or change an existing one, in a hak of your own; read guide('tilesets') and guide('change_tileset') first. add:
+buildings from other tilesets. hide: buildings to take out of the palette. pictures: a new look for the ground. With code (3 to 8 letters and digits) and title
+it becomes a new tileset, else the base gets the change, in this module only. Then add_haks([hak], on_top=True).
+
+add: [{"from": "village_green", "what": ["Cottage"], "ground": {"Floor": "Grass"}}]. pictures: {"ttr01_grass02": [1.3, 0.8, 0.4]} to tint it red, green, blue, or a
+picture file. code: such as "myr01". from is a hak made with make_tileset, an installed hak, or a tileset's code; without what it adds all; ground only if the base has no such ground.
+Buildings from the tile maker get the ground around them and the base's own roofs, plaster, brick, stone and wood, so that they look like its houses;
+"blend": false keeps their own look, and "blend": {"ztf10_m5": "ttr01_roof02", "ztf10_m1": null} decides for single pictures (the answer names them).
+If the base itself gets the change, its areas stay as they are and can use the new buildings.
+
+### study_places
+
+```python
+study_places(tileset: str, place: str | None = None, wide: int = 1, front: int = 0, behind: int = 0)
+```
+
+The difficult places of a tileset, to set a building into with build_into: in a cliff, against a castle or city wall, at or in the water, over a road or bridge.
+Without place: every kind it has. With place, such as "cliff", "Goodcastle", "Water beside Grass" or the number of a tile: its heights, its steep face or wall,
+and a .glb of it to model the building around in Blender.
+
+It also names the pictures there and of the tileset's houses, and shows how it looks. wide: so many tiles side by side; front, behind: rows of open ground
+before and after it.
+
+### build_into
+
+```python
+build_into(base: str, hak: str, name: str, place: str, model: str, wide: int = 1, front: int = 0, behind: int = 0, doors: list[Doorway] | None = None, at: tuple[float, float, float] = (0, 0, 0), turn: float = 0, foundation: bool | str = True, keep_all: bool = False, code: str | None = None, title: str | None = None, repair: bool = True)
+```
+
+Set a building into a difficult place of a tileset (cliff, castle wall, water) as a new building of it in your hak; first
+study_places, guide('tilesets') and guide('build_into'). model: a .glb modeled around the place, or a model of the game; at and turn (degrees) move it.
+place, wide, front, behind as in study_places. Then add_haks([hak], on_top=True), and
+where_fits and place like any building.
+
+Objects of the .glb with these names are help and not seen: "door..." a thin box where the game's door stands; "cut..." a box in which the rock, wall or
+ground is taken away; "walk_wood...", "walk_stone..." a floor, ramp or steps people walk on; "block..." where nobody gets through.
+Where the ground falls away under the walls a foundation goes down to it (foundation: false, or a picture's name). Faults of the model are repaired. The
+answer checks doors and paths. The same name again renews it. code and title: a new tileset, else the base gets it in this module only.
+The picture in the answer shows green where people can walk.
+
+### make_tileset
+
+```python
+make_tileset(design: dict[str, Any], files: dict[str, str] | None = None, repair: bool = True)
+```
+
+Make a new tileset from nothing with the tile maker, check it, and show it. Read guide('tilesets') and guide('make_tileset') first. design is its
+tileset.json; files: models and pictures to use, {"art/house.glb": "house.glb"}. Then use_tileset.
+
+What you leave out of design comes from a neutral starter, or from the tileset with the same prefix if you change one. Example: {"name": "Red Desert",
+"description": "Sand and ruins", "interior": false, "floorSurface": "Sand", "features": [{"name": "House", "strref": 63344, "size": [1, 1], "parts":
+[{"shape": "model", "file": "art/house.glb"}], "doors": [{"part": 0, "side": "S"}]}]}. Faults of the models are repaired, and materials called game:NAME
+work here, too.
+
+### use_tileset
+
+```python
+use_tileset(name: str)
+```
+
+Put a finished tileset into the open module: copies its .hak to the game's hak folder, adds it to the module, saves and checks. The
+toolset then builds the whole module again, which can take minutes. After that new_area can use it.
+
 <br>
 
 <div align="center">
 
-⬅️ [How it works](How-it-works)  ·  🏠 [Home](Home)  ·  [Status](Status) ➡️
+⬅️ [How it works](How-it-works)  ·  🏠 [Home](Home)  ·  [Quality](Quality) ➡️
 
 </div>

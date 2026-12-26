@@ -1,6 +1,6 @@
 <img src="images/header-Setup.svg" alt="Setup: Install it and connect it to Claude" width="100%">
 
-**On this page:** [By hand, or for Claude Desktop](#by-hand-or-for-claude-desktop) · [If the game isn't found](#if-the-game-isnt-found) · [Making your own tilesets](#making-your-own-tilesets) · [The original game's scripts, to search](#the-original-games-scripts-to-search) · [CEP and other custom content](#cep-and-other-custom-content)
+**On this page:** [By hand, or for Claude Desktop](#by-hand-or-for-claude-desktop) · [If the game isn't found](#if-the-game-isnt-found) · [Making your own tilesets](#making-your-own-tilesets) · [The preview page](#the-preview-page) · [Sharper textures](#sharper-textures) · [The original game's scripts, to search](#the-original-games-scripts-to-search) · [CEP and other custom content](#cep-and-other-custom-content)
 
 ---
 
@@ -30,10 +30,22 @@ Settings > Developer > Edit Config, then restart it:
 ```
 
 ## If the game isn't found
-Documents in OneDrive is handled. Otherwise set these as Windows environment variables, or in an `env` block beside `args`:
+It looks where Steam, GOG or Beamdog told Windows they put it, on any drive, then in the usual places. Documents in OneDrive is handled. If that doesn't help, `setup.cmd` asks you. If the free program
+[Everything](https://www.voidtools.com) runs and its command line tool [`es.exe`](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/submodules) is there, you can also let it look.
 
-- `NWN_ROOT`: the install folder
-- `NWN_HOME`: usually `Documents\Neverwinter Nights`
+You can write the folders into `settings.txt` yourself, beside `setup.cmd`:
+
+```text
+game folder: D:\Games\Neverwinter Nights
+user folder: E:\Documents\Neverwinter Nights
+```
+
+The first one holds `bin` and `data`, the second one `modules` and `hak`. Only you can set them, the agent can't.
+
+Or set these as Windows environment variables, or in an `env` block beside `args`. They come before everything else:
+
+- `NWN_ROOT`: the game folder
+- `NWN_HOME`: the user folder
 - `AURORA_TOOLSET`: full path of `nwtoolset.exe`
 
 In the toolset's options, keep the built-in script editor.
@@ -48,9 +60,16 @@ Optional. The [tile maker](https://github.com/2cwldys/aurora-toolset-mcp/tree/ma
 
 Then ask: `Make a tileset of a desert town with two houses and a well, and add it to this module.`
 
+## The preview page
+Nothing to do. If [Node.js](https://nodejs.org) 18 or later is there, the page runs on it, otherwise on the Python of this folder. Both do the same.
+Any browser of the last years shows it.
+
+## Sharper textures
+Optional: run `upscaler\setup.cmd` once. It downloads about 90 MB into its own folder. On Linux: `upscaler/setup.sh`. More: [upscaler](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/upscaler).
+
 ## The original game's scripts, to search
 Optional, for scripters: `git submodule update --init --depth 1 submodules/NWNEEGameData submodules/nwscript_utility_scripts`.
-The agent can then look up how the original game does something. More, and whose work it is: [submodules](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/submodules).
+The agent can then look up how the original game does something. For a server with NWNX: `submodules/nwnx`. More, and whose work it is: [submodules](https://github.com/2cwldys/aurora-toolset-mcp/tree/main/submodules).
 
 ## CEP and other custom content
 Download and extract it yourself, then ask:

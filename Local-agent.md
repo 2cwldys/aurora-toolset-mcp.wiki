@@ -1,6 +1,6 @@
 <img src="images/header-Local-agent.svg" alt="The local agent: A model on your own computer, without a usage limit" width="100%">
 
-**On this page:** [Install](#install) · [Talk to it](#talk-to-it) · [What it remembers](#what-it-remembers) · [Limits](#limits)
+**On this page:** [Install](#install) · [The window](#the-window) · [Talk to it](#talk-to-it) · [As a helper for Claude](#as-a-helper-for-claude) · [What it remembers](#what-it-remembers) · [Limits](#limits)
 
 ---
 
@@ -11,11 +11,11 @@ account and no usage limit. It is a smaller model than Claude, so give it smalle
 > The two smaller models have built in the real toolset here. They were tried on short jobs, not on whole modules.
 
 ## Install
-Everything about it is in the folder `local_agent`.
+1. Run `window.cmd` in the project folder.
+2. The first time it looks at your graphics card, advises a model and asks once. Then it downloads it. You can stop that: next time it goes on where it stopped.
+3. Say what you want.
 
-1. Run `install_agent.cmd` there. It looks at your graphics card, advises a model and asks once. If the download is interrupted, run it
-   again: it goes on where it stopped.
-2. Run `agent.cmd`.
+Do you prefer a console? In the folder `local_agent`, `install_agent.cmd` gets the model and `agent.cmd` is the same talk.
 
 **It is self-contained.** It gets [Ollama](https://ollama.com), the program that runs the model, as a private copy. Ollama (1.8 GB
 to download) and the model go into `local_agent\ollama`. Nothing is installed into Windows, and Ollama only runs
@@ -45,8 +45,28 @@ change an area setting and place an object next to something.
 | `gemma4:12b-it-qat` | Wrote a call that could not be read; several detours |
 | `gemma4:26b-a4b-it-qat` | Too large for 16 GB: not loaded after almost three minutes |
 
+**People and things from a sentence:** `qwen3.5:4b` got these five wishes at once and did all of them right, in 214 seconds: open a module; a red skinned tiefling blackguard
+in black armor with a purplish red glowing axe at a certain spot; two dwarf guards with red beards and red cloaks next to him; white hair for the tiefling; a big oak
+table with four chairs around it.
+
 With less memory it still runs, but slowly. NVIDIA cards are recognized, and AMD Radeon RX and Pro cards too, though AMD is untried.
-Change the size with `agent.cmd --setup`.
+Change the size with a click on the model's name in the window, or with `agent.cmd --setup`.
+
+## The window
+`window.cmd` opens the local agent in a window of its own: your talk with it, and beside it the living preview.
+
+- **Questions are buttons.** "Shall I make it as the preview shows it?" has a yes and a no, and you can write what should be different instead.
+- **You see what it does.** Each step stands there with its time. A click on it shows what the tool answered. When a wish is done, its steps become one line.
+- **At the left** are your wishes in this talk, what you said about your whole world, your modules, earlier talks to go on with, and your own scripts. A click opens a module, or takes a line about your world so that you can say it in another way.
+- **At the top** you see the open module, the model, and how full the memory of your graphics card is. A click on the model lets you choose another one.
+- **Write at any time.** Esc stops it. Closing the window stops it, too, and ends the model.
+
+**Make it a program.** At first the window is one of Edge or Chrome, without their bars. A click at the lower left gets [Electron](https://www.electronjs.org), 159 MB, once.
+Then the window is a program of its own: it needs no browser, and its button in the taskbar lights up when a question waits for you or a wish is done.
+Electron goes into the folder `window/electron`. Nothing is installed into Windows, and deleting that folder brings the browser back.
+
+Only your computer reaches this page: it has a port of its own and a secret in its address, and loads nothing from the internet. The program can't even show another page.
+On Linux: `linux/aurora.sh window` opens it in your browser.
 
 ## Talk to it
 Type what you want, as you would to Claude. It shows each step while it works.
@@ -64,12 +84,31 @@ Type what you want, as you would to Claude. It shows each step while it works.
 not begun, and plans anew with what you said. When it thinks it is finished, the program compares your wishes with the steps that
 really ran, and sends it back for what is missing.
 
+**If the model makes a slip, you won't notice.** Small models sometimes write a step with a word missing, and Ollama then refuses the whole answer. The agent reads from the model's own
+words what it meant, and goes on. If nobody can read it, the model writes it again. What you asked for is never dropped.
+
+**A window of the toolset that asks something stops nothing.** The program puts the question to the model at once, by itself and with the window's own buttons as the only answers, presses the button and lets the job
+go on. If something could be deleted or overwritten, it asks you.
+
+**It looks at its own work.** When a new place is all shown, the program takes two pictures of it through the previewer: what a player sees who comes in, and the middle of what goes on there. The model compares them
+with your wish and mends at most three things, before you are asked. Nothing opens for that. With `AURORA_LOOK=off` in the environment it doesn't look.
+
+**It can use everything that Claude can.** About 30 tools are always in front of it, so a small model isn't buried in them. The others open by themselves when your words or an answer need them.
+
 **A slow model waits while you type,** so it doesn't build on what you are about to change. After 20 seconds without a key it goes on.
 A quick one, under 4 seconds an answer, just keeps working.
+
+**See it first:** what is new appears in your browser before anything is made, all of your wish together. Then the program asks once: "Shall I make it as the preview shows it?" Say yes, there or here,
+and it is made. Say what should be different, and only that changes. "Forget it" drops it. Without your yes nothing is made, whatever the model believes. Put numbered tags on the page and say "make my 2nd tag darker": it knows what you mean. More in
+[Using it](Using-it#see-it-before-it-is-made).
 
 **Fast mode:** say "quickly", "fast mode" or "autopilot" in your request, or type `/fast` before it. The program itself listens for these words, so it works
 with every model. In one try the 4B opened a module, raised a hill, led a road up to it and placed two things in 27 seconds, against 44 at the
 normal pace. The model thinks as long as before; only the toolset gets quicker.
+What the model asks for in one answer is done together then, with one import and one save ([Speed](Speed)).
+
+**Mobile mode:** say "I'm on my phone" or "mobile mode", and "I'm back" later. The program hears that, too. After each change the window says where the picture of it is, in `workspace\phone`.
+It sends nothing anywhere. Did you set tags on the page for the phone? Press "Copy for the chat" there and paste the line here: the program reads it, and the model hears what each tag stands on. More in [Using it](Using-it#mobile-mode).
 
 **It saves often:** after each job, and by itself every two minutes between steps.
 
@@ -89,6 +128,10 @@ After a stop, just type how to go on.
 **Leave its window open.** The model is loaded once, when you start it, and stays in the graphics card's memory until you type `/quit`.
 On an RTX 5060 Ti the start takes about 15 seconds, and each step then about one second plus the time the toolset needs.
 
+## As a helper for Claude
+The same model can do small jobs for Claude, without credits: guests for a tavern, furniture, names, ideas, searches. It is off until you say so. More in [Using it](Using-it#claude-and-your-local-model-together).
+If your local agent is open at the same time, both use one model, so your graphics card holds it only once.
+
 ## What it remembers
 - **Its talks** are saved in `aurora_mcp\agent_data\talks`, without pictures.
 - **A long talk doesn't end.** When it gets too long for the model, the older half becomes a short summary.
@@ -98,11 +141,14 @@ It cleans up after itself: the last 10 talks are kept, for at most 30 days.
 
 ## Limits
 - It asks you before it closes the toolset, installs custom content or replaces your own module ([`dont_ask.txt`](Safety) turns only the last one off). It can never use your real mouse.
-- The server and the model run on this computer, and nothing is sent elsewhere. Only the install needs the internet.
+- It asks you before it opens a file outside of its own folders, and you answer with a number: 1 only now, 2 always this folder, 3 no. The model can't
+  answer that itself. More in [Safety](Safety).
+- The server and the model run on this computer, and nothing is sent elsewhere. Only the install needs the internet, and [free sounds](Using-it#sounds) or [a question that nothing here answers](Using-it#when-it-is-stuck): then
+  you are asked first.
 - Running a model and the game together may be too much for one graphics card.
 
 Settings, as environment variables: `AURORA_MODEL` (another model) and `AURORA_OLLAMA`. Set the second to `http://127.0.0.1:11434` to
-use an Ollama you installed yourself, with its models, instead of the private copy.
+use an Ollama you installed yourself, with its models, instead of the private copy. `AURORA_OLLAMA_HOME` is the folder of the private copy, if it shall lie on another drive.
 
 <br>
 

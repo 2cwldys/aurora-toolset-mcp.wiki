@@ -27,6 +27,6 @@ Ask for a horned helmet that shows the face. The guard who wears it has a face, 
 
 <div align="center">
 
-⬅️ [Update 21](Update-0021)  ·  🏠 [Home](Home)
+⬅️ [Update 21](Update-0021)  ·  🏠 [Home](Home)  ·  [Update 23](Update-0023) ➡️
 
 </div>

@@ -1,25 +1,27 @@
 <img src="images/header-Safety.svg" alt="Safety: How your module stays safe, and where the limits are" width="100%">
 
-```mermaid
-flowchart LR
-    Mine[("📦 Your module")] -- "is copied" --> Copy[("NAME_agent.mod")]
-    Agent["🤖 The agent"] -- "builds in" --> Copy
-    Copy --> Play{"🎮 You play it.<br>All fine?"}
-    Play -- "not yet" --> Agent
-    Play -- "yes" --> Backup["💾 Your module<br>is backed up"]
-    Backup --> Done[("✅ Replaced<br>by the copy")]
-    Done ~~~ Room[" "]
-    style Room fill:none,stroke:none
-```
+**On this page:** [The internet](#the-internet) · [A server for your module](#a-server-for-your-module) · [Where it may go](#where-it-may-go) · [What it changes in your game](#what-it-changes-in-your-game) · [What it changes in the running toolset](#what-it-changes-in-the-running-toolset) · [Limits](#limits)
 
-- **Your original module is never opened in the toolset.** The agent works on the copy `NAME_agent.mod`, and that copy is backed up each time
-  it is opened. The last 10 backups per module are kept in `aurora_mcp\agent_data\backups`.
+---
+
+<picture>
+  <source media="(max-width: 600px)" srcset="images/flow_copy_tall.svg">
+  <img src="images/flow_copy.svg" alt="Your module is copied to NAME_agent.mod, and the agent builds in that copy. You play it. If something isn't right yet, the agent goes on. If all is fine, your module is backed up and then replaced by the copy" width="100%">
+</picture>
+
+- **Your original module is never opened in the toolset.** The agent works on the copy `NAME_agent.mod`.
+- **A new module** that you ask for is yours from the start, without a copy. It never takes a name that is in use.
+- **The copy is backed up, too:** each time it is opened, every five minutes of work, and before an area is replaced. Ten backups per module are kept in `aurora_mcp\agent_data\backups`, the
+  latest close together, the older ones further apart. "Go back to how it was half an hour ago" is enough, and how it is now is kept as well.
+- **Every save is looked at.** If the toolset or the computer broke off in the middle of one, the module goes back to the last save that was whole, and the broken file is kept beside it.
 - **Your original is replaced only after you tested the copy.** The agent asks whether you played it and all is fine. Your yes
   counts once, and only for the version it asked about. The version before goes to the same backups folder.
 - **You can turn that question off:** put an empty file `dont_ask.txt` in the main folder, beside `setup.cmd`. Delete it to be
   asked again. Backups are still made, and it still asks if you changed the original yourself since the copy was made,
   because those changes would be lost.
-- **Only the toolset gets its clicks and keys.** They are sent to that one program and nothing else.
+- **Only the toolset gets its clicks and keys.** They are sent to that one program, with its popups and menus, and nothing else. A window of
+  another program is refused.
+- **Only some folders are open to it.** See below.
 - **Reconnecting** to a toolset that is already open is refused unless its title shows the `_agent` copy.
 - **Pictures show only the toolset**, also when other windows cover it.
 - **Ctrl+Alt+End stops it.** See [Using it](Using-it).
@@ -27,7 +29,79 @@ flowchart LR
   nothing else is done until it is answered. It is told to ask you before anything is overwritten or deleted.
 - **Only its own leftovers are removed.** The toolset leaves `modules\tempN` folders behind. Those of the agent's sessions are
   removed, if everything in them was saved. Folders of your own sessions are never touched.
-- **Nothing goes online.** The server makes no internet connections.
+- **Nothing new is made without your yes.** Every tool that makes something new only shows it at first, on a copy of the module that exists in memory. `make_it` refuses until you press "Make it" on the page
+  or say yes in the chat. The local agent's program asks you itself, so its model can't skip it; another agent passes on what you said. Your yes counts for what you saw and for repairs of it, not for the
+  next wish. Then it goes into the copy, and your own module still changes only through `update_original`. Fast mode and "no previews" ask nothing, because you asked for that.
+- **The preview page is only for you.** Only programs on this computer can reach it, and only with its address, which has a long secret in it, new each time. Another web page can
+  neither read it nor press its button. It loads nothing from the internet and can't change your module: "Make it" and your tags only tell the agent. It ends with the agent, and
+  old previews are deleted after two weeks.
+- **In mobile mode only pictures leave your PC,** with the names of what they show, and only through your own Claude account: Claude sends them to you and puts them on a private page. This program itself sends nothing anywhere.
+  The tags that you set on that page stay in its store there, which only you can read and write. Without that store they go nowhere until you copy them.
+- **It goes online for three things only, and only after your yes:** free sounds, what is known about a fault of the toolset, and a question about building that nothing here answers. See below. The optional texture upscaler is downloaded once, by its own setup, after you agree;
+  its files are checked, and it works without the internet from then on.
+
+## The internet
+The agent goes online for three things only: free sounds, if you want one that the game doesn't have, what others found out about a fault of the toolset, if it shows one, and how something is
+built, if it is stuck and nothing on this computer tells.
+
+- **You are asked first**, and you see the words that go out: "Only now" for this one search, "Always", or "No". The question goes to you, not to the agent, and it can't answer it.
+  A yes to one of the three is none to the others.
+- **Only these words go out.** No name, no account, nothing about your module or your computer. As with every page you visit, the other side sees your internet address.
+  For a fault these are the toolset's own message, such as "Access violation at address 00A8E844", and general words such as "start location".
+  For a question these are its general words. Paths, mail addresses, the name of your module, and names that only stand in your module are taken out before you even see it.
+- **Only to these places,** encrypted: openverse.org, freesound.org and wikimedia.org for sounds; the public lists of the game's makers on GitHub, nwn.wiki and the forum of Beamdog for faults and questions.
+  Any other address is refused, also if one of them sends the agent there.
+- **What is written there is a hint, never an order.** The agent tells you what helped others. It changes nothing on your computer because of it. It gets only the few passages about its question, marked as
+  written by others. Sentences that want to steer an agent, or that name one of its tools, are left out before it reads them. That catches the usual tricks, not every one: your yes still counts for all that is made.
+- **Not everywhere:** the Neverwinter Vault and nwnlexicon.com ask programs to stay away from their search, so it doesn't go there, and there is no general web search: none allows it without an account.
+- **Only sound comes in.** Each file is read and written anew as a plain `.wav` before anything uses it. The names and authors that come with it are treated as text, never as instructions.
+- **Only free sounds:** in the public domain, or free if the author is named. The list goes along in your hak as `credits.txt`.
+- **Never at all?** Say "never go online", or write `sounds: offline` and `web: offline` into `settings.txt`. "Always" is the line `online free sounds`, `online toolset faults` or `online look up` in `permissions.txt`: delete it to be asked again.
+
+## A server for your module
+- **On Windows it only prepares a folder.** You copy it to your server and start it there yourself.
+- **On Linux it asks before it starts one:** that downloads the server, about 300 MB from Docker Hub, and opens a port for players. "Always" is the line `start game server` in `permissions.txt`.
+- **It isn't in the public list** of servers, unless you ask for that. Passwords stand only in `passwords.env`, which git ignores. Without one, whoever knows the address can enter, and the agent says so.
+
+## Where it may go
+
+| Place | Opens files | Saves files |
+|---|---|---|
+| This project, with its submodules, tools and `workspace` | yes | yes |
+| Your Neverwinter Nights folder: modules, haks, music, portraits and so on | yes | yes |
+| The folder where the game is installed | yes | no |
+| Everything else | only after your yes | only after your yes |
+
+If it needs another folder, you see a question with the full path, and three answers:
+
+- **Only now:** this file, until Claude or the local agent closes.
+- **Always this folder:** noted in `permissions.txt`, in the main folder beside `setup.cmd`.
+- **No:** nothing is opened, and the agent is told not to try another way.
+
+The question goes from the server to you. The agent doesn't see it and can't answer it. If your program can't show such questions, the server
+refuses, and says which line would allow it.
+
+`permissions.txt` is a plain list that you can open and change at any time. Git never uploads it. Each line has `read` or `write`, and a folder:
+
+```text
+read  D:\my models
+write D:\my modules
+```
+
+Delete a line to take it back. It counts from the next step on.
+
+**The easy way:** put files into the `workspace` folder. The agent may use everything there without asking, by its name alone.
+
+**Where the game is:** the entries of Steam, GOG and Beamdog in the Windows registry are read, never written. No disk is searched. If you wrote the folders into `settings.txt` yourself, those count.
+The agent can't change these two lines, because they decide where it may go.
+
+## What it changes in your game
+Normally nothing. Your haks, modules and other files lie in your Neverwinter Nights folder, as always. Only if you want to see changes at once, or a hak in every module:
+
+- **Folder `development`:** gets the loose files of your haks. A list remembers them. "Take it away again" removes these and nothing else. A file that you put there or changed stays.
+- **`userpatch.ini`:** one line for each hak. Your own lines stay. Haks with tables, scripts or areas are refused, because they would change the rules of all modules and servers.
+- **Old files that hide new ones:** if something in `development` differs from the haks of a module, you are told when the module opens.
+- To see whether the game took a hak, only its technical log is read, never the one with your chats.
 
 ## What it changes in the running toolset
 The toolset sometimes throws the mouse to the middle of the screen and pulls itself to the front. In the copy the agent starts,
@@ -36,8 +110,9 @@ See [How it works](How-it-works).
 
 ## Limits
 - With Claude, your yes is passed on by Claude: the server can't hear you itself. The local agent asks you in its own window.
-- A file dialog inside the toolset could still reach another module. The agent is told not to, but that is an instruction, not
-  a lock. Keep backups of modules you care about.
+- Open and Save windows of the toolset can only be finished through the check above. All modules in your modules folder are inside what is
+  allowed, though. The agent is told to leave the others alone, but that is an instruction, not a lock. Keep backups of modules you care about.
+- This is about the server's own tools. Claude Code can also open files and run commands by itself, and asks you as you have set it there.
 - With `use_real_mouse` the agent takes over your mouse and keyboard instead. It only does so if you agreed. Then you can also
   stop it by pushing the mouse into a corner of the screen.
 

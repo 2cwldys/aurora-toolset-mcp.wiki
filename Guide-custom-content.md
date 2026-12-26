@@ -19,8 +19,12 @@ A module uses .hak files (models, tilesets, 2da tables) and at most one custom .
 - Don't remove a hak that the module still uses. Missing content can crash the toolset or the game.
 - Two packs that change the same 2da need a merge hak: adding both is not enough. `look_in_hak` shows such fights, guide `haks` how to solve them.
 - A pack that can't be found in the dropdown is usually in the wrong folder.
+- Giving a module with such packs to others: `make_release` with `leave_out`, so that players get them from their makers (guide module).
 
 ## Export and import (.erf)
+`make_hak("mill.erf", files=["Old Mill", "bob"])` writes areas, people, things and scripts of the open module, by name, with all of the module that belongs to them: blueprints, talks, scripts.
+`install_custom_content("mill.erf", into_module=True)` brings them into another one, shown first; what is there already stays, and what only has the same name comes under a free one.
+Straight out of a module, without an .erf: `store("add", "Chapter1")`, then `store("take", "Chapter1 > Old Mill")`. In the toolset's own windows:
 1. Where should it go? If the person named a folder or a file name, that is what counts. If not, use the folder the window
    shows (normally `Documents/Neverwinter Nights/erf`) and tell them. Never guess a different one.
 2. Export: `choose_menu("fileexport")`, `press_button("Add Resources...")`, set the field "Resources of Type",
@@ -36,6 +40,6 @@ A module uses .hak files (models, tilesets, 2da tables) and at most one custom .
 
 <div align="center">
 
-⬅️ [New models](Guide-models)  ·  🏠 [Home](Home)  ·  [Placing objects](Guide-objects) ➡️
+⬅️ [New models](Guide-models)  ·  🏠 [Home](Home)  ·  [Areas for a level](Guide-levels) ➡️
 
 </div>

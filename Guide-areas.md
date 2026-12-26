@@ -1,8 +1,8 @@
-<img src="images/header-Guide-areas.svg" alt="Areas: New areas, doors, triggers, waypoints and sounds" width="100%">
+<img src="images/header-Guide-areas.svg" alt="Areas: New and larger areas, doors, triggers and waypoints" width="100%">
 
 <div align="center">
 
-<img src="images/buildings.gif" alt="A new 10 by 7 area; an inn is turned on the brush and placed, a barn, a farm, a house and a well follow; the inn gets a door, an interior and a link between both doors" width="640">
+<img src="images/larger.jpg" alt="The same village and streams twice. Before: 12 x 12 tiles. After: 18 x 18 tiles, where an orange line marks the old ground, and roads, streams, a lake, cliffs and woods lead on from it to the new border" width="640">
 
 </div>
 
@@ -10,14 +10,19 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-**On this page:** [New area](#new-area) · [Area Properties](#area-properties-edit--area-properties) · [Changing areas](#changing-areas) · [Doors and building pairs](#doors-and-building-pairs) · [Triggers and traps](#triggers-and-traps) · [Waypoints and patrols](#waypoints-and-patrols) · [Sounds and ambience](#sounds-and-ambience) · [Start location](#start-location)
+**On this page:** [New area](#new-area) · [Area Properties](#area-properties-edit--area-properties) · [Larger or smaller](#larger-or-smaller) · [Changing areas](#changing-areas) · [Doors and building pairs](#doors-and-building-pairs) · [Triggers and traps](#triggers-and-traps) · [Waypoints and patrols](#waypoints-and-patrols) · [Sounds and ambience](#sounds-and-ambience) · [Start location](#start-location)
 
 ---
 
 ## New area
 Size: use what the user asked for, in tiles of 10 m, 2-32 each way; width and height need not be equal. If they gave meters, divide
-by 10. If they gave none, choose by purpose and tell them: 4x4 to 8x8 for interiors, 8x8 to 16x16 for exteriors. Large areas
-and many objects cost performance.
+by 10. If they gave none, leave width and height out: they come by themselves, as large as the rooms need. The same for tileset: "Castle Dining Hall", "Village Inn" or
+"Forest Cave" as the name, or words in rooms and mood, are enough. Large areas and many objects cost performance.
+The first area of a module also gets the start location, where somebody can stand.
+**A cave, dungeon, castle or house, or what lies behind a door:** `new_area` with `rooms`, `mood` and `inside_of` makes all of it from words, with light, sounds, furniture, doors and link (guides `caves` and `rooms`).
+**Outdoors, quickest: plan it, look, build it.** `preview(area="Goblin Camp", tileset="Rural", size=[8, 8], steps=[...], things=[...])` lays out the whole area by the rules of the toolset, with `steps` as in
+`shape_terrain` and `things` as in `place`, and shows it in the user's browser. It says what is not possible where. Go on with `number` and only what is new until the user likes it, then
+`make_it()` builds it in one go. The looks of single ground tiles, such as where a tree stands, are dealt anew by the toolset. By hand:
 1. `choose_menu` "area wizard": type the name, `choose_item` the tileset (Next stays grey until then), Next, `set_field` Width and Height, Next.
 2. On the last page tick "Launch Area Properties Dialog" (xbLaunchAreaDialog) to set the properties below at once, Finish.
 3. `save_module`, then `fit_view`. The file name and tag are made from the name. The tileset can't be changed later.
@@ -43,8 +48,20 @@ Night areas and dungeons need light: per tile lights (Tile_MainLight1/2, source 
 Avoid area heartbeat scripts. Note old values before changing them.
 Lights of one tile: `press_button` "Select Terrain", right-click the tile > Tile Properties, `set_field` a light. It has 32 fixed
 colors; a wrong one gives an error that lists them.
-Size of an existing area: open it, `choose_menu` "resize", `set_field` Rows (height) and Columns (width), OK, `save_module`, `fit_view` again.
-The southwest corner stays. Making it smaller cuts off the north and east with all that stands there: say so first.
+
+## Larger or smaller
+`set_properties("Millbrook", {"Size": "20 x 16"})` makes a finished area larger with all that is in it, in about ten seconds. The old ground stays as it is, tile by tile with its lights; every
+object keeps its place on it, with outlines and spawn points; name, tag, properties, scripts, links and variables stay, for it is the same area. The new ground goes on from the old edge:
+hills run out, roads, streams and walls lead on to the new border, woods and water end after a bit.
+- **Where the new ground comes:** "20 x 16" leaves the old ground in the southwest. "20 x 16, the old ground in the middle" (or northeast, west, ...), "4 more in the west, 2 in the north", "3 around".
+  If the user says where they need room ("for a harbor in the east"), the new ground belongs there.
+- **All in one call:** `shape_terrain("Millbrook", [{"do": "size", "what": "6 more in the east"}, {"do": "paint", "what": "Water", "box": [...]}])`. The later steps count in tiles of the new size.
+  `plan_only=True` shows it as a picture before.
+- **It moved?** New ground in the west or south moves the old one, and the answer says by how many meters. Objects go along. Scripts with fixed positions don't: the answer lists them, so change these.
+- **Smaller:** what would lie outside is named, and nothing is done. Ask the user, then say "8 x 8, drop what lies outside". A building that the new border would cut through has to go first.
+- The most is 32 x 32. Larger than that: a second area with a transition (guide transitions).
+- What was before lies in the backups: `open_module(back_to="last")` or a time.
+- Not by hand with "resize" in the toolset's menu: it knows only north and east, leaves the new tiles bare, and drops what stands outside without a word.
 
 ## Changing areas
 `fit_view` with the area's name opens it or brings it to the front, also if it takes a while to load. `click_world` works only in the
@@ -55,7 +72,7 @@ Too dark to see? The toolbar's "tbUseAreaLighting" switches to plain light. It c
 Doors snap only to a tile's door slot. A slot either forces the tile's own door look or takes generic doors.
 Properties tabs: Basic, Lock (Key Tag, Open/Close Lock DC, Locked, Key required, relockable, remove key), Trap, Area Transition,
 Events, Advanced, Description. Saved in `"Door List"`: Tag, LinkedTo, LinkedToFlags (1 door, 2 waypoint), Locked, KeyName.
-Building with an interior, tried on the real toolset:
+Building with an interior: `new_area(NAME, inside_of="AREA > House")` does all of it. By hand, tried on the real toolset:
 1. Exterior: `fit_view`, palette Features or Groups > a house, `click_world` mode "tile". Interior: Groups > "Home Lower 1 2x2" or such;
    the tile you click becomes the group's southwest one (unturned). `save_module`.
 2. `list_door_slots` for both areas. An interior can have slots for inner doors and stairs too: take the one in the outer wall.
@@ -83,14 +100,15 @@ The default spawn script reads these, using the CREATURE'S tag (waypoint tags ma
 - NW_STOP, NW_HOME, NW_TAVERN, NW_SHOP waypoints affect ambient animation wandering.
 
 ## Sounds and ambience
-Area-wide ambient and music come from the Audio tab. Choosing an ambient can auto-place some sound objects (GeneratedType 1),
+`make_sound("crows now and then by day", area=...)` does it in one call, guide sounds tells all about it. By hand: area-wide ambient and music come from the Audio tab. Choosing an ambient can auto-place some sound objects (GeneratedType 1),
 which are removed when you change it. Placed sounds (`"SoundList"`): Positioning: everywhere, specific position, or random
 position; min/max distance; elevation. Advanced: Active, when (Always/Day/Night/hours), looping/repeat/once, order, interval,
 volume and pitch variation. Fields: Active, Positional, Looping, Continuous, Times (0 hours, 1 day, 2 night, 3 always), Volume,
 MinDistance, MaxDistance, Interval (ms), Sounds. Keep radii from overlapping too much.
 
 ## Start location
-In the right palette use the Paint Start Location button (beside Terrain) and click walkable ground. One per module:
+`set_properties("module", {"Start": "Millbrook at the Well, facing south"})`. It takes the nearest ground where somebody can stand. By hand: in the right palette the
+button Paint Start Location (beside Terrain), then click walkable ground. After that don't close that area any more: the toolset breaks (guide pitfalls). One per module:
 Mod_Entry_Area, Mod_Entry_X/Y/Z, Mod_Entry_Dir_X/Y in module.ifo. The toolset refuses to save if it is not walkable.
 
 Sources:
@@ -104,6 +122,6 @@ Sources:
 
 <div align="center">
 
-🏠 [Home](Home)  ·  [Terrain](Guide-terrain) ➡️
+🏠 [Home](Home)  ·  [One world, one look](Guide-world) ➡️
 
 </div>

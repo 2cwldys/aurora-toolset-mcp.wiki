@@ -1,0 +1,102 @@
+<img src="images/header-Guide-life.svg" alt="People with something to do: Kings on thrones, guards at doors, a jester who dances, and doors that lead nowhere" width="100%">
+
+> [!NOTE]
+> The agent reads this page by itself before such a job, so you don't have to.
+> It shows what you can ask for, and how to do the same by hand.
+
+**On this page:** [What can be said](#what-can-be-said) · [How they react](#how-they-react) · [What it writes, and how to change it](#what-it-writes-and-how-to-change-it) · [Doors that lead nowhere](#doors-that-lead-nowhere) · [What only the game shows](#what-only-the-game-shows)
+
+---
+
+<!-- wiki: 🎭 | People with something to do | Kings on thrones, guards at doors, a jester who dances, and doors that lead nowhere | Who lives there -->
+# People with something to do
+**One call:** `make_person` with the user's own words. Each line is somebody, with looks, place and what they do:
+```
+make_person("""a king with a golden crown who sits on the throne
+the queen
+four noble guests who sit at the table and talk with each other
+two guards in plate at the door
+a jester who dances
+a maid who sweeps between the table and the fireplace, at night sleeps in the bedroom""", area="royal_hall")
+```
+Everybody gets a place that makes sense in the room as it stands: a seat of their own, both sides of the door, behind the bar, at the forge, in a free corner. Nobody stands in a doorway or in a table.
+They keep a natural distance, unless you say "crowded together". The answer names each place, and with "NOT as said" what didn't work: tell the user. Then `look` or `preview`.
+
+## What can be said
+- **Do:** sit, stand guard, patrol, dance, talk, drink, work, sweep, pray, worship, read, play music, beg, cheer, laugh, sway (whoever is drunk), rest on the floor, sleep, stand.
+- **Where:** "on the throne", "at the head of the table", "at the bar", "at the door", "in the corner", "around the campfire", "next to the well", "between the table and the fireplace", or the name of anything that stands there. **In a room:** "in the last chamber", "in each cell", "in the kitchen", "in room 3".
+- **Walk:** "patrols the hall", "walks from the gate to the well and the inn", "patrols from the first chamber to the last", "patrols the whole keep". It makes waypoints WP_TAG_01, WP_TAG_02 ... Move them in the toolset to change the way. All stations are in one area.
+- **Day and night:** "stands at the forge by day, at night sleeps in the inn". The inn may be another area, if its name says so. Both must be linked, for they walk there.
+- **Say:** "*laughs*", "*bows*" between stars are shown and done. People of a group talk with each other in turn, with lines that fit their trade.
+- **Answer a player:** the line "everybody has something to say" (or "do their dialogue") gives a short line to all in the area who have no conversation, by what they are, and not the same to all of a kind. Behind somebody ("two guards who talk to the player") it is for the people of this call only. A real conversation: `write_conversation`.
+- **Nothing said?** With an area but no spot, a trade gets what is usual: a king the throne, a guard the door, an innkeeper the bar, a smith the forge.
+- **Somebody who is there already:** "the king sits on the throne", or name="King" and who="sits on the throne". What an earlier call made for them is cleared away.
+- **Players can sit, too:** the line "players can sit on the chairs" makes up to 60 of them usable.
+
+## How they react
+Also in a line of `make_person`, for somebody new or somebody who is there. Take the user's sentences as they are:
+```
+make_person("""The guard greets dwarves with 'Well met, cousin!', and women with 'My lady.'
+The baker remembers the player: the second time she says 'You again!'
+If somebody draws a weapon in the hall, the guards say 'Put that away!', and after ten seconds they attack.
+The baker runs away and calls the guards when she is attacked or somebody steals.
+The dog follows whoever feeds it
+When it rains they go inside
+At noon they all come to the long table
+The shop is open from eight to six""", area="market_hall")
+```
+"The guards" are those who stand there, or those of a line before; "they all" is everybody in the area. More reactions of the same people are added, one with the same beginning takes the place of the old one.
+- **When:** somebody comes near, leaves, comes back, draws a weapon, attacks, steals, casts a spell on them, feeds them; it rains; they die; at an hour.
+- **Whom:** race, class, "women", "evil", "of level 10 or more", "with a red cloak on", "with a letter", "members of the thieves guild", "thieves", "the king" (somebody who is there), everybody else.
+- **What then:** say something, *bow*, salute, attack (after some seconds), call the guards, run away, follow, stop following.
+- **Remember:** until the game is closed, or "for ever" in the campaign database `au_react`. No player name and no key is kept.
+- **Follow and lead:** "the squire follows the knight", "the old man leads the player to the crypt and waits when they fall behind". An area behind a door is found by its name.
+- **Shop:** outside its hours the trader says so and opens no store. At night they go home if an area is called "The Baker's House".
+- **Take away:** "the guard no longer greets dwarves", "the guard no longer reacts to anything".
+
+"Not used" and "NOT as said" name what wasn't understood or isn't there, such as no store beside the trader: tell the user.
+
+| Variable | Meaning |
+|---|---|
+| AU_REACT_1, AU_REACT_2 ..., AU_REACTS | "WHEN WHO \| what \| what", and how many: `sees dwarf \| Well met!`, `weapon \| Put that away! \| -> attacks after 10`, `attacked or robbed \| -> calls guard \| -> runs away`. The first that fits is done |
+| AU_KEEP | 1: remembers for ever |
+| AU_OPEN, AU_CLOSED, AU_SHOP | hours such as 8-18, what is said outside of them, the tag of the store |
+| AU_HOURS_1, AU_DO_H1, AU_AT_H1 | from 12-14, what it does then, and where. AU_DO_R, AU_AT_R: while it rains |
+| AU_FOOD | words of which one is in the name of what it eats |
+
+The script `au_react` stands only in the events that are needed. A script of the user that stood there runs first and is kept in AU_NEXT_SEES, AU_NEXT_ATTACKED and so on.
+- **Stealing** is what a player takes out of the pockets of this person. Who opens a chest beside them is not noticed.
+- **Feeding** is a click on the one who eats with food in the pack, or food that is dropped beside them.
+- "Members of the thieves guild" have the variable `thieves_guild` set to 1 by a script of the user, or wear or carry something with that name.
+
+## What it writes, and how to change it
+Creature > Advanced > Variables. The script is `au_life` in OnHeartbeat; the one that was there before runs first (AU_NEXT).
+
+| Variable | Meaning |
+|---|---|
+| AU_DO, AU_AT | what it does, and the tag of the seat, thing or waypoint for it |
+| AU_DO_N, AU_AT_N | the same from dusk to dawn |
+| AU_SAY_1, AU_SAY_2 ..., AU_SAYS | its lines, and how many |
+| AU_GROUP, AU_EVERY | who talks with whom, and the seconds between two lines |
+| AU_SOUND, AU_SOUNDS | the sound of the work without its number, and how many there are |
+
+- Own scripts can change them while the game runs: `SetLocalString(oKing, "AU_DO", "dance");`
+- Guards and patrols walk by the game's own rules (POST_TAG, WP_TAG_01), so each has a tag of its own: Guard_1, Guard_2.
+- Who sits stays seated when spoken to: `au_talk` in OnConversation starts the conversation that is set, see guide conversations.
+- A seat is Useable and not Static. A bench has one invisible seat for each person.
+- "Update Instances" of a blueprint in the toolset can take the variables away from its placed copies. Then say once more what they do.
+
+## Doors that lead nowhere
+A new area's doors without a goal are Locked and need a key that doesn't exist, and `au_barred` says "Barred from the other side." The variable AU_TEXT holds the words.
+`new_area(inside_of=...)` and `link_areas` unlock them. Doors that hung there before, or have a lock, key or script of their own, stay as they are.
+
+## What only the game shows
+The toolset moves nobody. Ask the user to look in the game: do they sit well on this chair, does the dance look right, does the patrol get past the table, do they come when they are called, does the dog find its way after you. Nothing happens while no player is near.
+
+<br>
+
+<div align="center">
+
+⬅️ [Encounters](Guide-encounters)  ·  🏠 [Home](Home)  ·  [Items and shops](Guide-items) ➡️
+
+</div>

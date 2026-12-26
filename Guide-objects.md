@@ -4,7 +4,17 @@
 > The agent reads this page by itself before such a job, so you don't have to.
 > It shows what you can ask for, and how to do the same by hand.
 
-Placing
+**Quickest:** `furnish` for a room and its furniture (guide `rooms`), `place` for many others at once, `set_properties` for what stands there already:
+- `place("millbrook", [{"kind": "placeable", "what": "Bench", "x": 20, "y": 31, "facing": "south"}, {"kind": "creature", "what": "Old Marta", "next_to": "Bench"}])`
+- **facing** is where the front looks: "north" to "northwest", degrees counterclockwise from north (90 is west), or the name of something there. **scale** 1.5 is half as large
+  again. **z** lifts it above the ground: 0.94 puts a candle onto a table. **tilt** leans it to its front and to its left, in degrees: [90, 0] is a toppled statue, [0, 90] a barrel
+  on its side, [10, 5] a crooked gravestone. It lies on the ground then, not in it.
+- **To move, turn or size it later:** `set_properties("millbrook > BENCH", {"Next To": "Well", "Facing": "Well", "Scale": 1.2, "Tilt": "90 0"})`, or X, Y and Z in meters. One of several with the
+  same tag is "millbrook > CHAIR at 30, 41". The name alone is enough if no other area has it.
+- **On something:** `"next_to": "on the altar"`, or in a sentence of make_thing: "a golden goblet on the king's table". Small things beside somebody who has a table before them go onto that
+  table by themselves. All else gets the nearest free spot on the floor. The answer says where, and several stand side by side.
+
+Placing step by step
 1. Set up the view with `fit_view`.
 2. Choose the blueprint in the palette on the right (standard or custom), then `click_world` with mode "meters".
    keep_active=true holds Shift, so the same object can be placed at several spots.
@@ -17,8 +27,8 @@ Placing
 5. `save_module`, then `verify_object`.
 
 Modifying
-- A placed object is a copy. Editing it changes only that one. Editing the blueprint in the palette affects new ones, so
-  ask which is meant if it isn't clear.
+- A placed object is a copy. `set_properties` changes only that one. `edit_blueprint` changes the blueprint and all its copies, in the areas and in what people carry,
+  but not those that somebody changed by hand. Ask which is meant if it isn't clear.
 - Properties opens its dialog: name, tag, appearance, stats, classes, feats, inventory, faction, scripts,
   conversation. Use `choose_tab`, `read_form` and `set_field` with the field's label ("Tag", "Hardness"), one tab at a time.
 - Tags: the user needn't think of them. A placed object has its blueprint's tag, so all copies share it. Give everything that a link, key,
@@ -36,6 +46,6 @@ Conversations are built in the conversation editor. Check the saved .dlg with `r
 
 <div align="center">
 
-⬅️ [Custom content](Guide-custom-content)  ·  🏠 [Home](Home)  ·  [Creatures](Guide-creatures) ➡️
+⬅️ [New and changed tilesets](Guide-tilesets)  ·  🏠 [Home](Home)  ·  [Creatures](Guide-creatures) ➡️
 
 </div>
