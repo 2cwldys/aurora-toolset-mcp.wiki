@@ -11,6 +11,7 @@ To see the changes in the code itself, look at the [commits](https://github.com/
 
 | Update | Date | What it brought |
 |---|---|---|
+| 309 | 2026-12-26 | [After a stop nothing is made twice, and the right agent stands still](Update-0309) |
 | 308 | 2026-12-26 | [The wiki explains busy people, textures, a story that stays, helpers and Linux servers](Update-0308) |
 | 307 | 2026-12-26 | [The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases](Update-0307) |
 | 306 | 2026-12-26 | [The wiki explains its backend](Update-0306) |

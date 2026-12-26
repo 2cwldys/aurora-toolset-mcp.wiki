@@ -200,6 +200,7 @@
 <details>
 <summary><b>The newest updates</b></summary>
 
+[309: After a stop nothing is made twice, and the right agent stands still](Update-0309)<br>
 [308: The wiki explains busy people, textures, a story that stays, helpers and Linux servers](Update-0308)<br>
 [307: The wiki explains armor, monsters, spells, sounds, tilesets, scripts and releases](Update-0307)<br>
 [306: The wiki explains its backend](Update-0306)<br>
@@ -219,13 +220,13 @@
 [292: The wiki keeps up with every update](Update-0292)<br>
 [291: Say what you want, and the game's own thing becomes it](Update-0291)<br>
 [290: Your people speak aloud](Update-0290)<br>
-[289: A crowd, a family or a whole story from a few words](Update-0289)<br>
 
 </details>
 
 <details>
-<summary><b>Updates 201 to 288</b></summary>
+<summary><b>Updates 201 to 289</b></summary>
 
+[289: A crowd, a family or a whole story from a few words](Update-0289)<br>
 [288: Your own swords, towers and monsters can be changed, and keep what they got](Update-0288)<br>
 [287: Two quick saves are told apart](Update-0287)<br>
 [286: Minimize the toolset, and the work goes on](Update-0286)<br>
